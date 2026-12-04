@@ -17,7 +17,7 @@ export const guidePosts: BlogPost[] = [
     relatedSlugs: ["islamic-schools-in-ottawa-guide", "islamic-school-barrhaven", "weekend-islamic-schools-ottawa", "ottawa-islamic-school-fees-explained"],
     faqs: [
       { q: "Is there an Islamic school in Nepean?", a: "Yes, several. Nepean is home to Ottawa Islamic School (JK to Grade 12) on Coral Ave, Ummaty School (JK to Grade 8) on Colonnade Rd S, Abraar Elementary (JK to Grade 6) on Fieldrow St, Tarbiyah Learning Academy in Bells Corners and QAF School’s Islamic JK and SK at 900 Dynes Rd. Confirm current grades and availability with each school." },
-      { q: "Is there an Islamic kindergarten in Nepean for 4-year-olds?", a: "Yes. QAF School at 900 Dynes Rd, just off Prince of Wales Dr, runs a full-day Islamic Junior and Senior Kindergarten for ages 4 and 5, from 9:00 AM to 3:00 PM, Monday to Friday, September to June. Several K–8 and K–12 Islamic schools in Nepean also offer JK." },
+      { q: "Is there an Islamic kindergarten in Nepean for 4-year-olds?", a: "Yes. QAF School at 900 Dynes Rd, just off Prince of Wales Dr, runs a full-day Islamic Junior and Senior Kindergarten for ages 4 and 5, from 9:00 AM to 4:00 PM, Monday to Friday, September to June. Several K–8 and K–12 Islamic schools in Nepean also offer JK." },
       { q: "How much does Islamic kindergarten cost in Nepean?", a: "It depends on the school. At QAF, tuition is $690 a month for 10 months plus a $190 annual resource fee, or $7,090 a year, with a sibling discount. Other schools set their own fees, so compare the full yearly cost, including registration and other fees." },
       { q: "Are there free Arabic classes for kids in Nepean?", a: "Yes. The OCDSB runs Saturday-morning Arabic classes from 9:30 to 12:00 at Carleton Heights, Knoxdale and Sir Winston Churchill public schools. They are open to JK to Grade 8 students from any board, and Ontario residents pay only a small activity fee." },
       { q: "Which mosques are in Nepean?", a: "Nepean families commonly use Qurtuba Islamic Centre on Merivale Rd, Jami Omar on Old Richmond Rd in Bells Corners, and SNMC and the Barrhaven Islamic Centre in south Nepean. Masjid ar-Rahmah on Hunt Club Rd is also close to east Nepean. Check each centre for prayer times and children’s programs." },
@@ -146,7 +146,7 @@ export const guidePosts: BlogPost[] = [
       { q: "Where can kids learn Quran in Blossom Park?", a: "The Iqraa Southkeys program meets on Saturdays at Blossom Park Public School, with Arabic in the morning and Islamic Studies and Quran memorization from noon to 2:30 PM. Masjid ar-Rahmah on Hunt Club Rd also runs Albayan Quran classes on weekday evenings and Sunday mornings." },
       { q: "How far is QAF School from Greenboro?", a: "About 8.5 km. Most families drive west on Hunt Club Rd, take the Airport Parkway and cross the Rideau at Hog’s Back, which takes roughly 12–18 minutes outside rush hour." },
       { q: "Is board kindergarten plus a weekend program enough?", a: "For many families, yes. A board school plus one steady weekend Quran program builds reading and memorization over time. A full-day Islamic kindergarten adds daily Arabic, Quran and Islamic manners, which matters most to families who want faith woven into every school day from age four." },
-      { q: "Does QAF offer busing in Gloucester?", a: "Board busing through OSTA applies to board schools, not private schools. Gloucester families choosing QAF should plan on driving or carpooling, and the 3:00–3:15 PM pick-up window makes sharing the trip easier. Ask us about current arrangements when you inquire." },
+      { q: "Does QAF offer busing in Gloucester?", a: "Board busing through OSTA applies to board schools, not private schools. Gloucester families choosing QAF should plan on driving or carpooling, and the 4:00–4:15 PM pick-up window makes sharing the trip easier. Ask us about current arrangements when you inquire." },
     ],
   },
   {
@@ -399,7 +399,7 @@ export const guidePosts: BlogPost[] = [
       { q: "Is it normal for my child to cry on the first day of JK?", a: "Yes. Tears at drop-off are very common in the first weeks, and some children who were fine on day one cry on day two. Keep the goodbye short and consistent, and talk to the teacher if distress continues for several weeks." },
       { q: "What should I pack for the first day of kindergarten?", a: "Pack a labelled backpack with a lunch and snacks your child already likes, a water bottle, a full set of spare clothes, and any items your school lists. Choose containers and clothes your child can manage alone." },
       { q: "Why is my child so tired and grumpy after kindergarten?", a: "A full school day is very demanding for a four-year-old, and many children hold their feelings in all day and release them at home. A snack, quiet time and an earlier bedtime in the first weeks usually help." },
-      { q: "What are QAF’s school year and drop-off times?", a: "QAF runs September to June. Each school day has drop-off from 8:45 to 9:00 AM and pick-up from 3:00 to 3:15 PM. Submit an inquiry to book a visit before your child’s first day so the classroom already feels familiar." },
+      { q: "What are QAF’s school year and drop-off times?", a: "QAF runs September to June. Each school day has drop-off from 8:45 to 9:00 AM and pick-up from 4:00 to 4:15 PM. Submit an inquiry to book a visit before your child’s first day so the classroom already feels familiar." },
     ],
   },
   {
@@ -568,7 +568,7 @@ export const guidePosts: BlogPost[] = [
       { q: "Can my child go to half-day kindergarten in Ontario?", a: "Public boards in Ontario run full-day kindergarten and do not offer a separate half-day program. Because kindergarten is not compulsory, some families agree on a shorter day with the principal, and they are responsible for their own transportation. Ask your school about its approach." },
       { q: "Is full-day kindergarten too long for a 4-year-old?", a: "A full kindergarten day includes play, outdoor time, meals and rest, not six hours of lessons, and most four-year-olds adjust within a few weeks. Earlier bedtimes and calm afternoons help. If your child is still exhausted after a month, talk to the teacher about a short-term plan." },
       { q: "Do kindergarteners nap at school in Ontario?", a: "Practices vary by classroom. Many full-day kindergarten classes build in a quiet or rest period after lunch, but structured naps are less common than in daycare. If your child still naps daily, tell the educators so they can offer a quiet space." },
-      { q: "Does QAF offer half-day kindergarten?", a: "QAF School runs a full-day Islamic JK and SK program from 9:00 a.m. to 3:00 p.m., Monday to Friday, with drop-off from 8:45 a.m. Families who want to discuss how their child will settle into the full day can submit an inquiry and talk it through during a visit." },
+      { q: "Does QAF offer half-day kindergarten?", a: "QAF School runs a full-day Islamic JK and SK program from 9:00 a.m. to 4:00 p.m., Monday to Friday, with drop-off from 8:45 a.m. Families who want to discuss how their child will settle into the full day can submit an inquiry and talk it through during a visit." },
     ],
   },
   {
@@ -633,7 +633,7 @@ export const guidePosts: BlogPost[] = [
       { q: "How cold is too cold for kids to play outside at school?", a: "Each school or board sets its own cold-weather rules. The Canadian Paediatric Society suggests considering keeping children indoors when the temperature or wind chill is -27°C or colder, and Environment Canada rates wind chills of -28 and below as high risk for frostbite." },
       { q: "Should kids wear mittens or gloves in winter?", a: "Mittens are warmer because fingers stay together, and they are easier for young children to put on. Choose waterproof mitts with long cuffs that go over the coat sleeves, and send a second pair because the first is often wet by lunch." },
       { q: "How can my child learn to put on a snowsuit alone?", a: "Practise a fixed order at home: snow pants, boots, coat, neck warmer, hat, then mitts. The coat “flip trick” helps: lay the coat on the floor with the hood at your child’s feet, put arms in the sleeves and flip it over the head. Most children speed up a lot within a few weeks." },
-      { q: "What time is drop-off and pick-up at QAF in winter?", a: "QAF’s drop-off is 8:45 to 9:00 a.m. and pick-up is 3:00 to 3:15 p.m., Monday to Friday, at 900 Dynes Rd in Nepean. Families with questions about daily routines can submit an inquiry and book a visit." },
+      { q: "What time is drop-off and pick-up at QAF in winter?", a: "QAF’s drop-off is 8:45 to 9:00 a.m. and pick-up is 4:00 to 4:15 p.m., Monday to Friday, at 900 Dynes Rd in Nepean. Families with questions about daily routines can submit an inquiry and book a visit." },
     ],
   },
   {
@@ -1833,7 +1833,7 @@ export const guidePosts: BlogPost[] = [
       { q: "At what age can a child learn the 99 names of Allah?", a: "Children as young as two or three can learn the sound and a one-word meaning of a few names. Most four- and five-year-olds can learn 15–20 names with meanings, and from around seven to ten many children can memorise all 99, often with a nasheed." },
       { q: "Is the list of 99 names of Allah in a hadith?", a: "The number 99 is in Sahih al-Bukhari 2736 and Sahih Muslim 2677. The well-known enumerated list comes from Jami' at-Tirmidhi 3507, which is graded weak, and many scholars consider the list to be a narrator's compilation. Most of the names on it are found in the Quran and authentic Sunnah." },
       { q: "How do I explain the names of Allah to a toddler?", a: "Use one name, one simple meaning and one moment. At lunch say, \"Ar-Razzaq, the Provider, gave us this food,\" and repeat it every meal for a week. Toddlers learn through repetition tied to routines, not through lists." },
-      { q: "Do Islamic kindergartens in Ottawa teach the names of Allah?", a: "Yes, Islamic Studies at Islamic schools in Ottawa usually includes Allah's names. At QAF School in Nepean, children aged 4–5 meet them daily through Islamic Studies, duas and short surahs in a full-day JK/SK program running 9:00 AM to 3:00 PM." },
+      { q: "Do Islamic kindergartens in Ottawa teach the names of Allah?", a: "Yes, Islamic Studies at Islamic schools in Ottawa usually includes Allah's names. At QAF School in Nepean, children aged 4–5 meet them daily through Islamic Studies, duas and short surahs in a full-day JK/SK program running 9:00 AM to 4:00 PM." },
     ],
   },
   {

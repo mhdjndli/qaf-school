@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { requireAdmin } from "@/lib/auth";
 import {
   addInquiry,
+  isProgramChoice,
   addStudentDocument,
   addExpense,
   addTemplate,
@@ -121,6 +122,10 @@ export async function createManualInquiryAction(formData: FormData) {
     wantsTour: String(formData.get("wantsTour") ?? "no") === "yes",
     notes: notes ? notes : null,
     source,
+    program: (() => {
+      const p = String(formData.get("program") ?? "");
+      return isProgramChoice(p) ? p : null;
+    })(),
   });
   if (status === "waitlist") await setWaitlisted(inquiry.id, true);
   else if (status === "enrolled") {

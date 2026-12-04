@@ -112,7 +112,7 @@ Ottawa families have several ways to add Fusha to a home dialect, or to learn Fu
 
 QAF Sunday Camp suits Ottawa families with children aged 8 to 15 who want structured Arabic reading and writing, and Quran, once a week alongside a regular school schedule. It works for heritage speakers adding literacy to a home dialect and for non-Arab children building Arabic from the ground up, in junior and senior classes. It runs September to June at $190 per month.
 
-It may not be the right fit if your main goal is conversational dialect for a move abroad, if you need Arabic several days a week, or if a weekly trip to Nepean is too far. For ages 4 and 5, our [Islamic kindergarten in Ottawa](/program) offers daily Arabic immersion during a full school day, which is a strong foundation whichever variety your family speaks at home.
+It may not be the right fit if your main goal is conversational dialect for a move abroad, if you need Arabic several days a week, or if a weekly trip to Nepean is too far. For ages 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) offers daily Arabic immersion during a full school day, which is a strong foundation whichever variety your family speaks at home.
 
 ## Both, with purpose
 

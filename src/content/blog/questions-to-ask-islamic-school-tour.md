@@ -129,7 +129,7 @@ Our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) 
 
 Families touring QAF often ask the same core questions. A few quick answers:
 
-- **Hours:** Drop-off is 8:45 to 9:00 AM, the day runs 9:00 AM to 3:00 PM, and pick-up is 3:00 to 3:15 PM, Monday to Friday, September to June.
+- **Hours:** Drop-off is 8:45 to 9:00 AM, the day runs 9:00 AM to 4:00 PM, and pick-up is 4:00 to 4:15 PM, Monday to Friday, September to June.
 - **Food:** We are nut-free, all food must be halal, and families pack lunch and two snacks.
 - **Communication:** Parents receive daily photos and videos, progress updates and teacher messages on ClassDojo. Our [ClassDojo parent guide](/blog/classdojo-parent-guide) shows how it works.
 - **Program:** A long Montessori-inspired morning work cycle from 9:20 to 11:00, daily Arabic immersion, short surahs from Juz Amma, Islamic Studies, duas and adab, aligned with Ontario's kindergarten curriculum.
@@ -141,7 +141,7 @@ Bring the rest of your list. We would rather you ask all 40.
 
 QAF is a full-day Islamic kindergarten for **ages 4 and 5 (JK and SK)** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. It suits families who want daily Arabic and Quran in a calm, hands-on classroom and who live within a reasonable drive of Nepean.
 
-It is not the right fit if your child is younger than 4 or older than 5, if you need a free program, or if you need care beyond 3:15 PM. For older children aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs on Sundays at the same address. See [our Islamic JK/SK program](/program) for more detail.
+It is not the right fit if your child is older than 5, if you need a free program, or if you need care beyond 4:15 PM. For children aged 2.5 to 4, see our [Islamic preschool in Ottawa](/islamic-preschool-ottawa). For older children aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs on Sundays at the same address. See [our Islamic JK/SK program](/program) for more detail.
 
 ## Conclusion
 

@@ -110,7 +110,7 @@ That repeated, back-and-forth talk is exactly what child development researchers
 
 ## Is QAF right for your family?
 
-If your child is 4 or 5 and you would like Arabic woven into every day, not just practised at home, our [Islamic kindergarten in Ottawa](/program) may be a good fit. QAF offers full-day Junior and Senior Kindergarten with daily Arabic immersion in a Montessori-inspired setting at 900 Dynes Rd in Nepean, aligned with Ontario's kindergarten curriculum and including Quran, duas and Islamic manners. The day runs 9:00 AM to 3:00 PM, Monday to Friday, from September to June, and many of our families do not speak Arabic at home.
+If your child is 4 or 5 and you would like Arabic woven into every day, not just practised at home, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) may be a good fit. QAF offers full-day Junior and Senior Kindergarten with daily Arabic immersion in a Montessori-inspired setting at 900 Dynes Rd in Nepean, aligned with Ontario's kindergarten curriculum and including Quran, duas and Islamic manners. The day runs 9:00 AM to 4:00 PM, Monday to Friday, from September to June, and many of our families do not speak Arabic at home.
 
 It may not suit you if your child is outside the 4–5 age range, or if a daily trip to Nepean is not practical. For ages 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) offers weekly Arabic reading and writing, and our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) covers other options across the city.
 

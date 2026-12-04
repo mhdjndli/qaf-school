@@ -147,7 +147,7 @@ QAF Sunday Camp is a weekly program for children aged 8 to 15, held every Sunday
 
 It suits families whose children attend public, Catholic or private school during the week and who want structured Arabic and Quran in one predictable block, rather than several separate weeknight activities.
 
-It is not the right fit if your child is younger than 8 (for ages 4 and 5, our [Islamic kindergarten in Ottawa](/program) teaches Arabic daily), if you live far enough away that a weekly drive to Nepean would not be sustainable, or if your main goal is conversational fluency, which needs more weekly exposure than any single weekend program can provide. In that case, a weekend class plus daily home practice, or more intensive tutoring, is a better plan.
+It is not the right fit if your child is younger than 8 (for ages 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) teaches Arabic daily), if you live far enough away that a weekly drive to Nepean would not be sustainable, or if your main goal is conversational fluency, which needs more weekly exposure than any single weekend program can provide. In that case, a weekend class plus daily home practice, or more intensive tutoring, is a better plan.
 
 ## The bottom line
 

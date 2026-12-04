@@ -257,7 +257,7 @@ If a theme takes two weeks, that is fine. Steady progress matters more than fini
 
 Home practice gives children their first words. Real fluency comes from hearing Arabic for hours each week, with teachers and other children who use it naturally.
 
-At QAF School, our [Islamic kindergarten in Ottawa](/program) for ages 4 and 5 includes daily Arabic immersion, full-day from 9:00 AM to 3:00 PM, September to June, at 900 Dynes Rd in Nepean. Words from the themes above, like classroom objects, food at snack time and the duas before eating, are part of each day.
+At QAF School, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5 includes daily Arabic immersion, full-day from 9:00 AM to 4:00 PM, September to June, at 900 Dynes Rd in Nepean. Words from the themes above, like classroom objects, food at snack time and the duas before eating, are part of each day.
 
 For older children, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs for ages 8–15 on Sundays from 11 AM to 3 PM, with Arabic reading and writing alongside Quran, math and STEM, and soccer. If you are comparing options across the city, our roundup of [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) is a good place to start.
 

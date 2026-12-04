@@ -135,7 +135,7 @@ Local families can give memories instead of more things.
 
 ## Is QAF right for your family?
 
-For many parents, the biggest gift is a strong Islamic foundation in the early years. QAF's full-day [Islamic kindergarten in Ottawa](/program) is for children aged 4 and 5. It runs 9 AM to 3 PM, Monday to Friday, September to June, with daily Arabic immersion, Quran from Juz Amma, duas and adab, in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available.
+For many parents, the biggest gift is a strong Islamic foundation in the early years. QAF's full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) is for children aged 4 and 5. It runs 9 AM to 4 PM, Monday to Friday, September to June, with daily Arabic immersion, Quran from Juz Amma, duas and adab, in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available.
 
 QAF is a great fit if you live within a reasonable drive of Nepean and want faith woven into every school day. It's not the right fit for children aged 6–7 or over 15, as we don't run programs for those ages. If the weekday commute to Dynes Road isn't realistic, a weekend option near you may suit your family better.
 

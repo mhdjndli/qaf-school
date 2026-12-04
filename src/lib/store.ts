@@ -11,6 +11,19 @@ export type InquirySource =
 
 export type EnrolmentType = "full_time" | "part_time";
 
+/** Program a family is inquiring about. Older inquiries have none (null). */
+export type ProgramChoice = "preschool" | "jk" | "sk";
+
+export const PROGRAM_LABELS: Record<ProgramChoice, string> = {
+  preschool: "Preschool (2.5\u20134)",
+  jk: "Junior Kindergarten",
+  sk: "Senior Kindergarten",
+};
+
+export function isProgramChoice(v: unknown): v is ProgramChoice {
+  return v === "preschool" || v === "jk" || v === "sk";
+}
+
 export type Inquiry = {
   id: string;
   createdAt: string;
@@ -32,6 +45,7 @@ export type Inquiry = {
   monthlyFeeCents: number | null;
   /** YYYY-MM-DD the child withdrew from enrolment; null while active. */
   withdrawnOn: string | null;
+  program: ProgramChoice | null;
 };
 
 export type NewInquiryInput = Omit<
@@ -44,8 +58,9 @@ export type NewInquiryInput = Omit<
   | "enrolmentType"
   | "monthlyFeeCents"
   | "withdrawnOn"
+  | "program"
 > &
-  Partial<Pick<Inquiry, "enrolmentType" | "monthlyFeeCents">>;
+  Partial<Pick<Inquiry, "enrolmentType" | "monthlyFeeCents" | "program">>;
 
 export type StudentDocumentKind = "handbook" | "invoice" | "payment";
 
@@ -229,6 +244,9 @@ function ensurePg(): Promise<void> {
       );
       await pool.query(
         `ALTER TABLE inquiries ADD COLUMN IF NOT EXISTS withdrawn_on TEXT`,
+      );
+      await pool.query(
+        `ALTER TABLE inquiries ADD COLUMN IF NOT EXISTS program TEXT`,
       );
       await pool.query(`
         CREATE TABLE IF NOT EXISTS student_documents (
@@ -437,6 +455,7 @@ type InquiryRow = {
   enrolment_type: string | null;
   monthly_fee_cents: number | null;
   withdrawn_on: string | null;
+  program: string | null;
 };
 
 function rowToInquiry(r: InquiryRow): Inquiry {
@@ -463,6 +482,7 @@ function rowToInquiry(r: InquiryRow): Inquiry {
         : null,
     monthlyFeeCents: r.monthly_fee_cents ?? null,
     withdrawnOn: r.withdrawn_on ?? null,
+    program: isProgramChoice(r.program) ? r.program : null,
   };
 }
 
@@ -616,6 +636,7 @@ async function readInquiriesFile(): Promise<Inquiry[]> {
           enrolmentType: i.enrolmentType ?? null,
           monthlyFeeCents: i.monthlyFeeCents ?? null,
           withdrawnOn: i.withdrawnOn ?? null,
+          program: i.program ?? null,
         }) as Inquiry,
     );
   } catch {
@@ -759,8 +780,8 @@ export async function addInquiry(input: NewInquiryInput): Promise<Inquiry> {
       `INSERT INTO inquiries (
          id, parent_first_name, parent_last_name, email, phone,
          child_first_name, child_last_name, child_dob, expected_start_date,
-         wants_tour, notes, source, enrolment_type, monthly_fee_cents
-       ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14)
+         wants_tour, notes, source, enrolment_type, monthly_fee_cents, program
+       ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15)
        RETURNING *`,
       [
         id,
@@ -777,6 +798,7 @@ export async function addInquiry(input: NewInquiryInput): Promise<Inquiry> {
         input.source,
         input.enrolmentType ?? null,
         input.monthlyFeeCents ?? null,
+        input.program ?? null,
       ],
     );
     return rowToInquiry(rows[0]);
@@ -791,6 +813,7 @@ export async function addInquiry(input: NewInquiryInput): Promise<Inquiry> {
     enrolmentType: input.enrolmentType ?? null,
     monthlyFeeCents: input.monthlyFeeCents ?? null,
     withdrawnOn: null,
+    program: input.program ?? null,
   };
   const all = await readInquiriesFile();
   all.unshift(inquiry);

@@ -197,6 +197,6 @@ The back-and-forth matters more than perfection. Researchers at the Harvard Cent
 
 Knowing the letters is the doorway, not the destination. Children grow into confident readers and speakers by hearing Arabic used every day, in stories, songs, conversation and Quran.
 
-At QAF, our Junior and Senior Kindergarten children learn Arabic through daily immersion alongside Ontario's [Kindergarten Program](https://www.dcp.edu.gov.on.ca/en/curriculum/kindergarten), with hands-on Montessori-inspired materials during a long morning work cycle. You can see how the pieces fit together on our [program page](/program).
+At QAF, our Junior and Senior Kindergarten children learn Arabic through daily immersion alongside Ontario's [Kindergarten Program](https://www.dcp.edu.gov.on.ca/en/curriculum/kindergarten), with hands-on Montessori-inspired materials during a long morning work cycle. You can see how the pieces fit together on our [program page](/arabic-kindergarten-ottawa).
 
 > **Looking for a kindergarten where Arabic is part of every day?** QAF offers full-day Islamic JK and SK in Ottawa with daily Arabic immersion, Quran and Islamic Studies. [Submit an inquiry](/inquiry) to book a visit.

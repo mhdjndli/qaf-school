@@ -176,7 +176,7 @@ Memorizing it is the beginning; living with it is the goal. Three anchors work w
 
 If you want your child’s recitation checked regularly, our guide to [Quran programs for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) compares weekday, weekend and online options.
 
-For younger children, our [Islamic JK/SK program in Ottawa](/program) (ages 4–5, Monday to Friday, 9 AM–3 PM at 900 Dynes Rd) includes Quran from the short surahs of Juz Amma, daily Arabic immersion, duas and adab alongside Ontario’s kindergarten curriculum. For ages 8–15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays 11 AM–3 PM, $190/month from September to June. QAF’s Quran and hifz halaqat also use a parent portal that shows attendance and hifz progress; [contact us](/contact) to ask about current halaqat.
+For younger children, our [Islamic JK/SK program in Ottawa](/program) (ages 4–5, Monday to Friday, 9 AM–4 PM at 900 Dynes Rd) includes Quran from the short surahs of Juz Amma, daily Arabic immersion, duas and adab alongside Ontario’s kindergarten curriculum. For ages 8–15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays 11 AM–3 PM, $190/month from September to June. QAF’s Quran and hifz halaqat also use a parent portal that shows attendance and hifz progress; [contact us](/contact) to ask about current halaqat.
 
 ## Is QAF right for your family?
 

@@ -118,7 +118,7 @@ Our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) 
 
 ## Is QAF right for your family?
 
-QAF is a full-day Islamic kindergarten for **ages 4 and 5** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. Children attend 9:00 AM to 3:00 PM, Monday to Friday, September to June, in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum, with daily Arabic immersion, Quran from Juz Amma, duas and adab. Parents see photos and updates every day on ClassDojo.
+QAF is a full-day Islamic kindergarten for **ages 4 and 5** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. Children attend 9:00 AM to 4:00 PM, Monday to Friday, September to June, in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum, with daily Arabic immersion, Quran from Juz Amma, duas and adab. Parents see photos and updates every day on ClassDojo.
 
 It is most likely to feel worth it if you live within a reasonable drive of Nepean, want Arabic and Quran every day during JK and SK, and can budget $7,090 a year.
 

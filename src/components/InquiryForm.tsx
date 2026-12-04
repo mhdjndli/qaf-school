@@ -9,6 +9,18 @@ const SOURCES = [
   "Other",
 ] as const;
 
+const PROGRAMS = [
+  { value: "preschool", label: "Preschool (ages 2.5\u20134)" },
+  { value: "jk", label: "Junior Kindergarten (age 4)" },
+  { value: "sk", label: "Senior Kindergarten (age 5)" },
+] as const;
+
+type Program = (typeof PROGRAMS)[number]["value"];
+
+export function isProgram(v: unknown): v is Program {
+  return PROGRAMS.some((p) => p.value === v);
+}
+
 type FormState = {
   parentFirstName: string;
   parentLastName: string;
@@ -16,6 +28,7 @@ type FormState = {
   phone: string;
   childFirstName: string;
   childLastName: string;
+  program: Program | "";
   childDob: string;
   expectedStartDate: string;
   wantsTour: "yes" | "no";
@@ -30,6 +43,7 @@ const INITIAL: FormState = {
   phone: "",
   childFirstName: "",
   childLastName: "",
+  program: "",
   childDob: "",
   expectedStartDate: "",
   wantsTour: "yes",
@@ -37,8 +51,16 @@ const INITIAL: FormState = {
   source: "",
 };
 
-export default function InquiryForm() {
-  const [form, setForm] = useState<FormState>(INITIAL);
+export default function InquiryForm({
+  defaultProgram,
+}: {
+  /** Preselected program, e.g. from /inquiry?program=preschool. */
+  defaultProgram?: string;
+} = {}) {
+  const [form, setForm] = useState<FormState>(() => ({
+    ...INITIAL,
+    program: isProgram(defaultProgram) ? defaultProgram : "",
+  }));
   const [status, setStatus] = useState<"idle" | "submitting" | "done" | "error">(
     "idle",
   );
@@ -169,6 +191,21 @@ export default function InquiryForm() {
             />
           </Field>
         </div>
+        <Field label="Program *">
+          <select
+            required
+            value={form.program}
+            onChange={(e) => update("program", e.target.value as FormState["program"])}
+            className={`${inputCls} bg-white`}
+          >
+            <option value="">Select a program</option>
+            {PROGRAMS.map((p) => (
+              <option key={p.value} value={p.value}>
+                {p.label}
+              </option>
+            ))}
+          </select>
+        </Field>
         <div className="grid sm:grid-cols-2 gap-4">
           <Field label="Date of birth *">
             <input

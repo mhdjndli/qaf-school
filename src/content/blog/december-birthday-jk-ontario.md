@@ -111,9 +111,9 @@ At [our Islamic JK/SK program](/program) in Nepean, children start the day with 
 
 ## Is QAF right for your family?
 
-QAF can be a good fit for a late-birthday child if you want a full-day Islamic kindergarten with a calm, predictable rhythm, Montessori-inspired learning at each child's pace, and daily Arabic and Quran. It serves children aged 4 and 5, from 9:00 AM to 3:00 PM, Monday to Friday, at 900 Dynes Rd, near Prince of Wales Drive. Ask us about placement for a child with a late-year birthday during your visit.
+QAF can be a good fit for a late-birthday child if you want a full-day Islamic kindergarten with a calm, predictable rhythm, Montessori-inspired learning at each child's pace, and daily Arabic and Quran. It serves children aged 4 and 5, from 9:00 AM to 4:00 PM, Monday to Friday, at 900 Dynes Rd, near Prince of Wales Drive. Ask us about placement for a child with a late-year birthday during your visit.
 
-QAF may not be the right fit if your child is not yet ready for a full day, if you need care after 3:15 PM, or if the daily drive from the east or far west end is too long. You can compare closer options in our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide), and our [Junior Kindergarten Ottawa guide](/blog/junior-kindergarten-ottawa-guide) explains public registration step by step.
+QAF may not be the right fit if your child is not yet ready for a full day, if you need care after 4:15 PM, or if the daily drive from the east or far west end is too long. You can compare closer options in our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide), and our [Junior Kindergarten Ottawa guide](/blog/junior-kindergarten-ottawa-guide) explains public registration step by step.
 
 ## The bottom line
 

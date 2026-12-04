@@ -152,7 +152,7 @@ Our [JK readiness checklist](/blog/jk-readiness-checklist) and [first-week kinde
 
 [QAF School](/program) offers a full-day Islamic JK and SK program for children aged 4 and 5 at 900 Dynes Rd in Nepean, Ottawa. The school is nut-free, all food must be halal, and families pack lunch plus two snacks each day. Teachers share daily photos, progress and announcements through ClassDojo, and you can message the teacher directly with questions about what to send.
 
-QAF suits families looking for a calm, Montessori-inspired Islamic kindergarten aligned with Ontario's kindergarten curriculum, with daily Arabic and Quran. It may not suit you if your child is younger than 4 or older than 5, or if the drive to Nepean is too long. If so, our overview of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) and [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) can help you compare. Tuition is $690 a month for 10 months plus a $190 annual resource fee.
+QAF suits families looking for a calm, Montessori-inspired Islamic kindergarten aligned with Ontario's kindergarten curriculum, with daily Arabic and Quran. It may not suit you if your child is older than 5, or if the drive to Nepean is too long. If so, our overview of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) and [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) can help you compare. For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa). Tuition is $690 a month for 10 months plus a $190 annual resource fee.
 
 ## The bottom line
 

@@ -166,7 +166,7 @@ Each week's example words use only letters your child has already practised. Mov
 
 ## Arabic writing at QAF School
 
-At QAF School, our [Islamic kindergarten in Ottawa](/program) for 4- and 5-year-olds follows a Montessori-inspired approach, with a long morning work cycle from 9:20 to 11:00 in a prepared environment. That hands-on style suits pre-writing well, because Montessori-style practical activities build the hand control children need for writing, alongside daily Arabic immersion, Quran and Islamic Studies. The program runs full-day, September to June, at 900 Dynes Rd in Nepean, and is aligned with Ontario's kindergarten curriculum.
+At QAF School, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for 4- and 5-year-olds follows a Montessori-inspired approach, with a long morning work cycle from 9:20 to 11:00 in a prepared environment. That hands-on style suits pre-writing well, because Montessori-style practical activities build the hand control children need for writing, alongside daily Arabic immersion, Quran and Islamic Studies. The program runs full-day, September to June, at 900 Dynes Rd in Nepean, and is aligned with Ontario's kindergarten curriculum.
 
 For ages 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Arabic reading and writing, along with Quran, math and STEM, and soccer, on Sundays from 11 AM to 3 PM. To compare other programs across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 

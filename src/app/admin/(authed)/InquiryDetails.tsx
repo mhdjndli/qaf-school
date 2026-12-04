@@ -3,6 +3,8 @@
 import { useState } from "react";
 import type { Inquiry } from "@/lib/store";
 
+const PROGRAM_LABELS = { preschool: "Preschool (2.5\u20134)", jk: "Junior Kindergarten", sk: "Senior Kindergarten" } as const;
+
 function formatDate(iso: string | null | undefined): string {
   if (!iso) return "";
   const d = new Date(iso);
@@ -65,6 +67,9 @@ export default function InquiryDetails({ inquiry }: { inquiry: Inquiry }) {
               </Row>
               <Row label="Child">
                 {inquiry.childFirstName} {inquiry.childLastName}
+              </Row>
+              <Row label="Program">
+                {inquiry.program ? PROGRAM_LABELS[inquiry.program] : <span className="text-text-light italic">Not given</span>}
               </Row>
               <Row label="Child DOB">{inquiry.childDob}</Row>
               <Row label="Expected start">{inquiry.expectedStartDate}</Row>

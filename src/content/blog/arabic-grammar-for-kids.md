@@ -196,7 +196,7 @@ Parents can comfortably teach topics 1–8. Case endings and verb forms are easi
 
 For children aged 8 to 15, the age when explicit grammar becomes useful, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. Students study Arabic reading and writing and Quran in junior and senior classes, along with math and STEM and soccer, for $190 per month from September to June.
 
-For younger children, our [Islamic kindergarten in Ottawa](/program) for ages 4 and 5 offers daily Arabic immersion, which is where the natural grammar of the early years comes from. To compare other options across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
+For younger children, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5 offers daily Arabic immersion, which is where the natural grammar of the early years comes from. To compare other options across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 
 ## Is QAF right for your family?
 

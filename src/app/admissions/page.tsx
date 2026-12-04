@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Admissions & Tuition 2026/27 · Islamic JK/SK",
+  title: "Admissions & Tuition 2026/27 · Islamic Preschool & JK/SK",
   alternates: { canonical: "/admissions" },
   description:
-    "Enrol your 4- or 5-year-old at QAF, Ottawa's Islamic kindergarten: $690/month, $190 resource fee, sibling discount. Book a tour; spaces are limited.",
+    "Enrol at QAF, Ottawa's Islamic preschool (ages 2.5–4) and kindergarten (ages 4–5): $690/month, sibling discount. Preschool spaces available now. Book a tour.",
 };
 
 export default function Admissions() {
@@ -18,8 +18,12 @@ export default function Admissions() {
             Admissions: 2026/2027
           </h1>
           <p className="text-text-light text-lg max-w-2xl mx-auto leading-relaxed">
-            A simple, transparent process to bring your child into the QAF family.
-            Four steps, no surprises.
+            A simple, transparent process to bring your child into the QAF family,
+            for our{" "}
+            <Link href="/islamic-preschool-ottawa" className="text-orange-dark font-medium hover:underline">preschool (ages 2.5&ndash;4)</Link>{" "}
+            and{" "}
+            <Link href="/islamic-kindergarten-ottawa" className="text-orange-dark font-medium hover:underline">JK and SK (ages 4&ndash;5)</Link>.
+            Four steps, no surprises. Preschool spaces are available now.
           </p>
         </div>
       </section>
@@ -89,7 +93,7 @@ export default function Admissions() {
               </thead>
               <tbody>
                 {[
-                  ["Monthly tuition (JK and SK)", "$690 / month"],
+                  ["Monthly tuition (Preschool, JK and SK)", "$690 / month"],
                   ["Annual resource & supplies fee", "$190 / year (non-refundable)"],
                   ["Application fee", "Contact us"],
                 ].map(([item, amount], i) => (

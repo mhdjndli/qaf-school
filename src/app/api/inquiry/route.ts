@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { addInquiry, type InquirySource } from "@/lib/store";
+import { addInquiry, isProgramChoice, type InquirySource } from "@/lib/store";
 
 const SOURCES: InquirySource[] = [
   "Google Search",
@@ -32,6 +32,7 @@ export async function POST(req: Request) {
   const wantsTour = body.wantsTour === true || body.wantsTour === "yes";
   const notesRaw = str(body.notes, 2000);
   const notes = notesRaw ? notesRaw : null;
+  const program = isProgramChoice(body.program) ? body.program : null;
   const sourceRaw = str(body.source, 40) as InquirySource;
   const source: InquirySource = SOURCES.includes(sourceRaw) ? sourceRaw : "Other";
 
@@ -42,6 +43,7 @@ export async function POST(req: Request) {
   if (!phone) missing.push("phone");
   if (!childFirstName) missing.push("childFirstName");
   if (!childLastName) missing.push("childLastName");
+  if (!program) missing.push("program");
   if (!childDob) missing.push("childDob");
   if (!expectedStartDate) missing.push("expectedStartDate");
 
@@ -64,6 +66,7 @@ export async function POST(req: Request) {
     wantsTour,
     notes,
     source,
+    program,
   });
 
   return NextResponse.json({ id: inquiry.id }, { status: 201 });

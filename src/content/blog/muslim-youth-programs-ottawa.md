@@ -108,6 +108,6 @@ In our experience, the best sign is simple: your child wants to go back next wee
 
 QAF is a good fit if you want a **steady weekly program** rather than occasional events, and if Nepean works for you. QAF Sunday Camp at 900 Dynes Rd, near Prince of Wales Drive, is for ages 8 to 15 and combines Quran, Arabic, math and STEM, and soccer each Sunday from 11 AM to 3 PM. It suits families in Nepean, Barrhaven, Centrepointe, Hunt Club and nearby neighbourhoods. QAF also runs Quran halaqat with a parent portal that shows attendance and hifz progress.
 
-It is not the right fit if your teen mainly wants an independent social scene with older peers, or if you live in Orléans or far west Kanata and a weekly drive is unrealistic. In that case, a youth program at your local masjid, or MYO's camps and hikes, may serve your child better. For younger children aged 4 and 5, our full-day [Islamic kindergarten in Ottawa](/program) is a separate weekday program.
+It is not the right fit if your teen mainly wants an independent social scene with older peers, or if you live in Orléans or far west Kanata and a weekly drive is unrealistic. In that case, a youth program at your local masjid, or MYO's camps and hikes, may serve your child better. For younger children aged 4 and 5, our full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) is a separate weekday program.
 
 > **Looking for a weekly program your child will look forward to?** See schedules, classes and registration for the [QAF Sunday Camp](/sunday-camp), or call or WhatsApp us with any questions.

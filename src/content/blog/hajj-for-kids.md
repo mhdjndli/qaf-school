@@ -122,7 +122,7 @@ Hajj is physically demanding, with heat, crowds and long walks. Saudi authoritie
 
 ## Is QAF right for your family?
 
-At QAF, the pillars of Islam, the prophets’ stories and duas like the talbiyah are part of regular learning. Our **full-day Islamic JK/SK** for ages 4 and 5 runs Monday to Friday, 9 AM to 3 PM, at 900 Dynes Rd in Nepean, with daily Arabic, Quran from Juz Amma and Islamic Studies, aligned with Ontario’s kindergarten curriculum. For ages 8–15, **QAF Sunday Camp** meets Sundays 11 AM to 3 PM for Quran, Arabic, STEM and soccer, $190 per month.
+At QAF, the pillars of Islam, the prophets’ stories and duas like the talbiyah are part of regular learning. Our **full-day Islamic JK/SK** for ages 4 and 5 runs Monday to Friday, 9 AM to 4 PM, at 900 Dynes Rd in Nepean, with daily Arabic, Quran from Juz Amma and Islamic Studies, aligned with Ontario’s kindergarten curriculum. For ages 8–15, **QAF Sunday Camp** meets Sundays 11 AM to 3 PM for Quran, Arabic, STEM and soccer, $190 per month.
 
 These programs suit families who can reach Nepean. If your child is 6 or 7, or you live at the far east or west end of the city, our guides to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) and [Quran programs for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) list closer options. Full details of the kindergarten are on our [Islamic JK/SK program](/program) page, and older children can join our [Sunday Quran and Arabic camp](/sunday-camp).
 

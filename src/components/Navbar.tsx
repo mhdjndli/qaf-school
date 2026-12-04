@@ -8,7 +8,8 @@ import { useState } from "react";
 const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/program", label: "JK/SK Program" },
+  { href: "/islamic-preschool-ottawa", label: "Preschool" },
+  { href: "/program", label: "JK/SK" },
   { href: "/sunday-camp", label: "Sunday Camp" },
   { href: "/admissions", label: "Admissions" },
   { href: "/faq", label: "FAQ" },

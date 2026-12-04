@@ -122,7 +122,7 @@ If you're comparing options, our guide to [Islamic schools in Ottawa](/blog/isla
 
 ## Is QAF right for your family?
 
-QAF fits families with a 4- or 5-year-old who want the duas, surahs and adab practised at home to be part of the school day too. [Our Islamic JK/SK program](/program) runs September to June, 9:00 AM to 3:00 PM, at 900 Dynes Rd, with daily Arabic, Quran and Islamic Studies in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 resource fee.
+QAF fits families with a 4- or 5-year-old who want the duas, surahs and adab practised at home to be part of the school day too. [Our Islamic JK/SK program](/program) runs September to June, 9:00 AM to 4:00 PM, at 900 Dynes Rd, with daily Arabic, Quran and Islamic Studies in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 resource fee.
 
 It isn't the right fit if your child is outside the 4–5 age range or the daily drive to Nepean doesn't work for you. The bedtime routine in this guide works anywhere, and older children aged 8–15 can build their Quran on Sundays at our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
 

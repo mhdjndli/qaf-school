@@ -136,7 +136,7 @@ Questions worth asking any provider:
 
 QAF Sunday Camp is a good fit if your child is 8 to 15, enjoys math and hands-on problem solving, and you also want regular Quran and Arabic with Muslim peers, all in one four-hour Sunday block in Nepean. It suits families who would otherwise drive to a separate STEM class and a separate weekend Islamic school.
 
-It is not a specialist robotics or coding program, so a child who wants competition-level robotics will still benefit from a dedicated club or FIRST LEGO League team. It is also not designed for children under 8; for 4- and 5-year-olds, our weekday [Islamic kindergarten in Ottawa](/program) builds early math and science through hands-on Montessori-inspired materials. Families comparing faith-based options can see [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) for alternatives across the city.
+It is not a specialist robotics or coding program, so a child who wants competition-level robotics will still benefit from a dedicated club or FIRST LEGO League team. It is also not designed for children under 8; for 4- and 5-year-olds, our weekday [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) builds early math and science through hands-on Montessori-inspired materials. Families comparing faith-based options can see [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) for alternatives across the city.
 
 ## The bottom line
 

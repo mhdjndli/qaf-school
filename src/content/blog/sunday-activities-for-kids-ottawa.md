@@ -168,7 +168,7 @@ QAF Sunday Camp suits families with children aged 8 to 15 who want one Sunday bl
 
 It is easiest for families in Nepean, Barrhaven, Centretown, Westboro and nearby areas, because the camp is at 900 Dynes Rd near Prince of Wales Drive. If you live in Orléans or Kanata, a weekend program closer to home may be more realistic; our [weekend Islamic schools](/blog/weekend-islamic-schools-ottawa) guide lists options across the city.
 
-It is not the right fit for children under 8. For ages 4 and 5, QAF's full-day [Islamic kindergarten in Ottawa](/program) runs Monday to Friday instead. And if your child already has a Sunday sports league from 11 to 3, a Saturday or weekday Quran class will work better.
+It is not the right fit for children under 8. For ages 4 and 5, QAF's full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) runs Monday to Friday instead. And if your child already has a Sunday sports league from 11 to 3, a Saturday or weekday Quran class will work better.
 
 ## Make Sunday the best day of the week
 

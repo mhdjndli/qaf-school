@@ -153,7 +153,7 @@ Parents can run most of this plan at home, but a qualified teacher adds two thin
 
 If you are in Ottawa, our overview of [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) compares weekday, weekend and online options, and the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) guide covers Sunday programs. For a child aged 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) at QAF runs Sundays from 11 AM to 3 PM at 900 Dynes Rd and includes Quran alongside Arabic, math and STEM, and soccer ($190/month, September–June). QAF also runs Quran halaqat with a parent portal that shows attendance and hifz progress, so you can see each week’s portion being checked.
 
-For younger children, the Quran in our [Islamic kindergarten in Ottawa](/program) focuses on short surahs from Juz Amma, which lines up with the gentle track above.
+For younger children, the Quran in our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) focuses on short surahs from Juz Amma, which lines up with the gentle track above.
 
 ## Is QAF right for your family?
 

@@ -155,7 +155,7 @@ Children learn the most from the second, fifth and tenth reading of a book. Keep
 
 ## Is QAF right for your family?
 
-Books at home work best alongside daily Arabic with a teacher. Our [Islamic kindergarten in Ottawa](/program) for ages 4 and 5 includes daily Arabic immersion within a full day, 9:00 AM to 3:00 PM, September to June, at 900 Dynes Rd in Nepean. Children build the listening and letter skills that make Arabic books feel familiar.
+Books at home work best alongside daily Arabic with a teacher. Our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5 includes daily Arabic immersion within a full day, 9:00 AM to 4:00 PM, September to June, at 900 Dynes Rd in Nepean. Children build the listening and letter skills that make Arabic books feel familiar.
 
 For ages 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Arabic reading and writing along with Quran, math and STEM, and soccer, on Sundays from 11 AM to 3 PM. To compare other programs, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 

@@ -129,9 +129,9 @@ Ask how the school shares updates. At QAF, parents use ClassDojo to see daily ph
 
 ## Is QAF right for your family?
 
-QAF may suit your family if you want a gentle, structured start to school in a full-day Islamic kindergarten for children aged 4 and 5. Drop-off is 8:45 to 9:00 AM, the day runs 9:00 AM to 3:00 PM, Monday to Friday, and pick-up is 3:00 to 3:15 PM, at 900 Dynes Rd in Nepean. The calm, Montessori-inspired morning, with a long work cycle from 9:20 to 11:00, gives new children time to settle into a predictable rhythm, and duas, Quran and Arabic are part of every day. You can read more on [our Islamic JK/SK program](/program) page or see [a day at QAF](/blog/what-a-day-looks-like-at-qaf).
+QAF may suit your family if you want a gentle, structured start to school in a full-day Islamic kindergarten for children aged 4 and 5. Drop-off is 8:45 to 9:00 AM, the day runs 9:00 AM to 4:00 PM, Monday to Friday, and pick-up is 4:00 to 4:15 PM, at 900 Dynes Rd in Nepean. The calm, Montessori-inspired morning, with a long work cycle from 9:20 to 11:00, gives new children time to settle into a predictable rhythm, and duas, Quran and Arabic are part of every day. You can read more on [our Islamic JK/SK program](/program) page or see [a day at QAF](/blog/what-a-day-looks-like-at-qaf).
 
-QAF is not the right fit if you need care before 8:45 AM or after 3:15 PM, a program for children under 4, or a school close to the east or far west end of the city. If location is your priority, our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compares options across the city.
+QAF is not the right fit if you need care before 8:45 AM or after 4:15 PM, or a school close to the east or far west end of the city. If location is your priority, our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compares options across the city. Younger siblings aged 2.5 to 4 can join our full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa).
 
 ## The bottom line
 

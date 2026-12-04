@@ -153,7 +153,7 @@ At QAF School, our full-day Islamic JK and SK classrooms at 900 Dynes Rd in Nepe
 
 ## Is QAF right for your family?
 
-QAF suits families in Ottawa with a child aged 4 or 5 who want a full-day, September-to-June kindergarten where Islamic Studies, Quran, duas and Arabic sit alongside a Montessori-inspired program aligned with Ontario's kindergarten curriculum. Days run 9:00 AM–3:00 PM, Monday to Friday, and tuition is $690 a month for 10 months plus a $190 resource fee. [Our Islamic JK/SK program](/program) explains the day in detail.
+QAF suits families in Ottawa with a child aged 4 or 5 who want a full-day, September-to-June kindergarten where Islamic Studies, Quran, duas and Arabic sit alongside a Montessori-inspired program aligned with Ontario's kindergarten curriculum. Days run 9:00 AM–4:00 PM, Monday to Friday, and tuition is $690 a month for 10 months plus a $190 resource fee. [Our Islamic JK/SK program](/program) explains the day in detail.
 
 It is less of a fit if your child is 6 or 7 (too old for JK/SK and too young for Sunday Camp), or if a daily drive to Nepean isn't practical; a local weekend program or [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) closer to home may suit you better. For 8- to 15-year-olds in public school, Sunday Camp is the lighter-touch option at $190 a month.
 

@@ -139,7 +139,7 @@ At QAF, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs at 900 D
 
 QAF Sunday Camp suits families with children aged 8 to 15 who want more than a Quran lesson: a full Sunday block (11 AM to 3 PM) that mixes Quran, Arabic reading and writing, math and STEM, and soccer, with Muslim friends in a structured setting. It works especially well for children in public or Catholic school during the week who need a regular Islamic community.
 
-It is probably not the right fit if your child is under 8 or over 15, if your only goal is intensive daily hifz (a dedicated halaqa or tutor will move faster), or if Sundays are already taken by other commitments. Families in Orléans or Kanata should also weigh the drive to Nepean against options closer to home. If your child is younger, our [Islamic kindergarten in Ottawa](/program) serves ages 4 and 5 on weekdays.
+It is probably not the right fit if your child is under 8 or over 15, if your only goal is intensive daily hifz (a dedicated halaqa or tutor will move faster), or if Sundays are already taken by other commitments. Families in Orléans or Kanata should also weigh the drive to Nepean against options closer to home. If your child is younger, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) serves ages 4 and 5 on weekdays.
 
 ## The bottom line
 

@@ -134,7 +134,7 @@ The Prophet ﷺ said that the one who is skilled in the Quran is with the noble,
 
 In Ottawa, families have options from mosque classes to weekend schools and private tutors; our guide to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) compares them, and [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) covers programs that fit alongside public school.
 
-At QAF, our [Islamic kindergarten in Ottawa](/program) (JK/SK, ages 4–5, Monday to Friday 9 AM–3 PM at 900 Dynes Rd) builds the foundations for reading through daily Arabic immersion, Quran from the short surahs of Juz Amma, and Islamic Studies, aligned with Ontario’s kindergarten curriculum. For ages 8–15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Quran and Arabic reading and writing, Sundays 11 AM–3 PM, $190/month from September to June.
+At QAF, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) (JK/SK, ages 4–5, Monday to Friday 9 AM–4 PM at 900 Dynes Rd) builds the foundations for reading through daily Arabic immersion, Quran from the short surahs of Juz Amma, and Islamic Studies, aligned with Ontario’s kindergarten curriculum. For ages 8–15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Quran and Arabic reading and writing, Sundays 11 AM–3 PM, $190/month from September to June.
 
 ## Is QAF right for your family?
 

@@ -99,7 +99,7 @@ Free settlement help is one of the best-kept secrets for new families. Two long-
 
 The first year after a move is when routines are easiest to set. A few choices make a big difference:
 
-- **Ages 4–5:** a full-day Islamic kindergarten gives children Quran, Arabic and Islamic manners every day while they adjust to a new country. [Our Islamic JK/SK program](/program) runs 9:00 AM to 3:00 PM, Monday to Friday, at 900 Dynes Rd. It is Montessori-inspired, aligned with Ontario's kindergarten curriculum and includes daily Arabic immersion. Tuition is $690 per month for 10 months plus a $190 annual resource fee, with a sibling discount.
+- **Ages 4–5:** a full-day Islamic kindergarten gives children Quran, Arabic and Islamic manners every day while they adjust to a new country. [Our Islamic JK/SK program](/program) runs 9:00 AM to 4:00 PM, Monday to Friday, at 900 Dynes Rd. It is Montessori-inspired, aligned with Ontario's kindergarten curriculum and includes daily Arabic immersion. Tuition is $690 per month for 10 months plus a $190 annual resource fee, with a sibling discount.
 - **Ages 8–15:** [QAF Sunday Camp](/sunday-camp) runs Sundays from 11 AM to 3 PM with Quran, Arabic reading and writing, math and STEM, and soccer, for $190 a month from September to June.
 - **Everyone:** keep the home language strong. Children who arrive speaking Arabic, Somali, Urdu or another language benefit from keeping it while they add English and French.
 

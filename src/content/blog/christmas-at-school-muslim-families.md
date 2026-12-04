@@ -116,7 +116,7 @@ Some families feel December is the moment their child most needs friends who sha
 
 For children aged 8–15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd. It combines Quran, Arabic reading and writing, math and STEM, and soccer in junior and senior classes, at $190 a month from September to June.
 
-For four- and five-year-olds, a full-day [Islamic kindergarten in Ottawa](/program) means the school calendar itself is built around Islamic identity, Quran and Arabic. QAF's JK/SK runs 9 AM to 3 PM, Monday to Friday, September to June. If you're weighing options, compare [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) and read our honest take on [Islamic school vs public school in Ontario](/blog/islamic-school-vs-public-school-ontario).
+For four- and five-year-olds, a full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) means the school calendar itself is built around Islamic identity, Quran and Arabic. QAF's JK/SK runs 9 AM to 4 PM, Monday to Friday, September to June. If you're weighing options, compare [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) and read our honest take on [Islamic school vs public school in Ontario](/blog/islamic-school-vs-public-school-ontario).
 
 ## Is QAF right for your family?
 

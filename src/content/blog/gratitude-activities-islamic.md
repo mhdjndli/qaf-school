@@ -191,7 +191,7 @@ For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) m
 
 ## Is QAF right for your family?
 
-QAF suits families within a reasonable drive of Nepean who want their 4- or 5-year-old to learn duas, Quran and good character every day in a full-day Islamic kindergarten. The day runs 9 AM to 3 PM, Monday to Friday, September to June. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available. It also suits public-school families with children aged 8 to 15 who want a weekly Islamic community on Sundays.
+QAF suits families within a reasonable drive of Nepean who want their 4- or 5-year-old to learn duas, Quran and good character every day in a full-day Islamic kindergarten. The day runs 9 AM to 4 PM, Monday to Friday, September to June. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available. It also suits public-school families with children aged 8 to 15 who want a weekly Islamic community on Sundays.
 
 It's not the right fit for children aged 6–7 or over 15, as we don't run programs for those ages. A long daily commute from Orléans or Kanata may also be too much. Wherever your child learns, the activities above work at home starting tonight.
 

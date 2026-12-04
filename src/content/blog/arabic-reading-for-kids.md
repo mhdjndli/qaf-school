@@ -172,7 +172,7 @@ Many families pair home practice with a weekly class. Ottawa's options include [
 
 QAF Sunday Camp is a weekly program for ages 8 to 15, every Sunday from 11 AM to 3 PM at 900 Dynes Rd in Nepean. Each Sunday includes an Arabic reading and writing class, along with Quran, math and STEM, and soccer, in separate junior and senior classes. Tuition is $190 per month from September to June, and no Arabic is needed at home.
 
-It suits children who attend school during the week and need a steady, structured weekly push on reading, plus families who want Arabic and Quran in one predictable block. It is not the right fit for children under 8 (for ages 4 and 5, see our [Islamic kindergarten in Ottawa](/program)), for families who cannot get to Nepean each Sunday, or for children who need intensive one-to-one help with a reading difficulty, where a specialist tutor is a better first step.
+It suits children who attend school during the week and need a steady, structured weekly push on reading, plus families who want Arabic and Quran in one predictable block. It is not the right fit for children under 8 (for ages 4 and 5, see our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa)), for families who cannot get to Nepean each Sunday, or for children who need intensive one-to-one help with a reading difficulty, where a specialist tutor is a better first step.
 
 ## The bottom line
 

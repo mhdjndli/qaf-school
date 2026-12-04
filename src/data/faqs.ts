@@ -31,11 +31,28 @@ export const faqData: FAQCategory[] = [
     ],
   },
   {
+    category: "Preschool (Ages 2.5\u20134)",
+    questions: [
+      {
+        q: "Do you have a preschool or daycare for children under 4?",
+        a: "Yes. QAF now runs a full-day Islamic preschool for children aged 2.5 to 4, Monday to Friday from 9:00 AM to 4:00 PM, and spaces are available now. Children learn duas, Arabic words and songs, and Islamic manners through play, then move into our JK and SK program when they reach kindergarten age.",
+      },
+      {
+        q: "How much is preschool?",
+        a: "Preschool tuition is $690 per month, the same as JK and SK. Ask us about the sibling discount.",
+      },
+      {
+        q: "Is QAF a licensed child care centre?",
+        a: "No. QAF is a private Islamic school, and our preschool is not a licensed child care centre. That means the reduced CWELCC fees and the City of Ottawa child care fee subsidy do not apply to QAF tuition.",
+      },
+    ],
+  },
+  {
     category: "Daily Life",
     questions: [
       {
         q: "What are your hours?",
-        a: "Drop-off is from 8:45 to 9:00 AM, and the school day runs from 9:00 AM to 3:00 PM, Monday to Friday. Pick-up is from 3:00 to 3:15 PM. We are closed on statutory holidays and major Islamic holidays. See our school calendar for the full schedule.",
+        a: "Drop-off is from 8:45 to 9:00 AM, and the school day runs from 9:00 AM to 4:00 PM, Monday to Friday. Pick-up is from 4:00 to 4:15 PM. We are closed on statutory holidays and major Islamic holidays. See our school calendar for the full schedule.",
       },
       {
         q: "Do you provide meals and snacks?",

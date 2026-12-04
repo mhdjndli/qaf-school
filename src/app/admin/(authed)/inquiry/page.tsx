@@ -1,4 +1,4 @@
-import { listInquiries } from "@/lib/store";
+import { listInquiries, PROGRAM_LABELS } from "@/lib/store";
 import {
   addToWaitlistAction,
   deleteInquiryAction,
@@ -77,6 +77,9 @@ export default async function AdminInquiryPage() {
                       <div className="text-text-light text-xs">
                         DOB {inq.childDob}
                       </div>
+                      {inq.program ? (
+                        <div className="text-orange-dark text-xs font-medium">{PROGRAM_LABELS[inq.program]}</div>
+                      ) : null}
                     </Td>
                     <Td>{inq.expectedStartDate}</Td>
                     <Td>{inq.wantsTour ? "Yes" : "No"}</Td>

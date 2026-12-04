@@ -105,7 +105,7 @@ At QAF, our **Sunday Camp** serves ages 8 to 15 on Sundays from 11 AM to 3 PM at
 
 ## Is QAF right for your family?
 
-QAF is a full-day Islamic kindergarten for **ages 4 and 5** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. The day runs 9:00 AM to 3:00 PM, Monday to Friday, September to June, with daily Arabic immersion, short surahs from Juz Amma, Islamic Studies and a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 annual resource fee.
+QAF is a full-day Islamic kindergarten for **ages 4 and 5** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. The day runs 9:00 AM to 4:00 PM, Monday to Friday, September to June, with daily Arabic immersion, short surahs from Juz Amma, Islamic Studies and a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 annual resource fee.
 
 It suits Arab families who want their young child to keep Arabic as a living, daily language while also getting ready for English-language Grade 1. It works best for families in Nepean, Barrhaven, Riverside South and nearby areas.
 

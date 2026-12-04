@@ -229,7 +229,7 @@ const corePosts: BlogPost[] = [
     faqs: [
       {
         q: "What ages does QAF Islamic School accept?",
-        a: "QAF offers Junior Kindergarten (JK) and Senior Kindergarten (SK) for children ages 4 and 5. Children should turn 4 by December 31 of the school year for JK.",
+        a: "QAF offers a full-day Islamic preschool for ages 2.5 to 4, and Junior Kindergarten (JK) and Senior Kindergarten (SK) for ages 4 and 5. Children should turn 4 by December 31 of the school year for JK.",
       },
       {
         q: "How much does QAF Islamic School cost?",
@@ -319,7 +319,7 @@ const corePosts: BlogPost[] = [
     faqs: [
       {
         q: "What time does drop-off and pick-up happen?",
-        a: "Drop-off is between 8:45 and 9:00 AM. The school day runs from 9:00 AM to 3:00 PM. Pick-up is from 3:00 to 3:15 PM. We ask all families to be punctual so we can begin our morning circle together.",
+        a: "Drop-off is between 8:45 and 9:00 AM. The school day runs from 9:00 AM to 4:00 PM. Pick-up is from 4:00 to 4:15 PM. We ask all families to be punctual so we can begin our morning circle together.",
       },
       {
         q: "Does my child need to bring lunch?",
@@ -454,7 +454,7 @@ const corePosts: BlogPost[] = [
       },
       {
         q: "What does QAF tuition include?",
-        a: "Tuition covers the full school day (9:00 AM to 3:00 PM), all instruction \u2014 Ontario-aligned academics, daily Arabic immersion, Quran, and Islamic Studies \u2014 plus Montessori-inspired classroom materials and daily communication through ClassDojo. The $190 resource fee covers consumable supplies for the year.",
+        a: "Tuition covers the full school day (9:00 AM to 4:00 PM), all instruction \u2014 Ontario-aligned academics, daily Arabic immersion, Quran, and Islamic Studies \u2014 plus Montessori-inspired classroom materials and daily communication through ClassDojo. The $190 resource fee covers consumable supplies for the year.",
       },
       {
         q: "When is tuition due and how do payments work?",
@@ -469,20 +469,20 @@ const corePosts: BlogPost[] = [
     excerpt:
       "When parents search for a \u201cMuslim daycare near me,\u201d they are really looking for four things: halal food, Islamic values, Arabic exposure, and people they trust. Here is how to evaluate your options in Ottawa \u2014 and when a kindergarten is the better fit.",
     metaDescription:
-      "Islamic daycare and Muslim preschool options in Ottawa for 2026, plus what to check (halal food, duas, Arabic, licensing) and when JK/SK fits better.",
+      "Islamic daycare and Muslim preschool options in Ottawa, including QAF's new Islamic preschool for ages 2.5–4, plus what to check: halal food, duas, Arabic, licensing.",
     image: "/gallery/IMG_1799.jpg",
     date: "September 4, 2026",
-    updated: "October 26, 2026",
+    updated: "December 4, 2026",
     category: "Choosing a School",
     relatedSlugs: ["islamic-schools-near-me-ottawa", "junior-kindergarten-ottawa-guide", "islamic-schools-in-ottawa-guide", "what-a-day-looks-like-at-qaf"],
     faqs: [
       {
         q: "Is there a Muslim daycare near me in Ottawa?",
-        a: "Options are still limited but growing. Verified programs include MAC Preschool and Childcare at 1085 Grenon Ave (a licensed centre in the west end), Marifah School's toddler care and preschool in Stittsville, and Montessori toddler and Casa programs at Blossom Montessori and the Islamic Montessori Academy on St. Laurent Blvd. Many families also use Muslim-run home daycares found through community networks. For children ages 4\u20135, there is another option many parents overlook: a full-day Islamic kindergarten like QAF School at 900 Dynes Rd, which provides a structured JK/SK education with Arabic, Quran, and Islamic values built into every day.",
+        a: "Options are still limited but growing. Verified programs include MAC Preschool and Childcare at 1085 Grenon Ave (a licensed centre in the west end), Marifah School's toddler care and preschool in Stittsville, and Montessori toddler and Casa programs at Blossom Montessori and the Islamic Montessori Academy on St. Laurent Blvd. Many families also use Muslim-run home daycares found through community networks. QAF School at 900 Dynes Rd also runs a full-day Islamic preschool for ages 2.5 to 4 (9:00 AM to 4:00 PM, spaces available now) and Islamic JK/SK for ages 4 and 5.",
       },
       {
-        q: "Is QAF School a daycare?",
-        a: "No \u2014 QAF is a private Islamic school offering Junior and Senior Kindergarten for ages 4 and 5, running 9:00 AM to 3:00 PM, September through June. Unlike daycare, children follow a structured Ontario-aligned academic program with daily Arabic immersion, Quran, and Montessori-inspired learning.",
+        q: "Does QAF have a preschool or daycare?",
+        a: "Yes. QAF runs a full-day Islamic preschool for children aged 2.5 to 4, Monday to Friday from 9:00 AM to 4:00 PM, at $690 a month, and spaces are available now. QAF is a private Islamic school, not a licensed child care centre, so CWELCC reduced fees and City of Ottawa fee subsidy do not apply. Children aged 4 and 5 attend our JK and SK program.",
       },
       {
         q: "What should I look for in an Islamic daycare or preschool?",

@@ -133,6 +133,6 @@ QAF does not run a March Break camp, so this is not a pitch for one. But many Ot
 
 If your child is 8 to 15, **QAF Sunday Camp** gives them that every week from September to June. It runs Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean, with Quran, Arabic reading and writing, math and STEM, and soccer, in junior and senior classes, for $190 a month. It suits families in Nepean, Barrhaven, Hunt Club and nearby areas. If you live in Orléans or far west Kanata, a program closer to home may be more realistic; our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) can help you compare.
 
-For children aged 4 and 5, our [Islamic kindergarten in Ottawa](/program) is a separate full-day weekday program.
+For children aged 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) is a separate full-day weekday program.
 
 > **Want your child around Muslim friends every week, not just on breaks?** See classes, schedule and registration for the [QAF Sunday Quran and Arabic camp in Ottawa](/sunday-camp), or call or WhatsApp us with questions.

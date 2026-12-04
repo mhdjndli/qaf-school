@@ -20,11 +20,11 @@ const SITE_URL = "https://qafschool.com";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Islamic School in Ottawa · Montessori JK & SK · QAF Islamic School",
+    default: "Islamic School in Ottawa · Preschool & Kindergarten · QAF School",
     template: "%s · QAF School",
   },
   description:
-    "QAF School is an Islamic school in Ottawa offering Junior & Senior Kindergarten (ages 4–5) with Montessori-inspired learning, daily Arabic immersion, Quran, and Islamic values. Book a tour today.",
+    "QAF School is an Islamic school in Ottawa for ages 2.5–5: a full-day Islamic preschool and Junior & Senior Kindergarten with daily Arabic, Quran and Montessori-inspired learning. Book a tour.",
   keywords: [
     "Islamic school Ottawa",
     "Islamic kindergarten Ottawa",
@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     "Montessori Islamic school",
     "JK SK Ottawa",
     "Islamic preschool Ottawa",
+    "Islamic daycare Ottawa",
+    "Muslim daycare Ottawa",
+    "Arabic kindergarten Ottawa",
     "Quran school for kids Ottawa",
   ],
   openGraph: {
@@ -40,9 +43,9 @@ export const metadata: Metadata = {
     locale: "en_CA",
     url: SITE_URL,
     siteName: "QAF School",
-    title: "Islamic School in Ottawa · JK & SK Kindergarten · QAF School",
+    title: "Islamic School in Ottawa · Preschool & Kindergarten · QAF School",
     description:
-      "Ottawa's Islamic Junior & Senior Kindergarten — Montessori-inspired learning, daily Arabic, Quran, and Islamic values for ages 4–5.",
+      "Ottawa's Islamic preschool and Junior & Senior Kindergarten: Montessori-inspired learning, daily Arabic, Quran and Islamic values for ages 2.5–5.",
     images: [
       {
         url: "/og.jpg",
@@ -54,9 +57,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Islamic School in Ottawa · JK & SK Kindergarten · QAF School",
+    title: "Islamic School in Ottawa · Preschool & Kindergarten · QAF School",
     description:
-      "Ottawa's Islamic Junior & Senior Kindergarten — Montessori-inspired learning, daily Arabic, Quran, and Islamic values for ages 4–5.",
+      "Ottawa's Islamic preschool and Junior & Senior Kindergarten: Montessori-inspired learning, daily Arabic, Quran and Islamic values for ages 2.5–5.",
     images: ["/og.jpg"],
   },
   robots: {
@@ -78,7 +81,7 @@ const schoolJsonLd = {
   name: "QAF School",
   alternateName: ["QAF Islamic School", "Qabas Academic Foundation"],
   description:
-    "Islamic school in Ottawa offering Junior and Senior Kindergarten (ages 4–5) with Montessori-inspired learning, daily Arabic immersion, Quran, and Islamic values.",
+    "Islamic school in Ottawa offering a full-day preschool (ages 2.5–4) and Junior and Senior Kindergarten (ages 4–5) with Montessori-inspired learning, daily Arabic immersion, Quran, and Islamic values.",
   url: SITE_URL,
   logo: `${SITE_URL}/logo.jpg`,
   image: `${SITE_URL}/og.jpg`,
@@ -102,7 +105,7 @@ const schoolJsonLd = {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       opens: "08:45",
-      closes: "15:15",
+      closes: "16:15",
     },
   ],
   sameAs: [

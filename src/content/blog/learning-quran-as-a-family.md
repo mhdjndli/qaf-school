@@ -116,7 +116,7 @@ Hand over leadership. Ask a teen to prepare a two-minute reflection on the focus
 
 A family halaqa is the heart of Quran learning, but children also need a teacher who corrects tajweed and sets a clear path. Our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) compares local formats for different ages and schedules.
 
-At QAF, children aged 8 to 15 study Quran every Sunday from 11 AM to 3 PM at 900 Dynes Rd in [our Sunday Quran and Arabic camp in Ottawa](/sunday-camp), alongside Arabic reading and writing, math and STEM, and soccer. QAF also runs Quran and hifz halaqat with a parent portal that shows attendance and hifz progress, which makes it easy to choose what to revise in your family halaqa each week. For 4- and 5-year-olds, our [Islamic kindergarten in Ottawa](/program) includes daily Quran with short surahs from Juz Amma, so your youngest arrives at the family circle with something to recite.
+At QAF, children aged 8 to 15 study Quran every Sunday from 11 AM to 3 PM at 900 Dynes Rd in [our Sunday Quran and Arabic camp in Ottawa](/sunday-camp), alongside Arabic reading and writing, math and STEM, and soccer. QAF also runs Quran and hifz halaqat with a parent portal that shows attendance and hifz progress, which makes it easy to choose what to revise in your family halaqa each week. For 4- and 5-year-olds, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) includes daily Quran with short surahs from Juz Amma, so your youngest arrives at the family circle with something to recite.
 
 ## Is QAF right for your family?
 

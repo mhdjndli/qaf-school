@@ -43,7 +43,7 @@ Route notes by neighbourhood:
 - **Centretown:** Bronson Ave south to Carling Ave, then Prince of Wales Dr. About 7 km.
 - **Westboro:** Churchill Ave to Carling Ave, then south on Fisher Ave and across Baseline Rd. About 7 km.
 
-For QAF's 8:45–9:00 AM drop-off window, leaving downtown by about 8:30 AM is usually comfortable. Pick-up runs 3:00–3:15 PM, before the evening rush builds on Prince of Wales Dr.
+For QAF's 8:45–9:00 AM drop-off window, leaving downtown by about 8:30 AM is usually comfortable. Pick-up runs 4:00–4:15 PM, before the evening rush builds on Prince of Wales Dr.
 
 ## No car? Transit and walking options
 
@@ -73,7 +73,7 @@ What they do not include is Quran, Arabic, or daily duas and adab. Downtown fami
 - **Arabic every day.** Daily Arabic immersion alongside English, during the years children pick up language most easily.
 - **Faith as routine.** Short surahs from Juz Amma, Islamic Studies, duas and adab are part of the day, not an extra.
 - **Ontario-aligned.** The program is aligned with Ontario's kindergarten curriculum, so children are ready for Grade 1 anywhere.
-- **Practical details.** The school day runs 9:00 AM to 3:00 PM, Monday to Friday, September to June. Tuition is $690 per month for 10 months plus a $190 resource fee ($7,090 a year), with a sibling discount. Families pack a halal, nut-free lunch and two snacks, and parents follow the day on ClassDojo.
+- **Practical details.** The school day runs 9:00 AM to 4:00 PM, Monday to Friday, September to June. Tuition is $690 per month for 10 months plus a $190 resource fee ($7,090 a year), with a sibling discount. Families pack a halal, nut-free lunch and two snacks, and parents follow the day on ClassDojo.
 
 ## Older kids: picking a Sunday
 

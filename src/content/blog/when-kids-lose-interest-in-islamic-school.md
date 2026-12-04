@@ -133,7 +133,7 @@ The Prophet ﷺ said: "Facilitate things to people, and do not make it hard for 
 
 If your child has outgrown or burned out on a traditional weekend class, a different format may help. QAF Sunday Camp, for ages 8–15, runs Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean, and mixes Quran and Arabic reading and writing with math and STEM and soccer. For many children, having sport and hands-on learning in the same day changes how Sunday feels. It runs September to June at $190 per month, in junior and senior classes.
 
-It is not the answer for every family. If your child is younger than 8, needs intensive daily hifz, or is dealing with significant anxiety, start with the right support first. If the drive to Nepean is long, compare the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) or [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) closer to home. Families with 4- and 5-year-olds can look at our [Islamic kindergarten in Ottawa](/program), or browse [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) for full-time options.
+It is not the answer for every family. If your child is younger than 8, needs intensive daily hifz, or is dealing with significant anxiety, start with the right support first. If the drive to Nepean is long, compare the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) or [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) closer to home. Families with 4- and 5-year-olds can look at our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), or browse [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) for full-time options.
 
 ## A hard season, not a final verdict
 

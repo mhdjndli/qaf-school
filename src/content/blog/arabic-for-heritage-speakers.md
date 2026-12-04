@@ -128,7 +128,7 @@ Ottawa has more options than many families realise.
 
 QAF Sunday Camp suits heritage speakers aged 8 to 15 who can talk in Arabic at home but need structured reading and writing, together with Quran and a peer group of other Muslim kids. Because it combines Arabic with STEM and soccer, it works well for children who resist "just another language class". It runs September to June at $190 per month.
 
-It is not the best fit if your child is under 8, if you want Arabic-only instruction several days a week, or if Nepean is too far for a weekly trip; a school board Saturday class or online tutor closer to home may suit you better. For 4- and 5-year-olds, our [Islamic kindergarten in Ottawa](/program) includes daily Arabic immersion, which helps young heritage speakers connect the Arabic they hear at home with letters and Fusha from the start.
+It is not the best fit if your child is under 8, if you want Arabic-only instruction several days a week, or if Nepean is too far for a weekly trip; a school board Saturday class or online tutor closer to home may suit you better. For 4- and 5-year-olds, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) includes daily Arabic immersion, which helps young heritage speakers connect the Arabic they hear at home with letters and Fusha from the start.
 
 ## Turn their spoken Arabic into a reading life
 

@@ -126,7 +126,7 @@ A few important details:
 
 ### Where QAF fits
 
-At QAF School in Ottawa, our full-day Islamic JK and SK program includes daily Arabic immersion alongside English instruction aligned with Ontario's Kindergarten Program, plus Quran from Juz Amma. For families raising trilingual children, it can give Arabic a strong classroom foundation in the early years before children move to an English, French immersion or French-language school for Grade 1. You can read more on our [program page](/program).
+At QAF School in Ottawa, our full-day Islamic JK and SK program includes daily Arabic immersion alongside English instruction aligned with Ontario's Kindergarten Program, plus Quran from Juz Amma. For families raising trilingual children, it can give Arabic a strong classroom foundation in the early years before children move to an English, French immersion or French-language school for Grade 1. You can read more on our [program page](/arabic-kindergarten-ottawa).
 
 ## When to seek help
 

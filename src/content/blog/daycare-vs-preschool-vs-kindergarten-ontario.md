@@ -70,7 +70,7 @@ Key features:
 - **Play-based learning:** Since September 2026 the curriculum (The Ontario Curriculum, Kindergarten, 2026) is organized into four strands: Belonging and Contributing, Self-Regulation and Well-Being, Foundations of Language and Mathematics, and Problem Solving and Innovating. We explain each in [The Ontario Kindergarten Program explained](/blog/ontario-kindergarten-program-explained).
 - **School hours:** Kindergarten follows the school day and calendar, so many families still need care before and after school and in the summer.
 
-Private kindergartens, including Islamic kindergartens, are also an option. They charge tuition and set their own hours. QAF's full-day JK/SK, for example, runs 9:00 a.m. to 3:00 p.m., Monday to Friday, from September to June, and follows Ontario's four frames with daily Arabic and Quran added.
+Private kindergartens, including Islamic kindergartens, are also an option. They charge tuition and set their own hours. QAF's full-day JK/SK, for example, runs 9:00 a.m. to 4:00 p.m., Monday to Friday, from September to June, and follows Ontario's four frames with daily Arabic and Quran added. For younger children, QAF also runs a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa) for ages 2.5 to 4, from 9:00 a.m. to 4:00 p.m. It is a private program, not a licensed child care centre, so CWELCC fees and subsidy don't apply.
 
 ## CWELCC and $10-a-day child care: where things stand
 

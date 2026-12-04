@@ -98,7 +98,7 @@ If you are considering one-to-one lessons, our guide to finding a [Quran tutor i
 
 ## Tajweed classes for children by age
 
-**Ages 4–6:** Look for a warm, play-friendly class where children copy the teacher’s sounds and learn short surahs. Terminology is not needed. In QAF’s [Islamic kindergarten in Ottawa](/program), for example, JK and SK children learn short surahs from Juz Amma by listening and repeating every school day.
+**Ages 4–6:** Look for a warm, play-friendly class where children copy the teacher’s sounds and learn short surahs. Terminology is not needed. In QAF’s [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), for example, JK and SK children learn short surahs from Juz Amma by listening and repeating every school day.
 
 **Ages 7–11:** This is the ideal window for formal tajweed. Children can read, enjoy spotting rules with colours, and can hold their mouth positions consciously. Weekly correction plus daily home practice works well.
 

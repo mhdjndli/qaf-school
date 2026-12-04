@@ -130,7 +130,7 @@ It is not a soccer league, but it gives children regular active play with Muslim
 
 QAF Sunday Camp suits children aged 8 to 15 who enjoy being active and also need regular Quran and Arabic with Muslim peers. It works well for families who cannot fit both a Sunday Islamic school and a separate sports program into the weekend, and for those living within a reasonable drive of Nepean.
 
-It is not a replacement for a competitive soccer team: a child who wants to play at a high level should join a club and may need to balance training with a Sunday program. It also does not serve children under 8; younger children can start in recreational club soccer, and 4- and 5-year-olds can join our weekday [Islamic kindergarten in Ottawa](/program). For other faith-based weekend options across the city, see our list of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa).
+It is not a replacement for a competitive soccer team: a child who wants to play at a high level should join a club and may need to balance training with a Sunday program. It also does not serve children under 8; younger children can start in recreational club soccer, and 4- and 5-year-olds can join our weekday [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa). For other faith-based weekend options across the city, see our list of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa).
 
 ## The bottom line
 

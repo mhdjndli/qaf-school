@@ -84,7 +84,7 @@ Sunday Camp is for ages 8 to 15, in junior and senior classes. Children study Qu
 
 ## Is QAF right for your Kanata family?
 
-For weekday kindergarten, QAF is a good fit for a smaller group of Kanata families: those with a 4- or 5-year-old whose daily route already passes through Nepean, or who strongly prefer our approach and accept the drive. Our full-day JK and SK runs from 9:00 AM to 3:00 PM, Monday to Friday, September to June, and is Montessori-inspired and aligned with Ontario’s kindergarten curriculum, with daily Arabic, Quran from Juz Amma, duas and adab. Tuition is $690 a month for 10 months plus a $190 annual resource fee.
+For weekday kindergarten, QAF is a good fit for a smaller group of Kanata families: those with a 4- or 5-year-old whose daily route already passes through Nepean, or who strongly prefer our approach and accept the drive. Our full-day JK and SK runs from 9:00 AM to 4:00 PM, Monday to Friday, September to June, and is Montessori-inspired and aligned with Ontario’s kindergarten curriculum, with daily Arabic, Quran from Juz Amma, duas and adab. Tuition is $690 a month for 10 months plus a $190 annual resource fee.
 
 For most Kanata families, a closer full-time school in Stittsville or Bells Corners, or a weekend school in Kanata, will be the more practical daily choice. For children aged 8 to 15, Sunday Camp is often the easiest way to be part of QAF from the west end. If you are weighing the bigger question first, our comparison of [Islamic school vs. public school in Ontario](/blog/islamic-school-vs-public-school-ontario) may help.
 

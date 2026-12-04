@@ -110,6 +110,14 @@ export default function ManualInquiryForm({ status }: { status: Status }) {
               />
             </Field>
           </div>
+          <Field label="Program">
+            <select name="program" defaultValue="" className={`${inputCls} bg-white`}>
+              <option value="">Not specified</option>
+              <option value="preschool">Preschool (2.5–4)</option>
+              <option value="jk">Junior Kindergarten</option>
+              <option value="sk">Senior Kindergarten</option>
+            </select>
+          </Field>
           <div className="grid sm:grid-cols-2 gap-3">
             <Field label="Date of birth *">
               <input

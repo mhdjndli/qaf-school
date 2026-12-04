@@ -3,10 +3,10 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Islamic JK & SK Program in Ottawa",
+  title: "Islamic JK & SK Program: Curriculum & Daily Schedule",
   alternates: { canonical: "/program" },
   description:
-    "Full-day JK and SK at QAF. Ontario curriculum, Montessori-inspired classroom, daily Arabic, Islamic values. See a day in the life and submit your inquiry.",
+    "Full-day Islamic JK and SK at QAF in Ottawa, 9 AM–4 PM: Ontario curriculum, Montessori-inspired classroom, daily Arabic and Islamic values. See the day and learning outcomes.",
 };
 
 export default function Program() {
@@ -21,16 +21,21 @@ export default function Program() {
           <p className="text-text-light text-lg max-w-2xl mx-auto leading-relaxed mb-8">
             A full-day, full-year kindergarten for children ages 4 and 5 where
             the Ontario curriculum meets Montessori-inspired learning, daily
-            Arabic, and a deeply Islamic environment.
+            Arabic, and a deeply Islamic environment. Have a younger child?
+            See our{" "}
+            <Link href="/islamic-preschool-ottawa" className="text-orange-dark font-medium hover:underline">
+              Islamic preschool for ages 2.5&ndash;4
+            </Link>
+            .
           </p>
 
           {/* Quick facts */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
             {[
               { label: "Ages", value: "4\u20135 (JK & SK)" },
-              { label: "Hours", value: "9:00 AM \u2013 3:00 PM" },
+              { label: "Hours", value: "9:00 AM \u2013 4:00 PM" },
               { label: "Tuition", value: "$690/month" },
-              { label: "Start", value: "September 2026" },
+              { label: "Start", value: "Enrolling now" },
             ].map((f, i) => (
               <div key={i} className="bg-warm-white rounded-lg p-4 border border-card-line">
                 <p className="text-xs text-text-light uppercase tracking-wide mb-1">{f.label}</p>
@@ -158,8 +163,8 @@ export default function Program() {
                   ["11:30 - 12:15 PM", "Lunch: bismillah, conversation in Arabic, adab at the table"],
                   ["12:15 - 1:30 PM", "Quiet time: rest for nappers, books and quiet work for others"],
                   ["1:30 - 2:15 PM", "Arabic lesson or Islamic Studies (alternates)"],
-                  ["2:15 - 3:00 PM", "Art, music, science exploration, or small-group enrichment"],
-                  ["3:00 - 3:15 PM", "Pick-up, closing dua, goodbye"],
+                  ["2:15 - 3:45 PM", "Art, music, science exploration, outdoor play, or small-group enrichment"],
+                  ["3:45 - 4:15 PM", "Closing circle, dua, and pick-up"],
                 ].map(([time, activity], i) => (
                   <tr key={i} className="border-b border-card-line last:border-0 hover:bg-orange/[0.03]">
                     <td className="py-3.5 px-6 font-semibold text-orange-dark whitespace-nowrap text-sm w-40">
@@ -295,7 +300,7 @@ export default function Program() {
             Submit an inquiry. We&rsquo;d love to show you around.
           </p>
           <Link
-            href="/inquiry"
+            href="/inquiry?program=jk"
             className="inline-block bg-white text-orange-dark px-8 py-4 rounded-lg font-bold text-lg hover:bg-cream transition-all hover:-translate-y-0.5 hover:shadow-lg"
           >
             Submit Inquiry &rarr;

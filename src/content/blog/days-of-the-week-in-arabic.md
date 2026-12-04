@@ -151,7 +151,7 @@ Short, playful practice works best. All of these take five minutes or less. For 
 
 ## How we teach the days at QAF
 
-At QAF, our [Islamic kindergarten in Ottawa](/program) includes daily Arabic immersion for JK and SK children (ages 4 and 5). Short daily routines like naming the day are exactly the kind of practice that turns words into everyday language. When a child says يَوْمُ الجُمُعَةِ and knows it means the day of gathering, they are learning Arabic, Islam and the calendar at once.
+At QAF, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) includes daily Arabic immersion for JK and SK children (ages 4 and 5). Short daily routines like naming the day are exactly the kind of practice that turns words into everyday language. When a child says يَوْمُ الجُمُعَةِ and knows it means the day of gathering, they are learning Arabic, Islam and the calendar at once.
 
 For older children, our [QAF Sunday Camp in Ottawa](/sunday-camp) runs on, fittingly, يَوْمُ الأَحَدِ: Sundays from 11 AM to 3 PM for ages 8 to 15, with Arabic reading and writing, Quran, math and STEM, and soccer. If you're comparing programs, our overview of [Arabic school options in Ottawa](/blog/arabic-classes-for-kids-ottawa) lists options for different ages and budgets.
 
@@ -159,7 +159,7 @@ For older children, our [QAF Sunday Camp in Ottawa](/sunday-camp) runs on, fitti
 
 QAF is a good fit if your child is 4 or 5, you live within reach of 900 Dynes Rd in Nepean, and you want a full-day, September-to-June kindergarten where Arabic, Quran and Islamic manners are part of every day, alongside Ontario's kindergarten curriculum. Families who want their child to hear and use Arabic daily, not just once a week, tend to appreciate it most.
 
-It isn't the right fit for every family. If your child is younger than 4, between 6 and 7, or you live across the city in Orléans or Kanata, a daily commute may not make sense. In that case, a weekend program, your board's International Languages classes or a home routine like the one above is a strong option. Our guide to [teaching Arabic at home](/blog/teach-arabic-at-home) and our roundup of [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) can help you weigh the choices.
+It isn't the right fit for every family. If your child is between 6 and 7, or you live across the city in Orléans or Kanata, a daily commute may not make sense. In that case, a weekend program, your board's International Languages classes or a home routine like the one above is a strong option. Our guide to [teaching Arabic at home](/blog/teach-arabic-at-home) and our roundup of [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) can help you weigh the choices. For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa).
 
 ## The bottom line
 

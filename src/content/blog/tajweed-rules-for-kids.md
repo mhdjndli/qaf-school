@@ -32,7 +32,7 @@ The best age to start tajweed is as soon as your child begins reciting, but how 
 | 10–12 | Full beginner rule set, with reasons | Applies noon/meem sakinah and madd rules reliably |
 | 13+ | Classical texts and detailed rules | May study texts like *Tuhfat al-Atfal* with a qualified teacher |
 
-At QAF’s [Islamic kindergarten in Ottawa](/program), for example, four- and five-year-olds learning short surahs from Juz Amma are taught to copy the teacher’s sounds exactly. They are not taught terms like “ikhfa”; they simply hear and repeat the correct sound until it becomes natural.
+At QAF’s [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), for example, four- and five-year-olds learning short surahs from Juz Amma are taught to copy the teacher’s sounds exactly. They are not taught terms like “ikhfa”; they simply hear and repeat the correct sound until it becomes natural.
 
 ## Rule 1: Say each letter from its correct place (makharij)
 

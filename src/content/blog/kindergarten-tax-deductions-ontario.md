@@ -129,9 +129,9 @@ In practice, this rarely applies to schools that charge set tuition. Do not assu
 
 ## Is QAF right for your family?
 
-QAF is a full-day Islamic kindergarten for children aged 4 and 5, running 9:00 AM to 3:00 PM, Monday to Friday, at 900 Dynes Rd in Nepean. Tuition is $690 a month for 10 months plus a $190 annual resource fee, or $7,090 a year, with a sibling discount. It suits families who want Quran, daily Arabic immersion and Islamic manners woven into a Montessori-inspired day aligned with Ontario's kindergarten curriculum. You can see the full day on [our Islamic JK/SK program](/program) page.
+QAF is a full-day Islamic kindergarten for children aged 4 and 5, running 9:00 AM to 4:00 PM, Monday to Friday, at 900 Dynes Rd in Nepean. Tuition is $690 a month for 10 months plus a $190 annual resource fee, or $7,090 a year, with a sibling discount. It suits families who want Quran, daily Arabic immersion and Islamic manners woven into a Montessori-inspired day aligned with Ontario's kindergarten curriculum. You can see the full day on [our Islamic JK/SK program](/program) page.
 
-It is not the right fit if you need full-day care beyond 3:15 PM, care for children under 4, or a school close to the east or far west end. If you are weighing options, our guides to [private kindergarten in Ottawa](/blog/private-kindergarten-ottawa) and [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compare the choices. For how tuition is structured, see [Ottawa Islamic school fees explained](/blog/ottawa-islamic-school-fees-explained). For questions about documentation for tax purposes, ask our office directly, then confirm how to use it with the CRA or your tax preparer.
+It is not the right fit if you need full-day care beyond 4:15 PM, care for children under 4, or a school close to the east or far west end. If you are weighing options, our guides to [private kindergarten in Ottawa](/blog/private-kindergarten-ottawa) and [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compare the choices. For how tuition is structured, see [Ottawa Islamic school fees explained](/blog/ottawa-islamic-school-fees-explained). For questions about documentation for tax purposes, ask our office directly, then confirm how to use it with the CRA or your tax preparer.
 
 ## The bottom line
 

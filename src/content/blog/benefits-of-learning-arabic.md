@@ -131,7 +131,7 @@ Home practice builds love; a teacher builds skill. Look for a real curriculum, l
 
 Ottawa has several routes. The Ottawa-Carleton District School Board's [International & Indigenous Languages program](https://www.ocdsb.ca/programs-learning/continuing-education/international-languages-program/international-indigenous-languages-elementary-program) lists Arabic for JK to Grade 8 in 2026–2027, with in-person Saturday classes and virtual options. For a full comparison of weekday, weekend and community options, see our guide to [Arabic classes and programs for Ottawa kids](/blog/arabic-classes-for-kids-ottawa).
 
-At QAF, our [Islamic kindergarten in Ottawa](/program) is a full-day JK/SK program for ages 4 and 5 at 900 Dynes Rd in Nepean, with daily Arabic immersion, Quran from Juz Amma, duas and Islamic Studies alongside Ontario's kindergarten curriculum. Daily exposure during these years is one of the most effective ways to make Arabic feel natural.
+At QAF, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) is a full-day JK/SK program for ages 4 and 5 at 900 Dynes Rd in Nepean, with daily Arabic immersion, Quran from Juz Amma, duas and Islamic Studies alongside Ontario's kindergarten curriculum. Daily exposure during these years is one of the most effective ways to make Arabic feel natural.
 
 For ages 8 to 15, our [Sunday Arabic camp in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM, September to June, with Arabic reading and writing, Quran, math and STEM, and soccer, at $190 a month.
 
@@ -139,7 +139,7 @@ For ages 8 to 15, our [Sunday Arabic camp in Ottawa](/sunday-camp) runs Sundays 
 
 QAF is a strong fit if you live in or near Nepean, your child is 4 or 5, and you want Arabic to be part of every school day rather than an extra. Families who value the spiritual benefits above, understanding Quran and salah from the very beginning, tend to feel at home with our approach. For children aged 8 to 15 who attend another school during the week, Sunday Camp offers a once-a-week dose of Arabic and Quran in a lively, active setting.
 
-QAF isn't the right fit if your child is 6 or 7 or younger than 4, since our programs don't serve those ages, or if a daily drive to Nepean isn't practical. In that case, a weekend class near you plus daily home practice can still deliver many of these benefits. Our overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) is a good place to start.
+QAF isn't the right fit if your child is 6 or 7, since our programs don't serve that age, or if a daily drive to Nepean isn't practical. In that case, a weekend class near you plus daily home practice can still deliver many of these benefits. Our overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) is a good place to start. For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa).
 
 ## The bottom line
 

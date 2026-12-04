@@ -190,7 +190,7 @@ In our classroom, we’ve found that a story told well is often the doorway to a
 
 ## Is QAF right for your family?
 
-QAF suits families in Ottawa who want Quran, Arabic and Islamic values woven into their child’s week, not added as an afterthought. For ages 4–5, that means a full-day JK/SK program, Monday to Friday, 9 AM–3 PM at 900 Dynes Rd, aligned with Ontario’s kindergarten curriculum ($690/month for 10 months plus a $190 resource fee). For ages 8–15, Sunday Camp runs 11 AM–3 PM for $190/month, with Quran, Arabic, STEM and soccer.
+QAF suits families in Ottawa who want Quran, Arabic and Islamic values woven into their child’s week, not added as an afterthought. For ages 4–5, that means a full-day JK/SK program, Monday to Friday, 9 AM–4 PM at 900 Dynes Rd, aligned with Ontario’s kindergarten curriculum ($690/month for 10 months plus a $190 resource fee). For ages 8–15, Sunday Camp runs 11 AM–3 PM for $190/month, with Quran, Arabic, STEM and soccer.
 
 It may not suit you if your child is 6 or 7, between our two programs, or if you live far from Nepean and need something close to home. In that case, a local mosque class plus Quran stories every night at home is a wonderful combination.
 

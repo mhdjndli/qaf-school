@@ -199,9 +199,9 @@ For older children, our [Sunday Arabic and Quran program in Ottawa](/sunday-camp
 
 ## Is QAF right for your family?
 
-QAF suits families who want Arabic to be a daily habit rather than a weekend extra. If your child is 4 or 5 and you can reach Nepean easily, our full-day kindergarten (September to June, 9 AM to 3 PM) gives them Arabic, Quran and Islamic Studies every day alongside Ontario's kindergarten curriculum. If your child is 8 to 15 and in public school during the week, Sunday Camp adds structured Arabic and Quran for $190 a month.
+QAF suits families who want Arabic to be a daily habit rather than a weekend extra. If your child is 4 or 5 and you can reach Nepean easily, our full-day kindergarten (September to June, 9 AM to 4 PM) gives them Arabic, Quran and Islamic Studies every day alongside Ontario's kindergarten curriculum. If your child is 8 to 15 and in public school during the week, Sunday Camp adds structured Arabic and Quran for $190 a month.
 
-It's not the right fit if your child is between 6 and 7, or under 4, since our programs don't cover those ages. Families in the far east or west end may also find the drive too long for a daily program. In that case, the games in this post plus a local weekend class or your school board's International Languages program can carry a lot. Our comparison of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) can help you find options closer to home.
+It's not the right fit if your child is between 6 and 7, since our programs don't cover that age. For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa). Families in the far east or west end may also find the drive too long for a daily program. In that case, the games in this post plus a local weekend class or your school board's International Languages program can carry a lot. Our comparison of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) can help you find options closer to home.
 
 ## The bottom line
 

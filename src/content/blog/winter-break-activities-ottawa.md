@@ -147,7 +147,7 @@ The winter break is short, and the next stretch of the year comes quickly.
 
 Many parents notice over the break how much their children enjoy time with other Muslim kids. If you want that every week, a [weekend Islamic school in Ottawa](/blog/weekend-islamic-schools-ottawa) is the simplest way to keep it going once school starts again.
 
-For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. It covers Quran, Arabic reading and writing, math and STEM, and soccer, at $190 a month from September to June. For four- and five-year-olds, our full-day [Islamic JK/SK program](/program) runs 9 AM to 3 PM on weekdays, with daily Arabic immersion and Quran.
+For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. It covers Quran, Arabic reading and writing, math and STEM, and soccer, at $190 a month from September to June. For four- and five-year-olds, our full-day [Islamic JK/SK program](/program) runs 9 AM to 4 PM on weekdays, with daily Arabic immersion and Quran.
 
 ## Is QAF right for your family?
 

@@ -120,7 +120,7 @@ If you are not ready to change schools at all, a weekend program can add Quran a
 
 ## Is QAF right for your family?
 
-QAF is a full-day Islamic Junior and Senior Kindergarten for four- and five-year-olds at 900 Dynes Rd in Nepean, running September to June, Monday to Friday, 9:00 AM to 3:00 PM. The day combines a Montessori-inspired morning work cycle with daily Arabic immersion, Quran from Juz Amma, Islamic Studies, duas and adab, and is aligned with Ontario's kindergarten curriculum. Tuition is $690 per month for ten months plus a $190 annual resource fee, with a sibling discount.
+QAF is a full-day Islamic Junior and Senior Kindergarten for four- and five-year-olds at 900 Dynes Rd in Nepean, running September to June, Monday to Friday, 9:00 AM to 4:00 PM. The day combines a Montessori-inspired morning work cycle with daily Arabic immersion, Quran from Juz Amma, Islamic Studies, duas and adab, and is aligned with Ontario's kindergarten curriculum. Tuition is $690 per month for ten months plus a $190 annual resource fee, with a sibling discount.
 
 QAF can be a good fit mid-year if your child is in JK or SK, you live within a reasonable drive of Nepean, and you want faith and Arabic woven through the whole day. It is not the right fit if your child is in Grade 1 or above, or if a daily drive to Dynes Rd is unrealistic. For older children aged 8 to 15, our Sunday Camp may be a better route. Whether a mid-year spot is available depends on current space, so ask us directly and we will give you a straight answer. You can read more about [our Islamic JK/SK program](/program).
 

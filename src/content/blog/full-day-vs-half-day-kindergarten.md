@@ -102,9 +102,9 @@ For broader preparation, see our [JK readiness checklist](/blog/jk-readiness-che
 
 ## Is QAF right for your family?
 
-[QAF School](/program) runs a full-day Islamic JK and SK program for children aged 4 and 5 at 900 Dynes Rd in Nepean, Ottawa. Drop-off is 8:45 to 9:00 a.m., the day runs 9:00 a.m. to 3:00 p.m., Monday to Friday, and pick-up is 3:00 to 3:15 p.m. The day balances a Montessori-inspired morning work cycle (9:20 to 11:00) and lunch with daily Arabic immersion, Quran, duas and adab, aligned with Ontario's kindergarten curriculum. See [what a day looks like at QAF](/blog/what-a-day-looks-like-at-qaf).
+[QAF School](/program) runs a full-day Islamic JK and SK program for children aged 4 and 5 at 900 Dynes Rd in Nepean, Ottawa. Drop-off is 8:45 to 9:00 a.m., the day runs 9:00 a.m. to 4:00 p.m., Monday to Friday, and pick-up is 4:00 to 4:15 p.m. The day balances a Montessori-inspired morning work cycle (9:20 to 11:00) and lunch with daily Arabic immersion, Quran, duas and adab, aligned with Ontario's kindergarten curriculum. See [what a day looks like at QAF](/blog/what-a-day-looks-like-at-qaf).
 
-QAF suits families who want a full, structured Islamic school day for a four- or five-year-old. It may not suit you if you need a half-day-only program, care before 8:45 a.m. or after 3:15 p.m., or a school close to the east or west end of the city. In that case, compare other [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide), or consider public kindergarten plus [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa). Tuition is $690 a month for 10 months plus a $190 annual resource fee.
+QAF suits families who want a full, structured Islamic school day for a four- or five-year-old. It may not suit you if you need a half-day-only program, care before 8:45 a.m. or after 4:15 p.m., or a school close to the east or west end of the city. In that case, compare other [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide), or consider public kindergarten plus [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa). Tuition is $690 a month for 10 months plus a $190 annual resource fee.
 
 ## The bottom line
 

@@ -126,13 +126,13 @@ Wudu goes hand in hand with prayer. Our guide to [teaching kids salah](/blog/tea
 
 ## Learning wudu at QAF in Ottawa
 
-Children learn wudu fastest when they see it practised every day by peers and teachers. At QAF School in Nepean, Islamic Studies and adab are part of every day in our full-day [Islamic kindergarten in Ottawa](/program) for ages 4 and 5, alongside Quran, duas and Arabic immersion. For older children in public school, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) (ages 8–15, Sundays 11 AM–3 PM) builds Quran and Arabic skills alongside math, STEM and soccer.
+Children learn wudu fastest when they see it practised every day by peers and teachers. At QAF School in Nepean, Islamic Studies and adab are part of every day in our full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5, alongside Quran, duas and Arabic immersion. For older children in public school, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) (ages 8–15, Sundays 11 AM–3 PM) builds Quran and Arabic skills alongside math, STEM and soccer.
 
 Comparing options? Our overview of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) covers full-time schools, and [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) covers Saturday and Sunday programs.
 
 ## Is QAF right for your family?
 
-QAF's JK/SK program suits families with a 4- or 5-year-old who want wudu, salah and adab woven into a full school day, Monday to Friday, 9:00 AM to 3:00 PM, September to June, at 900 Dynes Rd. Tuition is $690 a month for 10 months plus a $190 annual resource fee. For 8- to 15-year-olds, Sunday Camp runs September to June at $190 a month.
+QAF's JK/SK program suits families with a 4- or 5-year-old who want wudu, salah and adab woven into a full school day, Monday to Friday, 9:00 AM to 4:00 PM, September to June, at 900 Dynes Rd. Tuition is $690 a month for 10 months plus a $190 annual resource fee. For 8- to 15-year-olds, Sunday Camp runs September to June at $190 a month.
 
 It's not the right fit for children aged 6 or 7, who fall between our two programs, or for families for whom the drive to Nepean isn't practical. In that case, the steps above at home, plus a masjid program nearby, will serve your child well.
 

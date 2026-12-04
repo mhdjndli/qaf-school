@@ -13,7 +13,7 @@ This guide shows what is actually within a short drive. It covers weekday and we
 
 | Option | Type | Ages | When | Where | From South Keys by car* |
 |---|---|---|---|---|---|
-| QAF School | Full-day Islamic JK/SK | 4–5 | Mon–Fri, 9:00 AM–3:00 PM | 900 Dynes Rd | About 10–15 min |
+| QAF School | Full-day Islamic JK/SK | 4–5 | Mon–Fri, 9:00 AM–4:00 PM | 900 Dynes Rd | About 10–15 min |
 | Albayan School 1 (AMA) | Quran reading and memorization | 6–16 | Tue and Thu, 6–8 PM | 1216 Hunt Club Rd | About 5 min |
 | Albayan School 2 (AMA) | Quran school | Boys 6–9, girls 6+ | Sun, 10:30 AM–1:00 PM | 1216 Hunt Club Rd | About 5 min |
 | Iqraa Southkeys (AMA + OCDSB) | Arabic, then Quran and Islamic Studies | JK–Grade 8 | Sat, 9:30 AM–2:30 PM | Blossom Park Public School | About 5–10 min |
@@ -69,7 +69,7 @@ If you are weighing the boards against each other, [Ottawa's school boards compa
 
 For a four- or five-year-old, the main full-time Islamic option within a short drive is [our Islamic JK/SK program](/program) at 900 Dynes Rd. Here is what a South Keys family is actually signing up for:
 
-- **Hours:** drop-off 8:45–9:00 AM, school day 9:00 AM–3:00 PM, pick-up 3:00–3:15 PM, Monday to Friday, September to June.
+- **Hours:** drop-off 8:45–9:00 AM, school day 9:00 AM–4:00 PM, pick-up 4:00–4:15 PM, Monday to Friday, September to June.
 - **Learning:** a Montessori-inspired classroom with a long morning work cycle (9:20–11:00), aligned with Ontario's kindergarten curriculum.
 - **Faith and language:** daily Arabic immersion, short surahs from Juz Amma, Islamic Studies, everyday duas and adab.
 - **Practicalities:** families pack a halal, nut-free lunch and two snacks. Parents get daily photos, updates and teacher messages through ClassDojo.

@@ -115,7 +115,7 @@ The Prophet ﷺ said: “The best among you are those who learn the Qur’an and
 
 QAF is a good fit if you live in or near Nepean, Barrhaven, Centretown or the south end and want a hifz path that fits around regular school. Our halaqat give parents visibility through the attendance and progress portal, and Sunday Camp suits children aged 8 to 15 who benefit from Quran alongside Arabic, STEM and sport with friends.
 
-QAF is probably not the right fit if your child is ready for a full-time hifz school with a page-a-day target, or if you live in Orléans or Kanata and a weekly drive to 900 Dynes Rd is not realistic. In that case, a program closer to home that your child can attend every week will serve them better. For younger children aged 4 and 5, our [Islamic kindergarten in Ottawa](/program) includes daily Quran with short surahs from Juz Amma, which is a gentle first step before formal hifz. You can also compare [Ottawa’s Islamic schools](/blog/islamic-schools-in-ottawa-guide) side by side.
+QAF is probably not the right fit if your child is ready for a full-time hifz school with a page-a-day target, or if you live in Orléans or Kanata and a weekly drive to 900 Dynes Rd is not realistic. In that case, a program closer to home that your child can attend every week will serve them better. For younger children aged 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) includes daily Quran with short surahs from Juz Amma, which is a gentle first step before formal hifz. You can also compare [Ottawa’s Islamic schools](/blog/islamic-schools-in-ottawa-guide) side by side.
 
 ## Choosing your hifz path
 

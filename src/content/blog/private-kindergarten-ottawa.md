@@ -111,7 +111,7 @@ For Muslim families, a private Islamic kindergarten adds things a public or secu
 
 When comparing Islamic kindergartens, look at how much time goes to each area each day, not just the list of subjects. Ask how Quran is taught to 4-year-olds, whether Arabic is used in real conversation or only as vocabulary lessons, and how academics line up with Ontario expectations. Our [Islamic kindergarten checklist](/blog/choosing-islamic-kindergarten-checklist) turns this into a simple scorecard.
 
-At [our Islamic JK/SK program](/program) in Nepean, the day runs 9:00 AM to 3:00 PM, Monday to Friday, with drop-off from 8:45. It is Montessori-inspired, with a long morning work cycle, aligned with Ontario's kindergarten curriculum, and includes daily Arabic immersion, Quran, Islamic Studies, duas and adab. The school is nut-free, and families pack halal lunches and snacks.
+At [our Islamic JK/SK program](/program) in Nepean, the day runs 9:00 AM to 4:00 PM, Monday to Friday, with drop-off from 8:45. It is Montessori-inspired, with a long morning work cycle, aligned with Ontario's kindergarten curriculum, and includes daily Arabic immersion, Quran, Islamic Studies, duas and adab. The school is nut-free, and families pack halal lunches and snacks.
 
 ## Questions parents ask about timing and admissions
 
@@ -129,9 +129,9 @@ Yes. Your child keeps the right to attend your local public school. If the priva
 
 ## Is QAF right for your family?
 
-QAF is a good fit if you want a full-day Islamic kindergarten for a child aged 4 or 5, with Arabic, Quran and Islamic manners woven through every day, in a calm Montessori-inspired classroom. It suits families who can reach 900 Dynes Rd, near Prince of Wales Drive in Nepean, for an 8:45 to 9:00 AM drop-off and a 3:00 to 3:15 PM pick-up. Parents who like daily updates appreciate ClassDojo photos and messages.
+QAF is a good fit if you want a full-day Islamic kindergarten for a child aged 4 or 5, with Arabic, Quran and Islamic manners woven through every day, in a calm Montessori-inspired classroom. It suits families who can reach 900 Dynes Rd, near Prince of Wales Drive in Nepean, for an 8:45 to 9:00 AM drop-off and a 4:00 to 4:15 PM pick-up. Parents who like daily updates appreciate ClassDojo photos and messages.
 
-QAF is **not** the right fit if you need a program for children under 4, a school that continues past SK, or care beyond 3:15 PM. If you live in Orléans, Kanata or farther, the daily drive may be too much. In that case, look at closer options in our guide to [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide), or add Quran and Arabic on weekends. For older siblings aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays at the same address.
+QAF is **not** the right fit if you need a school that continues past SK, or care beyond 4:15 PM. If you live in Orléans, Kanata or farther, the daily drive may be too much. In that case, look at closer options in our guide to [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide), or add Quran and Arabic on weekends. For younger children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa). For older siblings aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays at the same address.
 
 ## The bottom line
 

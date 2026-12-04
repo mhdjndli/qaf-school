@@ -142,7 +142,7 @@ For winter weekends once the gear is ready, our list of [things to do with kids 
 
 ## Is QAF right for your family?
 
-[QAF School](/program) runs a full-day Islamic JK and SK program for children aged 4 and 5 at 900 Dynes Rd in Nepean, near Prince of Wales Drive. Drop-off is 8:45 to 9:00 a.m. and pick-up is 3:00 to 3:15 p.m.. Parents can message the teacher on ClassDojo with questions about what to send for winter days.
+[QAF School](/program) runs a full-day Islamic JK and SK program for children aged 4 and 5 at 900 Dynes Rd in Nepean, near Prince of Wales Drive. Drop-off is 8:45 to 9:00 a.m. and pick-up is 4:00 to 4:15 p.m.. Parents can message the teacher on ClassDojo with questions about what to send for winter days.
 
 QAF suits families who want a full-day, Montessori-inspired Islamic kindergarten aligned with Ontario's kindergarten curriculum, with daily Arabic and Quran. It may not suit you if your child is outside the 4–5 age range or if a daily winter drive to Nepean from the far east or west end is not practical. In that case, see [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide), or pair your local school with [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa). Tuition is $690 a month for 10 months plus a $190 annual resource fee.
 

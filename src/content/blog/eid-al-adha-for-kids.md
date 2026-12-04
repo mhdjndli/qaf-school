@@ -169,8 +169,8 @@ With Eid expected on a Sunday, many families will spend the afternoon visiting r
 
 ## Is QAF right for your family?
 
-QAF offers two programs where Eid al-Adha is part of the year’s learning. Our **full-day Islamic JK/SK** for ages 4 and 5 runs 9 AM to 3 PM, Monday to Friday, at 900 Dynes Rd in Nepean, with daily Arabic, Quran from Juz Amma, Islamic Studies and a Montessori-inspired classroom aligned with Ontario’s kindergarten curriculum. Tuition is $690 per month for ten months plus a $190 annual resource fee. **QAF Sunday Camp** for ages 8–15 meets Sundays 11 AM to 3 PM with Quran, Arabic, STEM and soccer for $190 per month.
+QAF offers two programs where Eid al-Adha is part of the year’s learning. Our **full-day Islamic JK/SK** for ages 4 and 5 runs 9 AM to 4 PM, Monday to Friday, at 900 Dynes Rd in Nepean, with daily Arabic, Quran from Juz Amma, Islamic Studies and a Montessori-inspired classroom aligned with Ontario’s kindergarten curriculum. Tuition is $690 per month for ten months plus a $190 annual resource fee. **QAF Sunday Camp** for ages 8–15 meets Sundays 11 AM to 3 PM with Quran, Arabic, STEM and soccer for $190 per month.
 
-Both suit families who can reach Nepean easily. If your child is 6 or 7, or you live far from Dynes Road, our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compares other options across the city, and our [Islamic kindergarten in Ottawa](/program) page has the full JK/SK details.
+Both suit families who can reach Nepean easily. If your child is 6 or 7, or you live far from Dynes Road, our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compares other options across the city, and our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) page has the full JK/SK details.
 
 > **Want your child to learn the stories behind Eid in a warm Islamic classroom?** [Book a visit to QAF](/inquiry) to see our JK/SK or ask about Sunday Camp, or call or WhatsApp us.

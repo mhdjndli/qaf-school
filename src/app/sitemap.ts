@@ -6,6 +6,9 @@ const SITE_URL = "https://qafschool.com";
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { path: "", priority: 1, changeFrequency: "weekly" as const },
+    { path: "/islamic-kindergarten-ottawa", priority: 0.95, changeFrequency: "monthly" as const },
+    { path: "/islamic-preschool-ottawa", priority: 0.95, changeFrequency: "monthly" as const },
+    { path: "/arabic-kindergarten-ottawa", priority: 0.9, changeFrequency: "monthly" as const },
     { path: "/program", priority: 0.9, changeFrequency: "monthly" as const },
     { path: "/sunday-camp", priority: 0.9, changeFrequency: "monthly" as const },
     { path: "/admissions", priority: 0.9, changeFrequency: "monthly" as const },

@@ -182,9 +182,9 @@ For more learning tools, see our comparison of the [best Arabic apps for kids](/
 
 ## Songs at home, Arabic every day at school
 
-Songs are a wonderful start, but children become comfortable in Arabic when they hear it for hours each week from real people. That is the idea behind daily Arabic immersion in our [Islamic kindergarten in Ottawa](/program).
+Songs are a wonderful start, but children become comfortable in Arabic when they hear it for hours each week from real people. That is the idea behind daily Arabic immersion in our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa).
 
-At QAF School, children aged 4 and 5 hear Arabic throughout a full day, 9:00 AM to 3:00 PM, September to June, alongside Quran from Juz Amma, Islamic Studies, duas and a Montessori-inspired morning work cycle. It is aligned with Ontario's kindergarten curriculum, so children are also ready for Grade 1.
+At QAF School, children aged 4 and 5 hear Arabic throughout a full day, 9:00 AM to 4:00 PM, September to June, alongside Quran from Juz Amma, Islamic Studies, duas and a Montessori-inspired morning work cycle. It is aligned with Ontario's kindergarten curriculum, so children are also ready for Grade 1.
 
 If you are comparing programs across the city, our overview of [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) and our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) are good next reads.
 
@@ -192,7 +192,7 @@ If you are comparing programs across the city, our overview of [Arabic classes f
 
 QAF is likely a good fit if your child is 4 or 5, you can reach 900 Dynes Rd in Nepean each morning by 9:00 AM, and you want Arabic, Quran and Islamic values to be part of the whole school day rather than an extra activity. Many of our families don't speak Arabic at home, and that is exactly why daily immersion helps.
 
-It may not be the right fit if your child is younger than 4 or already in Grade 1 or above, or if the daily drive from Kanata, Orléans or farther out isn't realistic. For children aged 8 to 15, our Sunday Camp offers Quran and Arabic reading and writing on Sundays, and our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options.
+It may not be the right fit if your child is already in Grade 1 or above, or if the daily drive from Kanata, Orléans or farther out isn't realistic. For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa). For children aged 8 to 15, our Sunday Camp offers Quran and Arabic reading and writing on Sundays, and our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options.
 
 ## Start your Arabic playlist this week
 

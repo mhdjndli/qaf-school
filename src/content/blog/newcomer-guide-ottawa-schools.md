@@ -132,7 +132,7 @@ If public school is the right choice for now, you can still build Quran and Arab
 
 ## Is QAF right for your newcomer family?
 
-QAF School is a full-day Islamic kindergarten for **ages 4 and 5 (JK and SK)** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. The day runs 9:00 AM to 3:00 PM, Monday to Friday, September to June, with daily Arabic immersion, Quran from Juz Amma, Islamic Studies and a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 annual resource fee, with a sibling discount.
+QAF School is a full-day Islamic kindergarten for **ages 4 and 5 (JK and SK)** at 900 Dynes Rd in Nepean, near Prince of Wales Drive. The day runs 9:00 AM to 4:00 PM, Monday to Friday, September to June, with daily Arabic immersion, Quran from Juz Amma, Islamic Studies and a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 annual resource fee, with a sibling discount.
 
 It tends to suit newcomer families who:
 

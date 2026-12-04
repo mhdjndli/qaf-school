@@ -128,7 +128,7 @@ For other options across the city, see our guides to [hifz programs in Ottawa](/
 
 QAF is a good fit if your child is 8 to 15, attends regular school and needs a structured Quran setting plus clear reporting so you can manage revision at home. Families in Nepean, Barrhaven, Centretown and the south end can reach 900 Dynes Rd easily for Sunday Camp at $190 a month, September to June.
 
-It may not suit you if your child is in a full-time hifz school that already runs a daily revision system, or if you live far enough away that weekly attendance would be hard to keep up. For children aged 4 and 5, our [Islamic kindergarten in Ottawa](/program) builds the first habit of daily Quran with short surahs from Juz Amma.
+It may not suit you if your child is in a full-time hifz school that already runs a daily revision system, or if you live far enough away that weekly attendance would be hard to keep up. For children aged 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) builds the first habit of daily Quran with short surahs from Juz Amma.
 
 ## Keep the camels tied
 

@@ -109,13 +109,13 @@ Our [how to choose an Islamic kindergarten checklist](/blog/choosing-islamic-kin
 
 In Ottawa, Arabic is taught daily in several full-time Islamic schools, and the amount and style of Arabic varies from school to school. Our overview of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compares the options, and our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) covers weekend and after-school routes.
 
-At QAF, our [Islamic kindergarten in Ottawa](/program) offers full-day Junior and Senior Kindergarten for ages 4 and 5 at 900 Dynes Rd in Nepean, with daily Arabic immersion woven into a Montessori-inspired day. Children spend a long morning work cycle (9:20 to 11:00) with hands-on materials, and the program is aligned with Ontario's kindergarten curriculum, alongside Quran from Juz Amma, Islamic studies, duas and adab. The longer story of why we start Arabic so early is in [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
+At QAF, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) offers full-day Junior and Senior Kindergarten for ages 4 and 5 at 900 Dynes Rd in Nepean, with daily Arabic immersion woven into a Montessori-inspired day. Children spend a long morning work cycle (9:20 to 11:00) with hands-on materials, and the program is aligned with Ontario's kindergarten curriculum, alongside Quran from Juz Amma, Islamic studies, duas and adab. The longer story of why we start Arabic so early is in [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
 
 ## Is QAF right for your family?
 
-QAF may suit you if your child is 4 or 5, you want Arabic to be part of your child's everyday life rather than a weekend extra, and you value a calm, Montessori-inspired environment with Islamic values at its centre. The school day runs 9:00 AM to 3:00 PM, Monday to Friday, from September to June. Tuition is $690 per month for 10 months plus a $190 annual resource fee, with a sibling discount. Many of our families do not speak Arabic at home.
+QAF may suit you if your child is 4 or 5, you want Arabic to be part of your child's everyday life rather than a weekend extra, and you value a calm, Montessori-inspired environment with Islamic values at its centre. The school day runs 9:00 AM to 4:00 PM, Monday to Friday, from September to June. Tuition is $690 per month for 10 months plus a $190 annual resource fee, with a sibling discount. Many of our families do not speak Arabic at home.
 
-It may not suit you if your child is younger than 4 or older than 5, if a daily drive to Nepean near Prince of Wales Drive would be hard to sustain, or if you need before- and after-school care beyond the 8:45 drop-off and 3:15 pick-up window. For children aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) is the better fit.
+It may not suit you if your child is older than 5, if a daily drive to Nepean near Prince of Wales Drive would be hard to sustain, or if you need before- and after-school care beyond the 8:45 drop-off and 4:15 pick-up window. For children aged 2.5 to 4, see our [Islamic preschool in Ottawa](/islamic-preschool-ottawa); for children aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) is the better fit.
 
 ## The bottom line
 

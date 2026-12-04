@@ -192,7 +192,7 @@ At QAF, children aged 8 to 15 can join our [Sunday Quran and Arabic camp in Otta
 
 ## Is QAF right for your family?
 
-QAF suits families within a reasonable drive of Nepean. For ages 4 and 5, our full-day Islamic kindergarten runs 9 AM to 3 PM, Monday to Friday, September to June, at $690 a month for 10 months plus a $190 resource fee, with a sibling discount. For ages 8 to 15, the Sunday Camp gives public-school kids a weekly dose of Quran, Arabic, STEM and friendship.
+QAF suits families within a reasonable drive of Nepean. For ages 4 and 5, our full-day Islamic kindergarten runs 9 AM to 4 PM, Monday to Friday, September to June, at $690 a month for 10 months plus a $190 resource fee, with a sibling discount. For ages 8 to 15, the Sunday Camp gives public-school kids a weekly dose of Quran, Arabic, STEM and friendship.
 
 It's not the right fit for children aged 6–7 or over 15, as we don't run programs for those ages. If you live far from Dynes Road, for example in Orléans or Kanata, a program closer to home may be easier to keep up week after week. Consistency matters more than any single program.
 

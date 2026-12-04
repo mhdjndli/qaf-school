@@ -41,7 +41,10 @@ export default function Footer() {
               {[
                 { href: "/", label: "Home" },
                 { href: "/about", label: "About" },
+                { href: "/islamic-preschool-ottawa", label: "Islamic Preschool" },
+                { href: "/islamic-kindergarten-ottawa", label: "Islamic Kindergarten" },
                 { href: "/program", label: "JK/SK Program" },
+                { href: "/arabic-kindergarten-ottawa", label: "Arabic Immersion" },
                 { href: "/sunday-camp", label: "Sunday Camp" },
                 { href: "/admissions", label: "Admissions" },
                 { href: "/faq", label: "FAQ" },

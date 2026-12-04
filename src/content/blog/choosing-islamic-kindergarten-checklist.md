@@ -136,9 +136,9 @@ QAF is a full-day Islamic kindergarten for **ages 4 and 5 (JK and SK)** at 900 D
 - **Quran, Islamic Studies and Arabic:** daily Arabic immersion, short surahs from Juz Amma, duas and adab.
 - **Approach:** Montessori-inspired, with a long morning work cycle from 9:20 to 11:00, aligned with Ontario's kindergarten curriculum.
 - **Communication:** daily photos, videos and messages on ClassDojo.
-- **Logistics and cost:** 9:00 AM to 3:00 PM, Monday to Friday, September to June; $690 a month for 10 months plus a $190 resource fee, with a sibling discount.
+- **Logistics and cost:** 9:00 AM to 4:00 PM, Monday to Friday, September to June; $690 a month for 10 months plus a $190 resource fee, with a sibling discount.
 
-QAF is not the right fit if your child is outside the 4-to-5 age range, if you need care after 3:15 PM, or if the drive to Nepean is long. For older siblings aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs on Sundays. Learn more about [our Islamic JK/SK program](/program).
+QAF is not the right fit if your child is older than 5, if you need care after 4:15 PM, or if the drive to Nepean is long. For younger children aged 2.5 to 4, see our [Islamic preschool in Ottawa](/islamic-preschool-ottawa). For older siblings aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs on Sundays. Learn more about [our Islamic JK/SK program](/program).
 
 ## Conclusion
 

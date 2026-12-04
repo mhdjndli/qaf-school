@@ -118,8 +118,8 @@ The month names are also excellent Arabic practice. Pair this lesson with our gu
 
 ## Is QAF right for your family?
 
-At QAF, children meet the Islamic calendar naturally through daily Arabic, Quran and Islamic Studies. Our **full-day Islamic JK/SK** for ages 4 and 5 runs Monday to Friday, 9 AM to 3 PM, at 900 Dynes Rd in Nepean, in a Montessori-inspired classroom aligned with Ontario’s kindergarten curriculum. Tuition is $690 per month from September to June, plus a $190 annual resource fee. For ages 8–15, **QAF Sunday Camp** runs Sundays 11 AM to 3 PM with Quran, Arabic reading and writing, STEM and soccer for $190 per month.
+At QAF, children meet the Islamic calendar naturally through daily Arabic, Quran and Islamic Studies. Our **full-day Islamic JK/SK** for ages 4 and 5 runs Monday to Friday, 9 AM to 4 PM, at 900 Dynes Rd in Nepean, in a Montessori-inspired classroom aligned with Ontario’s kindergarten curriculum. Tuition is $690 per month from September to June, plus a $190 annual resource fee. For ages 8–15, **QAF Sunday Camp** runs Sundays 11 AM to 3 PM with Quran, Arabic reading and writing, STEM and soccer for $190 per month.
 
-These programs suit families who can reach Nepean. If your child is 6 or 7, or a daily trip to Dynes Road is too far, a weekend program near home may fit better. You can read more about our [Islamic kindergarten in Ottawa](/program) or our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+These programs suit families who can reach Nepean. If your child is 6 or 7, or a daily trip to Dynes Road is too far, a weekend program near home may fit better. You can read more about our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) or our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
 
 > **Want your child to grow up knowing the Islamic months, the Quran and Arabic?** [Book a visit to QAF](/inquiry) to see our classroom, or call or WhatsApp us with questions.

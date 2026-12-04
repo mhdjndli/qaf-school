@@ -44,7 +44,7 @@ Barrhaven connects to Nepean through three main north–south roads. Which one i
 
 **Prince of Wales Dr** is the simplest route for families in east Barrhaven: it runs north along the Rideau River and meets Dynes Rd near Hog’s Back, with few turns. **Woodroffe Ave** suits families in Longfields and Old Barrhaven heading to Fallowfield. **Greenbank Rd** is handy from the west but can be slow near Hunt Club.
 
-QAF’s drop-off window is 8:45 to 9:00 AM and pick-up is 3:00 to 3:15 PM. If you work downtown or in central Nepean, Dynes Rd may already be close to your route north. Try the drive once at your real times before you decide. If you share the drive, ask the school whether other families from your area are open to carpooling.
+QAF’s drop-off window is 8:45 to 9:00 AM and pick-up is 4:00 to 4:15 PM. If you work downtown or in central Nepean, Dynes Rd may already be close to your route north. Try the drive once at your real times before you decide. If you share the drive, ask the school whether other families from your area are open to carpooling.
 
 ## Barrhaven’s mosques and what they offer children
 
@@ -87,7 +87,7 @@ Good schools are only one part of family life. These Barrhaven places come up of
 
 Here is how one realistic week can look for a Barrhaven family with a 4-year-old and a 9-year-old. It is an example to help you picture the logistics, not a requirement.
 
-1. **Monday to Friday:** The 4-year-old leaves Barrhaven around 8:20 AM for QAF’s Islamic JK, arriving for the 8:45 to 9:00 drop-off. The day includes a long morning work cycle, daily Arabic immersion, short surahs and duas. Pick-up is 3:00 to 3:15 PM.
+1. **Monday to Friday:** The 4-year-old leaves Barrhaven around 8:20 AM for QAF’s Islamic JK, arriving for the 8:45 to 9:00 drop-off. The day includes a long morning work cycle, daily Arabic immersion, short surahs and duas. Pick-up is 4:00 to 4:15 PM.
 2. **Weekdays for the older child:** The 9-year-old attends the local public school in Barrhaven and does 10 minutes of Quran review at home after dinner.
 3. **Saturday morning:** The 9-year-old joins the free OCDSB or OCSB Arabic class in Barrhaven.
 4. **Sunday:** The 9-year-old goes to QAF Sunday Camp from 11 AM to 3 PM for Quran, Arabic, STEM and soccer.
@@ -98,6 +98,6 @@ Parents see the younger child’s day through photos, videos and messages on Cla
 
 QAF is a strong fit if your child is 4 or 5, you are comfortable with a 15- to 25-minute drive, and you want a full-day Islamic kindergarten with a Montessori-inspired approach aligned with Ontario’s kindergarten curriculum. It also works well for families who already drive north for work. Tuition is $690 a month for 10 months (September to June) plus a $190 annual resource fee, with a sibling discount.
 
-QAF is probably not right if you want to walk to school, if you need care outside 8:45 AM to 3:15 PM, or if you want one school from JK to Grade 6 or beyond. In that case, Albushra in Barrhaven or one of the K–8 schools in Nepean may be a better match. For older children, the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) guide and our Sunday Camp are good places to start.
+QAF is probably not right if you want to walk to school, if you need care outside 8:45 AM to 4:15 PM, or if you want one school from JK to Grade 6 or beyond. In that case, Albushra in Barrhaven or one of the K–8 schools in Nepean may be a better match. For older children, the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) guide and our Sunday Camp are good places to start.
 
-> **See QAF before you decide.** If you live in Barrhaven and have a 4- or 5-year-old, [submit an inquiry to book a visit](/inquiry) to our [Islamic kindergarten in Ottawa](/program), then try the drive at drop-off time. You can also call or WhatsApp us with questions.
+> **See QAF before you decide.** If you live in Barrhaven and have a 4- or 5-year-old, [submit an inquiry to book a visit](/inquiry) to our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), then try the drive at drop-off time. You can also call or WhatsApp us with questions.

@@ -31,14 +31,18 @@ function MidArticleCTA() {
   return (
     <aside aria-label="QAF programs" className="my-12 rounded-xl overflow-hidden border border-card-line shadow-sm">
       <div className="bg-gradient-to-r from-orange to-red px-6 py-4">
-        <p className="font-heading text-xl font-bold text-white">Looking for an Islamic school or Quran program in Ottawa?</p>
+        <p className="font-heading text-xl font-bold text-white">Looking for an Islamic preschool, school or Quran program in Ottawa?</p>
       </div>
       <div className="grid md:grid-cols-2 bg-warm-white">
         <div className="p-6 md:border-r border-card-line">
-          <p className="text-xs font-semibold uppercase tracking-wide text-orange-dark">Ages 4&ndash;5 &middot; Mon&ndash;Fri</p>
-          <p className="font-heading text-lg font-bold text-text mt-1">Islamic JK &amp; SK at QAF</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-orange-dark">Ages 2.5&ndash;5 &middot; Mon&ndash;Fri, 9&ndash;4</p>
+          <p className="font-heading text-lg font-bold text-text mt-1">Islamic Preschool, JK &amp; SK at QAF</p>
           <p className="text-text-light text-sm mt-2 leading-relaxed">
-            Full-day kindergarten with daily Arabic, Quran and Islamic Studies, aligned with Ontario&rsquo;s curriculum. 900 Dynes Rd, Nepean.
+            A full-day{" "}
+            <Link href="/islamic-preschool-ottawa" className="text-orange-dark font-medium hover:underline">Islamic preschool</Link>{" "}
+            (spaces open now) and{" "}
+            <Link href="/islamic-kindergarten-ottawa" className="text-orange-dark font-medium hover:underline">Islamic kindergarten in Ottawa</Link>{" "}
+            with daily Arabic, Quran and Islamic Studies. 900 Dynes Rd, Nepean.
           </p>
           <Link href="/inquiry" className="inline-block mt-4 bg-orange text-white px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-orange-dark transition-colors">
             Book a visit &rarr;
@@ -209,14 +213,14 @@ function DayAtQAFContent() {
         Lunch at QAF is more than a meal. It is a time for practicing Islamic manners (adab), speaking Arabic, and building community. Children say bismillah together, eat their packed lunches (QAF is a nut-free facility), and learn table manners rooted in the Sunnah. Conversation happens naturally in both Arabic and English.
       </p>
 
-      <h2 className="font-heading text-2xl font-bold text-text pt-4">Afternoon: 12:15 to 3:00 PM</h2>
+      <h2 className="font-heading text-2xl font-bold text-text pt-4">Afternoon: 12:15 to 4:00 PM</h2>
       <p className="text-text-light leading-relaxed">
-        After a quiet rest period (12:15 to 1:30 PM), the afternoon is devoted to Arabic lessons, Islamic Studies, art, music, and science exploration. Arabic and Islamic Studies alternate daily, ensuring deep engagement with both. Art and STEM activities connect to the day&rsquo;s theme, reinforcing learning through creative expression. Parents stay connected to all of these moments through{" "}
+        After a quiet rest period (12:15 to 1:30 PM), the afternoon is devoted to Arabic lessons, Islamic Studies, art, music, science exploration, and outdoor play. Arabic and Islamic Studies alternate daily, ensuring deep engagement with both. Art and STEM activities connect to the day&rsquo;s theme, reinforcing learning through creative expression. Parents stay connected to all of these moments through{" "}
         <Link href="/parents" className="text-orange-dark font-medium hover:underline">ClassDojo on our Parents page</Link>,
         where daily photos and updates are shared.
       </p>
 
-      <h2 className="font-heading text-2xl font-bold text-text pt-4">Pick-Up: 3:00 to 3:15 PM</h2>
+      <h2 className="font-heading text-2xl font-bold text-text pt-4">Pick-Up: 4:00 to 4:15 PM</h2>
       <p className="text-text-light leading-relaxed">
         The day ends with a closing circle where children reflect on what they learned, say their closing dua, and prepare for pick-up. Parents often tell us their children come home full of stories, eager to show off a new Arabic word, a craft, or a surah they&rsquo;ve been practicing.
       </p>
@@ -371,7 +375,7 @@ function WhyChooseQAFContent() {
             {[
               ["Program", "Junior & Senior Kindergarten (JK/SK)"],
               ["Ages", "4 and 5 years old"],
-              ["Hours", "9:00 AM \u2013 3:00 PM, Monday to Friday (drop-off from 8:45 AM)"],
+              ["Hours", "9:00 AM \u2013 4:00 PM, Monday to Friday (drop-off from 8:45 AM)"],
               ["Curriculum", "Ontario Kindergarten Program + Montessori-inspired practice"],
               ["Languages", "Daily Arabic immersion alongside English"],
               ["Faith", "Quran, duas, Islamic studies, and adab woven through the day"],
@@ -475,8 +479,8 @@ function WhyChooseQAFContent() {
               ["11:30 \u2013 12:15", "Lunch with Islamic adab (halal, nut-free)"],
               ["12:15 \u2013 1:30", "Quiet rest period"],
               ["1:30 \u2013 2:15", "Arabic lessons / Islamic studies (alternating daily)"],
-              ["2:15 \u2013 3:00", "Art, music, science exploration, small-group enrichment"],
-              ["3:00 \u2013 3:15", "Closing circle, dua, and pick-up"],
+              ["2:15 \u2013 3:45", "Art, music, science exploration, outdoor play, small-group enrichment"],
+              ["3:45 \u2013 4:15", "Closing circle, dua, and pick-up"],
             ].map(([time, activity], i) => (
               <tr key={i} className={i % 2 === 0 ? "bg-cream/50" : "bg-white"}>
                 <td className="px-4 py-3 font-semibold text-orange-dark text-sm whitespace-nowrap tabular-nums">{time}</td>
@@ -755,7 +759,7 @@ function FeesGuideContent() {
 
       <h2 className="font-heading text-2xl font-bold text-text pt-4">What Your Tuition Actually Pays For</h2>
       <p className="text-text-light leading-relaxed">
-        A fee only makes sense next to what it buys. QAF tuition covers the full school day from 9:00 AM to 3:00 PM, taught by educators trained for the early years. That includes complete{" "}
+        A fee only makes sense next to what it buys. QAF tuition covers the full school day from 9:00 AM to 4:00 PM, taught by educators trained for the early years. That includes complete{" "}
         <Link href="/blog/preparing-your-child-for-grade-1" className="text-orange-dark font-medium hover:underline">Ontario-aligned literacy and numeracy</Link>, daily{" "}
         <Link href="/blog/why-early-arabic-immersion-matters" className="text-orange-dark font-medium hover:underline">Arabic immersion</Link>{" "}
         woven through the whole day rather than a single period, Quran and Islamic Studies, Montessori-inspired classroom materials, and daily photos and updates for parents through ClassDojo. The $190 resource fee covers your child&rsquo;s consumable supplies — art materials, workbooks, and classroom consumables — for the entire year. See{" "}
@@ -795,6 +799,28 @@ function MuslimDaycareContent() {
         When a parent searches for a &ldquo;Muslim daycare near me,&rdquo; they are rarely just looking for supervision. They are looking for four things at once: food they can trust to be halal, adults who share their values, an environment where duas and adab are part of the day rather than an afterthought, and — for many families — exposure to Arabic while their child&rsquo;s brain is most ready for it. This guide walks through how to evaluate Islamic child care in Ottawa, and explains a distinction that matters more than most parents realize once a child turns four.
       </p>
 
+      <aside className="rounded-xl border border-card-line overflow-hidden">
+        <div className="bg-gradient-to-r from-orange to-red px-6 py-3">
+          <p className="font-heading text-lg font-bold text-white">New at QAF: Islamic preschool for ages 2.5&ndash;4</p>
+        </div>
+        <div className="bg-warm-white p-6 space-y-3">
+          <p className="text-text-light leading-relaxed">
+            QAF now runs a full-day Islamic preschool for children aged 2.5 to 4, Monday to Friday from 9:00 AM to 4:00 PM, at 900 Dynes Rd in Nepean. Little ones learn duas, Arabic words and songs, and Islamic manners through play, then move into our JK and SK when they reach kindergarten age. Tuition is $690 a month, and <strong className="text-text">spaces are available now</strong>.
+          </p>
+          <p className="text-text-light text-sm leading-relaxed">
+            QAF is a private Islamic school, not a licensed child care centre, so CWELCC reduced fees and City fee subsidy don&rsquo;t apply.
+          </p>
+          <div className="flex flex-wrap gap-3 pt-1">
+            <Link href="/islamic-preschool-ottawa" className="inline-block bg-orange text-white px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-orange-dark transition-colors">
+              See the preschool &rarr;
+            </Link>
+            <Link href="/inquiry?program=preschool" className="inline-block border-2 border-orange text-orange-dark px-5 py-2 rounded-lg font-semibold text-sm hover:bg-orange hover:text-white transition-colors">
+              Book a visit
+            </Link>
+          </div>
+        </div>
+      </aside>
+
       <h2 className="font-heading text-2xl font-bold text-text pt-4">What Makes Child Care Genuinely &ldquo;Islamic&rdquo;</h2>
       <p className="text-text-light leading-relaxed">
         Anyone can put the word Islamic on a sign. What you are actually looking for is practice: halal food policies that are enforced rather than assumed, bismillah and daily duas woven into routines, gentle teaching of adab — how we speak, share, and treat one another — educators who model the character you want your child to absorb, and ideally daily Arabic in songs, greetings, and play. When you visit, do not ask &ldquo;is this an Islamic environment?&rdquo; Ask &ldquo;what did the children do this morning?&rdquo; and listen for whether the deen shows up in the answer.
@@ -821,6 +847,7 @@ function MuslimDaycareContent() {
       </p>
       <BList
         items={[
+          <><strong className="text-text">QAF School preschool</strong>, 900 Dynes Rd, Nepean: a full-day{" "}<BL href="/islamic-preschool-ottawa">Islamic preschool</BL>{" "}for ages 2.5 to 4, 9:00 AM to 4:00 PM, $690 a month, with daily duas and Arabic. A private program, not a licensed child care centre.</>,
           <><strong className="text-text">MAC Preschool and Childcare (Abraar location)</strong>, 1085 Grenon Ave, west end: a licensed child care centre run by the Muslim Association of Canada, with toddler and preschool spaces.</>,
           <><strong className="text-text">Marifah School toddler care and preschool</strong>, 1586 Stittsville Main St: toddler care for ages 1 to 3 and preschool for ages 2.5 to 5, attached to a JK to Grade 8 Islamic school. <BX href="https://marifah.ca/">Website</BX></>,
           <><strong className="text-text">Islamic Montessori Academy and Blossom Montessori</strong>, 2465 St. Laurent Blvd: an Islamic Montessori Casa for ages 4 to 6, with Montessori toddler (18 months to 3) and Casa programs offered by Blossom Montessori at the same address. <BX href="https://imaottawa.ca/">Website</BX></>,
@@ -834,9 +861,11 @@ function MuslimDaycareContent() {
 
       <h2 className="font-heading text-2xl font-bold text-text pt-4">Where QAF Fits</h2>
       <p className="text-text-light leading-relaxed">
-        QAF School is not a daycare — we are Ottawa&rsquo;s Islamic{" "}
-        <Link href="/program" className="text-orange-dark font-medium hover:underline">JK and SK kindergarten</Link>{" "}
-        at 900 Dynes Rd, serving ages 4 and 5 from 9:00 AM to 3:00 PM. Children get everything families hope to find in a Muslim daycare — a nut-free, halal environment, daily duas, adab, warm Muslim educators — plus a full{" "}
+        QAF School is a private Islamic school, not a licensed daycare. We run a full-day{" "}
+        <Link href="/islamic-preschool-ottawa" className="text-orange-dark font-medium hover:underline">Islamic preschool</Link>{" "}
+        for ages 2.5 to 4 and an{" "}
+        <Link href="/islamic-kindergarten-ottawa" className="text-orange-dark font-medium hover:underline">Islamic JK and SK kindergarten</Link>{" "}
+        for ages 4 and 5, both from 9:00 AM to 4:00 PM at 900 Dynes Rd. Children get everything families hope to find in a Muslim daycare — a nut-free, halal environment, daily duas, adab, warm Muslim educators — plus a full{" "}
         <Link href="/blog/preparing-your-child-for-grade-1" className="text-orange-dark font-medium hover:underline">Ontario-aligned academic program</Link>{" "}
         and{" "}
         <Link href="/blog/why-early-arabic-immersion-matters" className="text-orange-dark font-medium hover:underline">daily Arabic immersion</Link>. Curious what the day actually contains? Read{" "}
@@ -846,9 +875,9 @@ function MuslimDaycareContent() {
 
       <div className="bg-cream rounded-lg p-6 mt-8 border border-card-line">
         <p className="text-text font-medium">
-          Is your child turning 4 or 5?{" "}
+          Is your child between 2.5 and 5?{" "}
           <Link href="/inquiry" className="text-orange-dark font-semibold hover:underline">Submit an inquiry</Link>{" "}
-          and come see the difference a real kindergarten makes.
+          and come see our preschool and kindergarten classrooms.
         </p>
       </div>
     </div>
@@ -992,7 +1021,7 @@ function JKOttawaGuideContent() {
       <BH2>Where QAF Fits</BH2>
       <BP>
         QAF School is an Islamic Junior and Senior Kindergarten for ages 4 and 5 at 900 Dynes Rd in Ottawa. Our{" "}
-        <BL href="/program">JK/SK program</BL> is aligned with Ontario&rsquo;s Kindergarten Program and combines Montessori-inspired, hands-on learning with daily Arabic immersion, Quran, and Islamic Studies. The school day runs 9:00 AM to 3:00 PM, Monday to Friday. Tuition is $690 per month over ten months plus a $190 annual resource fee, with a sibling discount; every fee is broken down in our{" "}
+        <BL href="/program">JK/SK program</BL> is aligned with Ontario&rsquo;s Kindergarten Program and combines Montessori-inspired, hands-on learning with daily Arabic immersion, Quran, and Islamic Studies. The school day runs 9:00 AM to 4:00 PM, Monday to Friday. Tuition is $690 per month over ten months plus a $190 annual resource fee, with a sibling discount; every fee is broken down in our{" "}
         <BL href="/blog/ottawa-islamic-school-fees-explained">fees guide</BL>. We accept applications year-round, and because our program is small, families who apply early get priority. Children leave QAF ready for Grade 1 at any Ontario school, as we explain in{" "}
         <BL href="/blog/preparing-your-child-for-grade-1">how QAF prepares children for Grade 1</BL>.
       </BP>
@@ -1447,7 +1476,9 @@ function NearMeContent() {
 
       <BH2>Islamic Daycare &amp; Preschool Near You</BH2>
       <BP>
-        Dedicated Muslim child care for under-fours is still limited in Ottawa. The options we could verify are MAC Preschool and Childcare at 1085 Grenon Ave (licensed, west end), Marifah&rsquo;s toddler and preschool programs in Stittsville, and Montessori toddler and Casa programs at Blossom Montessori and the Islamic Montessori Academy on St. Laurent Blvd. Once your child turns four, an Islamic JK program becomes an option too; we explain the difference in our{" "}
+        Dedicated Muslim child care for under-fours is still limited in Ottawa. The options we could verify are QAF&rsquo;s own full-day{" "}
+        <BL href="/islamic-preschool-ottawa">Islamic preschool for ages 2.5 to 4</BL>{" "}
+        at 900 Dynes Rd, MAC Preschool and Childcare at 1085 Grenon Ave (licensed, west end), Marifah&rsquo;s toddler and preschool programs in Stittsville, and Montessori toddler and Casa programs at Blossom Montessori and the Islamic Montessori Academy on St. Laurent Blvd. Once your child turns four, an Islamic JK program becomes an option too; we explain the difference in our{" "}
         <BL href="/blog/muslim-daycare-ottawa-guide">guide to Islamic daycare in Ottawa</BL>.
       </BP>
 

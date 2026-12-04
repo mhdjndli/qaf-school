@@ -154,7 +154,7 @@ Most children settle within the first few weeks. Talk to your child's teacher an
 
 Expect tired, hungry and occasionally grumpy children after school for the first month. That is not a sign something is wrong; it is the effort of a big new world. Plan quiet afternoons, early bedtimes and a good snack at pick-up.
 
-Many schools stagger the first days or start with shorter hours. At QAF School in Ottawa, the day runs from 9:00 AM to 3:00 PM with drop-off between 8:45 and 9:00, and parents receive photos and updates through ClassDojo, which reassures many families in the first weeks. You can learn more about how our classrooms run on the [program page](/program).
+Many schools stagger the first days or start with shorter hours. At QAF School in Ottawa, the day runs from 9:00 AM to 4:00 PM with drop-off between 8:45 and 9:00, and parents receive photos and updates through ClassDojo, which reassures many families in the first weeks. You can learn more about how our classrooms run on the [program page](/program).
 
 If you are already looking ahead, our post on [preparing your child for Grade 1](/blog/preparing-your-child-for-grade-1) explains how kindergarten skills build towards the next transition.
 

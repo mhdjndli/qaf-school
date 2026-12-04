@@ -46,7 +46,7 @@ QAF’s families come from across Nepean. These estimates are based on driving d
 | Arlington Woods | 11 km | About 15–20 minutes | Greenbank Rd to Baseline Rd |
 | Bells Corners | 13 km | About 18–25 minutes | Robertson Rd and Baseline Rd |
 
-Drop-off at QAF is between 8:45 and 9:00 AM, which is a little later than many workplace start times. Pick-up is 3:00 to 3:15 PM, before the heaviest afternoon traffic. If you are coming from Centrepointe or Bells Corners, do a test run at those exact times. If you rely on transit, plan the trip with OC Transpo’s online travel planner, since routes and frequencies change.
+Drop-off at QAF is between 8:45 and 9:00 AM, which is a little later than many workplace start times. Pick-up is 4:00 to 4:15 PM, before the heaviest afternoon traffic. If you are coming from Centrepointe or Bells Corners, do a test run at those exact times. If you rely on transit, plan the trip with OC Transpo’s online travel planner, since routes and frequencies change.
 
 ## Mosques and Islamic centres in and near Nepean
 
@@ -106,6 +106,6 @@ Every family weighs things differently, but these questions come up again and ag
 
 QAF is a good fit if your child is turning 4 or 5, you live within roughly 20 minutes of Prince of Wales Dr, and you want a full-day Islamic kindergarten with a calm, Montessori-inspired classroom. Children have a long morning work cycle from 9:20 to 11:00, daily Arabic immersion, short surahs from Juz Amma, duas and adab, all aligned with Ontario’s kindergarten curriculum. The school year runs from September to June. Tuition is $690 a month for 10 months plus a $190 annual resource fee, with a sibling discount, and parents get daily photos and updates through ClassDojo.
 
-QAF is probably not the right fit if you need care before 8:45 AM or after 3:15 PM, if your child is under 4, or if you want one school through Grade 8. In that case, one of the K–8 or K–12 schools above may suit you better. For children aged 8 to 15, our [Sunday Camp](/sunday-camp) may be the better match.
+QAF is probably not the right fit if you need care before 8:45 AM or after 4:15 PM, or if you want one school through Grade 8. In that case, one of the K–8 or K–12 schools above may suit you better. For children aged 2.5 to 4, see our [Islamic preschool in Ottawa](/islamic-preschool-ottawa); for children aged 8 to 15, our [Sunday Camp](/sunday-camp) may be the better match.
 
 > **Visit QAF in Nepean.** If you have a 4- or 5-year-old and live in Nepean, the best next step is to see the classroom in person. [Submit an inquiry to book a visit](/inquiry) to our [Islamic JK/SK program in Ottawa](/program) at 900 Dynes Rd, or call or WhatsApp us with your questions.

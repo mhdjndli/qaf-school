@@ -15,7 +15,7 @@ This guide covers both sides of the river: local weekend programs, the drive, an
 |---|---|---|---|
 | Centre islamique de l'Outaouais (CIO) | 4 rue Lois, Hull sector | Ash-Shatibi Quran memorization, Al Fajr Arabic, Al Furqan Quran review, math and French tutoring | Weekdays, Saturdays and Sundays (by program) |
 | Mosque of Aylmer: Al-Ihsane school | 21 rue Park, Aylmer sector | Weekend Arabic, Quran and Islamic values; evening classes; Arabic for non-Arabic speakers | Weekends and some evenings |
-| QAF School (Ottawa) | 900 Dynes Rd, Ottawa | Full-day Islamic JK/SK, ages 4–5 | Mon–Fri, 9:00 AM–3:00 PM |
+| QAF School (Ottawa) | 900 Dynes Rd, Ottawa | Full-day Islamic JK/SK, ages 4–5 | Mon–Fri, 9:00 AM–4:00 PM |
 | QAF Sunday Camp (Ottawa) | 900 Dynes Rd, Ottawa | Quran, Arabic, math and STEM, soccer, ages 8–15 | Sundays, 11 AM–3 PM |
 
 Program details for the CIO come from its [website](https://cio-oic.com/en), which notes it is still being updated. Al-Ihsane's details are on the [Mosque of Aylmer site](https://www.mosque-aylmer.ca/). Confirm ages and fees directly with each centre.
@@ -85,9 +85,9 @@ If your children's schooling is in French, these programs pair naturally with ho
 
 ## What QAF offers Gatineau families
 
-[Our Islamic kindergarten in Ottawa](/program) serves children aged 4 and 5:
+[Our Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) serves children aged 4 and 5:
 
-- **Schedule:** drop-off 8:45–9:00 AM, school day 9:00 AM–3:00 PM, pick-up 3:00–3:15 PM, Monday to Friday, September to June.
+- **Schedule:** drop-off 8:45–9:00 AM, school day 9:00 AM–4:00 PM, pick-up 4:00–4:15 PM, Monday to Friday, September to June.
 - **Languages:** instruction is in English and Arabic, with daily Arabic immersion. QAF does not teach in French, so francophone families keep French strong at home. Our guide to [raising trilingual kids in Canada](/blog/raising-trilingual-kids-canada) covers how that works in practice.
 - **Learning:** Montessori-inspired, aligned with Ontario's kindergarten curriculum, with Quran (short surahs from Juz Amma), Islamic Studies, duas and adab every day.
 - **Practicalities:** halal, nut-free packed lunches and two snacks, ClassDojo updates for parents. Tuition is $690 per month for 10 months plus a $190 annual resource fee ($7,090 a year), with a sibling discount.

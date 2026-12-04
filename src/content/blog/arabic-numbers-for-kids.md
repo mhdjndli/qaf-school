@@ -164,7 +164,7 @@ Arabic numbers become meaningful when children see them in real life:
 
 ## Is QAF right for your family?
 
-For ages 4 and 5, our [Islamic kindergarten in Ottawa](/program) teaches Arabic through daily immersion, so counting, numbers and early math happen in Arabic as part of a Montessori-inspired day, alongside a program aligned with Ontario's kindergarten curriculum. Full-day JK and SK run 9:00 AM to 3:00 PM, Monday to Friday, September to June, at 900 Dynes Rd in Nepean. Tuition is $690 per month for 10 months plus a $190 annual resource fee.
+For ages 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) teaches Arabic through daily immersion, so counting, numbers and early math happen in Arabic as part of a Montessori-inspired day, alongside a program aligned with Ontario's kindergarten curriculum. Full-day JK and SK run 9:00 AM to 4:00 PM, Monday to Friday, September to June, at 900 Dynes Rd in Nepean. Tuition is $690 per month for 10 months plus a $190 annual resource fee.
 
 For ages 8 to 15, QAF Sunday Camp combines Arabic reading and writing with Quran, math and STEM, and soccer, every Sunday from 11 AM to 3 PM, for $190 per month. See the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
 

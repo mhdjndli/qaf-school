@@ -147,7 +147,7 @@ At QAF, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) is built for 
 
 QAF Sunday Camp suits families in Ottawa whose children are 8 to 15, attend public, Catholic or other weekday school, and need one structured day a week for Quran and Arabic alongside a home routine. It runs September to June at $190 per month, with junior and senior classes so children learn with peers of a similar age.
 
-It is less suited to children younger than 8 (our [Islamic kindergarten in Ottawa](/program) serves ages 4 and 5 on weekdays), to teens who need several hifz sessions every week with a dedicated teacher, or to families for whom a Sunday drive to Nepean is not realistic. If you live far from Dynes Road, a closer masjid program or one of the options in our guide to [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) may serve you better, and the weekday routine in this article works with any of them.
+It is less suited to children younger than 8 (our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) serves ages 4 and 5 on weekdays), to teens who need several hifz sessions every week with a dedicated teacher, or to families for whom a Sunday drive to Nepean is not realistic. If you live far from Dynes Road, a closer masjid program or one of the options in our guide to [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) may serve you better, and the weekday routine in this article works with any of them.
 
 ## Start this week, start small
 

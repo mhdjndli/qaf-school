@@ -18,15 +18,23 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-6 relative">
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-5 text-text">
             <span className="block font-[var(--font-inter)] text-sm md:text-base font-semibold uppercase tracking-[0.18em] text-orange-dark mb-4">
-              Islamic School in Ottawa &middot; Montessori JK &amp; SK
+              Islamic School in Ottawa &middot; Preschool, JK &amp; SK
             </span>
             Where Faith, Language, and Learning Take Root.
           </h1>
           <p className="text-text-light text-lg md:text-xl max-w-2xl mx-auto mb-9 leading-relaxed">
-            QAF is Ottawa&rsquo;s Islamic Junior and Senior Kindergarten for
-            children ages 4 and 5, blending the Ontario curriculum with
+            QAF is Ottawa&rsquo;s Islamic preschool and kindergarten for
+            children ages 2.5 to 5, blending the Ontario curriculum with
             Montessori-inspired learning, daily Arabic, and a joyful Islamic
             environment.
+          </p>
+          <p className="mb-9 -mt-4">
+            <Link
+              href="/islamic-preschool-ottawa"
+              className="inline-block bg-green/10 text-green font-semibold text-sm px-4 py-2 rounded-full hover:bg-green/20 transition-colors"
+            >
+              New: Islamic preschool for ages 2.5&ndash;4 &middot; spaces available now &rarr;
+            </Link>
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -111,22 +119,50 @@ export default function Home() {
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-lg">
               <Image src="/gallery/IMG_1798.jpg" alt="Child painting during art time" fill className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
             </div>
-            <div className="bg-warm-white rounded-lg p-8 border border-card-line">
-              <h3 className="font-heading text-2xl font-bold mb-3 text-orange-dark">
-                Junior &amp; Senior Kindergarten (Ages 4&ndash;5)
-              </h3>
-              <p className="text-text-light leading-relaxed mb-6">
-                A full-day kindergarten experience blending Ontario&rsquo;s curriculum
-                with Montessori-inspired practice, daily Arabic, and Islamic values.
-                Small groups, qualified educators, and a carefully prepared environment
-                designed for your child&rsquo;s first steps into formal learning.
-              </p>
-              <Link
-                href="/program"
-                className="inline-block bg-orange text-white px-7 py-3 rounded-lg font-semibold hover:bg-orange-dark transition-all hover:-translate-y-0.5"
-              >
-                Explore the JK/SK Program &rarr;
-              </Link>
+            <div className="space-y-6">
+              <div className="bg-warm-white rounded-lg p-7 border border-card-line">
+                <p className="text-xs font-semibold uppercase tracking-wide text-green mb-1">
+                  Spaces available now
+                </p>
+                <h3 className="font-heading text-2xl font-bold mb-3 text-orange-dark">
+                  Preschool (Ages 2.5&ndash;4)
+                </h3>
+                <p className="text-text-light leading-relaxed mb-5">
+                  A warm, full-day Islamic preschool where little ones learn
+                  their first duas, hear Arabic every day, and grow through
+                  play, 9:00 AM to 4:00 PM.
+                </p>
+                <Link
+                  href="/islamic-preschool-ottawa"
+                  className="inline-block bg-orange text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-orange-dark transition-all hover:-translate-y-0.5"
+                >
+                  Islamic Preschool &rarr;
+                </Link>
+              </div>
+              <div className="bg-warm-white rounded-lg p-7 border border-card-line">
+                <h3 className="font-heading text-2xl font-bold mb-3 text-orange-dark">
+                  Junior &amp; Senior Kindergarten (Ages 4&ndash;5)
+                </h3>
+                <p className="text-text-light leading-relaxed mb-5">
+                  A full-day Islamic kindergarten blending Ontario&rsquo;s
+                  curriculum with Montessori-inspired practice, daily Arabic,
+                  and Islamic values, ready for Grade 1 in any Ontario school.
+                </p>
+                <div className="flex flex-wrap gap-3">
+                  <Link
+                    href="/islamic-kindergarten-ottawa"
+                    className="inline-block bg-orange text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-orange-dark transition-all hover:-translate-y-0.5"
+                  >
+                    Islamic Kindergarten &rarr;
+                  </Link>
+                  <Link
+                    href="/arabic-kindergarten-ottawa"
+                    className="inline-block border-2 border-orange text-orange-dark px-6 py-2 rounded-lg font-semibold hover:bg-orange hover:text-white transition-all"
+                  >
+                    Arabic Immersion
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -200,8 +236,8 @@ export default function Home() {
                   ["11:30 - 12:15 PM", "Lunch: Bismillah, conversation in Arabic, adab of eating"],
                   ["12:15 - 1:30 PM", "Quiet time: rest, stories, individual work for non-nappers"],
                   ["1:30 - 2:15 PM", "Arabic lesson or Islamic Studies (alternates)"],
-                  ["2:15 - 3:00 PM", "Art, music, science exploration, or small-group enrichment"],
-                  ["3:00 - 3:15 PM", "Pick-up, closing dua, goodbye"],
+                  ["2:15 - 3:45 PM", "Art, music, science exploration, outdoor play, or small-group enrichment"],
+                  ["3:45 - 4:15 PM", "Closing circle, dua, and pick-up"],
                 ].map(([time, desc], i) => (
                   <tr key={i} className="border-b border-card-line last:border-0 hover:bg-orange/[0.03]">
                     <td className="py-3.5 px-6 font-semibold text-orange-dark whitespace-nowrap text-sm">

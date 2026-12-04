@@ -58,7 +58,7 @@ Here is how the two weekday paths compare for a Gloucester four-year-old:
 | Faith | Accommodation on request | Quran, duas, adab and Islamic Studies every day |
 | Curriculum | Ontario kindergarten curriculum | Aligned with Ontario's kindergarten curriculum, Montessori-inspired |
 | Food | Varies by family | Halal and nut-free; families pack lunch and two snacks |
-| Hours | Board bell times | 9:00 AM–3:00 PM, drop-off 8:45–9:00 |
+| Hours | Board bell times | 9:00 AM–4:00 PM, drop-off 8:45–9:00 |
 
 Neither path is wrong. Board kindergarten plus a Saturday program at Blossom Park PS is a strong, low-cost combination for many Gloucester families. A full-day Islamic kindergarten makes more sense when you want Arabic and Quran built into every day during the years children absorb language fastest. We explain that reasoning in [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
 
@@ -66,7 +66,7 @@ Neither path is wrong. Board kindergarten plus a Saturday program at Blossom Par
 
 Here is one example plan for a family with a five-year-old and a ten-year-old living in Greenboro:
 
-1. **Monday to Friday:** the five-year-old attends [our Islamic kindergarten in Ottawa](/program), 9:00 AM to 3:00 PM. Daily photos and teacher messages come through ClassDojo. The ten-year-old attends the local board school.
+1. **Monday to Friday:** the five-year-old attends [our Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), 9:00 AM to 4:00 PM. Daily photos and teacher messages come through ClassDojo. The ten-year-old attends the local board school.
 2. **Tuesday and Thursday evening:** the ten-year-old does Quran at Masjid ar-Rahmah, about five minutes from home.
 3. **Saturday:** free for family time, groceries and rest.
 4. **Sunday (alternative):** if the older child needs more Arabic, STEM and sports, [QAF Sunday Camp](/sunday-camp) runs Sundays 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, at $190 a month.
@@ -84,7 +84,7 @@ Before you lock in a plan, ask three questions:
 The Dynes Rd drive is short enough that many families share it. A few practical tips:
 
 - **Pair up by corridor.** Blossom Park and Greenboro families share the Hunt Club route. Elmvale families share Riverside Dr.
-- **Use the pick-up window.** Pick-up runs 3:00 to 3:15 PM, so one carpool parent can collect two families' children in one trip.
+- **Use the pick-up window.** Pick-up runs 4:00 to 4:15 PM, so one carpool parent can collect two families' children in one trip.
 - **Label everything.** Lunch bags, boots and mitts travel between cars all winter.
 - **Agree on a halal, nut-free snack rule** for the car too, so no one is caught out.
 

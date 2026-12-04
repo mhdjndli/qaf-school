@@ -125,7 +125,7 @@ At QAF, children aged 8 to 15 study Quran every Sunday from 11 AM to 3 PM at 900
 
 QAF is a good fit if your child is between 8 and 15, lives within reasonable driving distance of Nepean, and needs steady, structured Quran time without leaving public or private school. Sunday Camp costs $190 per month from September to June, with junior and senior classes, so children learn at a level that suits them.
 
-It may not be the right fit if your teen is already a hafiz seeking a full ijazah or qira’at study. That calls for one-to-one time with a specialist mujiz, and you should look for a teacher with the specific ijazah you need. Families far from Nepean may find a closer option among the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa). For younger children (4 and 5), our [Islamic kindergarten in Ottawa](/program) includes daily Quran with short surahs from Juz Amma.
+It may not be the right fit if your teen is already a hafiz seeking a full ijazah or qira’at study. That calls for one-to-one time with a specialist mujiz, and you should look for a teacher with the specific ijazah you need. Families far from Nepean may find a closer option among the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa). For younger children (4 and 5), our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) includes daily Quran with short surahs from Juz Amma.
 
 ## The bottom line
 

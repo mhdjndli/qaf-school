@@ -157,7 +157,7 @@ QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) is one of those opt
 
 It is a good fit if your child is between 8 and 15, attends a regular school during the week, and you want a full, structured Sunday that balances Quran and Arabic with STEM and sport, so children stay energized for four hours. Families in Nepean, Barrhaven, Centretown, Alta Vista and the south end are usually within a reasonable drive.
 
-It is probably not the right fit if your child is younger than 8 (for ages 4 and 5, see our weekday [Islamic kindergarten in Ottawa](/program)), if you want a short one-hour class, if your priority is intensive daily hifz, or if you live far east or west and would rather choose a program close to home. Run it through the scorecard above like any other option: the right school is the one that scores well for *your* child.
+It is probably not the right fit if your child is younger than 8 (for ages 4 and 5, see our weekday [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa)), if you want a short one-hour class, if your priority is intensive daily hifz, or if you live far east or west and would rather choose a program close to home. Run it through the scorecard above like any other option: the right school is the one that scores well for *your* child.
 
 ## Final word
 

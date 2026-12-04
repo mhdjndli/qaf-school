@@ -125,9 +125,9 @@ If your child is older, many [Quran classes in Ottawa](/blog/quran-classes-for-k
 
 ## Is QAF right for your family?
 
-QAF is a good fit if your child is 4 or 5, you live within reach of 900 Dynes Rd in Nepean, and you want a full-day, September-to-June kindergarten that combines a Montessori-inspired, Ontario-aligned program with Arabic, Quran and Islamic Studies. The day runs 9:00 AM to 3:00 PM, Monday to Friday, and tuition is $690 a month for 10 months plus a $190 annual resource fee. See [our Islamic JK/SK program](/program) for the full picture.
+QAF is a good fit if your child is 4 or 5, you live within reach of 900 Dynes Rd in Nepean, and you want a full-day, September-to-June kindergarten that combines a Montessori-inspired, Ontario-aligned program with Arabic, Quran and Islamic Studies. The day runs 9:00 AM to 4:00 PM, Monday to Friday, and tuition is $690 a month for 10 months plus a $190 annual resource fee. See [our Islamic JK/SK program](/program) for the full picture.
 
-It may not suit you if your child is under 4 or already in Grade 1, or if a daily commute to Nepean would be a strain. In that case, a weekend program near home plus a few minutes a day with the activities above will still go a long way. Older siblings aged 8–15 can join our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+It may not suit you if your child is already in Grade 1, or if a daily commute to Nepean would be a strain. In that case, a weekend program near home plus a few minutes a day with the activities above will still go a long way. Younger children aged 2.5 to 4 can join our full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa), and older siblings aged 8–15 can join our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
 
 ## Bringing it all together
 

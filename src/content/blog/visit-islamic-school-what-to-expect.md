@@ -129,12 +129,12 @@ It is completely normal to ask for a second visit, a call with the teacher, or t
 
 At QAF, the path is simple: you [submit an inquiry](/inquiry), our team follows up to arrange a time, and you visit with your child. If you can, ask for a time during the school day so you can see the Montessori-inspired morning work cycle, which runs from 9:20 to 11:00, along with Arabic, Quran and Islamic Studies in action.
 
-During the conversation we will walk you through the day (9:00 AM to 3:00 PM, Monday to Friday, September to June), our approach to Arabic immersion and short surahs from Juz Amma, how we keep parents updated through ClassDojo, and fees: $690 per month for ten months plus a $190 annual resource fee, with a sibling discount. Bring your questions on food too; QAF is nut-free and all food must be halal, with families packing lunch and two snacks.
+During the conversation we will walk you through the day (9:00 AM to 4:00 PM, Monday to Friday, September to June), our approach to Arabic immersion and short surahs from Juz Amma, how we keep parents updated through ClassDojo, and fees: $690 per month for ten months plus a $190 annual resource fee, with a sibling discount. Bring your questions on food too; QAF is nut-free and all food must be halal, with families packing lunch and two snacks.
 
 ## Is QAF right for your family?
 
 QAF is a full-day Islamic JK/SK for four- and five-year-olds at 900 Dynes Rd in Nepean, aligned with Ontario's kindergarten curriculum, with daily Arabic, Quran, Islamic Studies, duas and adab. It suits families who want faith and Arabic woven through the whole school day and who can reach Nepean easily each morning.
 
-It is not the right fit if your child is older than kindergarten age, or if a weekday commute to Dynes Rd would be a daily struggle. For children aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs on Sundays at the same address. If you are still deciding whether a weekday Islamic school is right at all, a visit is the best way to find out. Read more about [our Islamic kindergarten in Ottawa](/program).
+It is not the right fit if your child is older than kindergarten age, or if a weekday commute to Dynes Rd would be a daily struggle. For children aged 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs on Sundays at the same address. If you are still deciding whether a weekday Islamic school is right at all, a visit is the best way to find out. Read more about [our Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa).
 
 > **Ready to see the classroom?** [Submit an inquiry](/inquiry) and we will arrange a visit for you and your child, or call or WhatsApp us with any questions first.

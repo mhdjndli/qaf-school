@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { listAllStudentDocuments, listInquiries } from "@/lib/store";
+import { listAllStudentDocuments, listInquiries, PROGRAM_LABELS } from "@/lib/store";
 import {
   enrolmentTypeLabel,
   money,
@@ -125,6 +125,9 @@ export default async function AdminEnrolledPage() {
                           <div className="text-text-light text-xs whitespace-nowrap">
                             DOB {inq.childDob}
                           </div>
+                          {inq.program ? (
+                            <div className="text-orange-dark text-xs font-medium">{PROGRAM_LABELS[inq.program]}</div>
+                          ) : null}
                           <div className="text-text-light text-xs whitespace-nowrap">
                             Starts {inq.expectedStartDate}
                           </div>

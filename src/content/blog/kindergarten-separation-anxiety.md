@@ -156,9 +156,9 @@ In Ottawa, [1Call1Click.ca](https://www.1call1click.ca/) is a provincially funde
 
 ## Is QAF right for your family?
 
-QAF may suit an anxious child if you want a calm, Montessori-inspired kindergarten with a predictable rhythm. Drop-off is 8:45 to 9:00 AM, the long morning work cycle runs from 9:20 to 11:00, and pick-up is 3:00 to 3:15 PM, Monday to Friday, at 900 Dynes Rd in Nepean. Duas, Quran and Arabic are part of each day, and parents see daily photos and messages on ClassDojo. Learn more about [our Islamic JK/SK program](/program).
+QAF may suit an anxious child if you want a calm, Montessori-inspired kindergarten with a predictable rhythm. Drop-off is 8:45 to 9:00 AM, the long morning work cycle runs from 9:20 to 11:00, and pick-up is 4:00 to 4:15 PM, Monday to Friday, at 900 Dynes Rd in Nepean. Duas, Quran and Arabic are part of each day, and parents see daily photos and messages on ClassDojo. Learn more about [our Islamic JK/SK program](/program).
 
-QAF is designed for children aged 4 and 5, so it is not the right fit for younger children, and its day runs from the 8:45 AM drop-off to the 3:15 PM pick-up, so it will not suit families who need longer hours of care. If you live far from Nepean, a closer school may make mornings easier, and our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) can help you compare.
+QAF's kindergarten is for children aged 4 and 5 (younger children aged 2.5 to 4 can join our [Islamic preschool in Ottawa](/islamic-preschool-ottawa)). The day runs from the 8:45 AM drop-off to the 4:15 PM pick-up, so it will not suit families who need longer hours of care. If you live far from Nepean, a closer school may make mornings easier, and our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) can help you compare.
 
 ## The bottom line
 

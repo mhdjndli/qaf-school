@@ -79,7 +79,7 @@ A 15- to 25-minute drive is very manageable for most kindergarten children, espe
 
 1. **Use the car time.** Many families play a short surah or a dua on repeat during the drive. Over a school year, that is a lot of extra Quran listening.
 2. **Keep the morning simple.** Lay out clothes and pack lunch and two snacks the night before. QAF is nut-free and all food must be halal, so a small set of go-to lunches saves time. Our [halal lunch ideas for kids](/blog/halal-lunch-ideas-for-kids) can help.
-3. **Plan around drop-off.** QAF’s drop-off window is 8:45 to 9:00 AM, and the school day runs from 9:00 AM to 3:00 PM, with pick-up from 3:00 to 3:15 PM.
+3. **Plan around drop-off.** QAF’s drop-off window is 8:45 to 9:00 AM, and the school day runs from 9:00 AM to 4:00 PM, with pick-up from 4:00 to 4:15 PM.
 4. **Stay connected.** Parents get daily photos, videos and updates on ClassDojo, so you can talk with your child about their day on the drive home.
 
 ## Is QAF right for your Riverside South family?
