@@ -4,7 +4,7 @@ import InquiryForm from "@/components/InquiryForm";
 export const metadata: Metadata = {
   title: "Contact Us · Islamic School in Ottawa",
   description:
-    "Contact QAF School: 900 Dynes Rd, Ottawa, ON K2C 3L6 · +1 613 581 8685 · admin@qafschool.ca. Submit an inquiry or ask us anything about Sunday Camp or our Tuesday evening program.",
+    "Contact QAF School: 900 Dynes Rd, Ottawa, ON K2C 3L6 · +1 613 600 2619 · admin@qafschool.ca. Submit an inquiry or ask us anything about Sunday Camp or our Tuesday evening program.",
   alternates: { canonical: "/contact" },
 };
 
@@ -54,10 +54,10 @@ export default function Contact() {
                 <div className="text-text-light text-[0.93rem]">
                   <p>
                     <a
-                      href="tel:+16135818685"
+                      href="tel:+16136002619"
                       className="text-orange-dark hover:underline font-medium"
                     >
-                      +1 613 581 8685
+                      +1 613 600 2619
                     </a>
                   </p>
                 </div>

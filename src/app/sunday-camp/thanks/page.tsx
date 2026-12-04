@@ -23,8 +23,8 @@ export default function CampThanks() {
         </p>
         <p className="text-text-light text-lg mb-9 leading-relaxed">
           Questions in the meantime? Call us at{" "}
-          <a href="tel:+16135818685" className="text-orange-dark font-semibold hover:underline">
-            +1 613 581 8685
+          <a href="tel:+16136002619" className="text-orange-dark font-semibold hover:underline">
+            +1 613 600 2619
           </a>{" "}
           or email{" "}
           <a href="mailto:admin@qafschool.ca" className="text-orange-dark font-semibold hover:underline">

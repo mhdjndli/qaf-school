@@ -25,8 +25,8 @@ export default function Footer() {
                 </a>
               </p>
               <p>
-                <a href="tel:+16135818685" className="hover:text-orange transition-colors">
-                  +1 613 581 8685
+                <a href="tel:+16136002619" className="hover:text-orange transition-colors">
+                  +1 613 600 2619
                 </a>
               </p>
             </div>

@@ -82,7 +82,7 @@ const schoolJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/logo.jpg`,
   image: `${SITE_URL}/og.jpg`,
-  telephone: "+1-613-581-8685",
+  telephone: "+1-613-600-2619",
   email: "admin@qafschool.ca",
   address: {
     "@type": "PostalAddress",
