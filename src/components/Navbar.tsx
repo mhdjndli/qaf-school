@@ -8,11 +8,12 @@ import { useState } from "react";
 const links = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/program", label: "JK/SK Program" },
   { href: "/sunday-camp", label: "Sunday Camp" },
-  { href: "/tuesday", label: "Tuesday Program" },
-  { href: "/admissions", label: "How to Join" },
+  { href: "/admissions", label: "Admissions" },
   { href: "/faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
+  { href: "/parents", label: "Parents" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -54,10 +55,10 @@ export default function Navbar() {
           ))}
           <li>
             <Link
-              href="/sunday-camp#pricing"
+              href="/inquiry"
               className="bg-orange text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-orange-dark transition-all hover:-translate-y-0.5"
             >
-              Enrol in Sunday Camp
+              Submit Inquiry
             </Link>
           </li>
         </ul>
@@ -107,11 +108,11 @@ export default function Navbar() {
             ))}
             <li>
               <Link
-                href="/sunday-camp#pricing"
+                href="/inquiry"
                 onClick={() => setOpen(false)}
                 className="block mt-3 bg-orange text-white text-center px-5 py-3 rounded-lg font-semibold"
               >
-                Enrol in Sunday Camp
+                Submit Inquiry
               </Link>
             </li>
           </ul>
