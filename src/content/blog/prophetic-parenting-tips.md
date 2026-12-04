@@ -193,10 +193,10 @@ Fifteen tips can feel like a lot. Try this instead:
 4. **Step 4: Talk about it with your spouse or co-parent** so children get the same message from both of you.
 5. **Step 5: Add the next tip** once the first feels natural.
 
-At QAF School in Ottawa, adab (Islamic manners) is part of daily learning in our JK and SK classrooms, alongside Quran, duas and Islamic Studies. Parents see their children's day through ClassDojo photos and messages, which makes it easier to use the same language at home and at school. You can learn more on our [program page](/program) or read about [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years) and [how Montessori meets Islamic values](/blog/montessori-meets-islamic-values).
+It helps when home and school use the same language about adab. For families with children aged 2.5 to 5 in Ottawa, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with adab, Quran, duas and Islamic Studies part of every day. Its blog has more on [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years) and [how Montessori meets Islamic values](https://rootedfaith.ca/blog/montessori-meets-islamic-values).
 
 ## Bringing it all together
 
 Prophetic parenting isn't a technique. It's a way of seeing children: as people worthy of mercy, attention, respect and honesty. The Prophet ﷺ kissed them, played with them, paused his sermon for them, prayed with them on his shoulders and taught them in a few words they remembered for life. Pick one of these 15 prophetic parenting tips today, and let your children feel the difference.
 
-> **Looking for an Islamic kindergarten that shares these values?** QAF School offers full-day Islamic JK and SK in Ottawa, with Quran, duas, adab and daily Arabic immersion in a Montessori-inspired classroom. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly program that shares these values?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic, math and STEM, and soccer. [Contact us](/contact) with questions.

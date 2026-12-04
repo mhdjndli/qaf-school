@@ -33,7 +33,7 @@ A child’s ability to focus for a screen lesson grows with age. Researchers at 
 
 Young children learn through their bodies: pointing, clapping, hand motions and being close to the teacher. In a room, a teacher can notice a wandering child in a second and bring them back with a smile or a turn to recite. On a screen, the same child may slide off the chair, play with the mute button or wander away.
 
-In our classroom experience, children this age do best with short, lively blocks of Quran woven through the day rather than one long lesson. If you use online classes at this age, keep sessions short, sit beside your child, and treat it as a shared activity.
+Teachers of young children generally find that children this age do best with short, lively blocks of Quran woven through the day rather than one long lesson. If you use online classes at this age, keep sessions short, sit beside your child, and treat it as a shared activity.
 
 ### Ages 7–9
 
@@ -111,13 +111,13 @@ A live, interactive Quran lesson fits the “meaningful” category well. Still,
 
 This is where in-person learning shines. Reciting together, hearing an older child lead a surah, praying in the same room and making Muslim friends all build a sense of belonging that a screen rarely matches.
 
-For young children especially, Quran is learned through relationships. Our post on [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years) explains why this matters so much before age seven.
+For young children especially, Quran is learned through relationships. Our post on [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years) explains why this matters so much before age seven.
 
 ### Finding Quran classes in Ottawa
 
 Ottawa families can choose from mosque programs, weekend schools, Islamic schools and private tutors. Our guides to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) and [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) list the main local options.
 
-At QAF, our full-day JK and SK program includes Quran (short surahs from Juz Amma), daily Arabic immersion and Islamic Studies in person, and our [Sunday Camp](/sunday-camp) offers in-person Quran and Arabic for ages 8 to 15.
+At QAF, our [Sunday Camp](/sunday-camp) offers in-person Quran and Arabic for ages 8 to 15, and the [Tuesday program](/tuesday) offers in-person Quran, Tajweed and Sira for ages 9 to 13 (full this year; waitlist open). For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with Quran and Arabic in person every day.
 
 ## The hybrid approach
 
@@ -150,4 +150,4 @@ A confident, child-focused teacher will welcome these questions.
 
 For young children, start in person whenever you can: their attention, pronunciation and love for the Quran grow best in a warm room with a teacher and friends. As your child matures, online one-to-one lessons can add focused tajweed and hifz practice. Whatever you choose, insist on clear safety rules and stay involved.
 
-> **Looking for in-person Quran and Arabic for ages 8–15 in Ottawa?** QAF Sunday Camp meets Sundays at 900 Dynes Rd. [Learn about Sunday Camp](/sunday-camp) or [submit an inquiry](/inquiry) to visit.
+> **Looking for in-person Quran and Arabic for ages 8–15 in Ottawa?** QAF Sunday Camp meets Sundays at 900 Dynes Rd. [Learn about Sunday Camp](/sunday-camp) or [contact us](/contact) to visit.

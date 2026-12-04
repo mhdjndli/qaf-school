@@ -78,7 +78,7 @@ export default async function BlogPostLayout({
           url: `${SITE_URL}/blog/${post.slug}`,
           author: {
             "@type": "Organization",
-            name: "QAF School",
+            name: "QAF Islamic Academy",
             url: SITE_URL,
           },
           publisher: { "@id": `${SITE_URL}/#school` },

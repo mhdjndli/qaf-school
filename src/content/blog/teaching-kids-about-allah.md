@@ -137,7 +137,7 @@ Allah says, لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ, "I
 | 6–7 | Allah is One and unlike anything; why we pray | Simple answers to big questions; prophet stories | Gratitude jar; Ayat al-Kursi at bedtime; start salah |
 | 8–10 | Allah's wisdom, tests, accountability, the Hereafter | Balanced hope and awe; meanings of surahs | Discuss stories in depth; learn more names with meanings |
 
-At ages four and five, the age of our JK and SK students at QAF School, children are especially ready for names of Allah tied to daily routines, short surahs from Juz Amma and simple duas. Those are part of every day in our [full-day Islamic kindergarten program](/program), and they work best when the same words are used at home. Learning to pray is the natural next step, covered in our guide on [how to teach kids salah](/blog/teach-kids-salah).
+At ages four and five, children are especially ready for names of Allah tied to daily routines, short surahs from Juz Amma and simple duas, and they work best when the same words are used at home and at school. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with all three part of every day. Learning to pray is the natural next step, covered in our guide on [how to teach kids salah](/blog/teach-kids-salah).
 
 ## Common mistakes to avoid
 
@@ -153,4 +153,4 @@ For more on the gentle, child-centred approach the Prophet ﷺ modelled, read ou
 
 Teaching kids about Allah is less about having every answer and more about the atmosphere you create. Speak about Allah with warmth. Point to His creation and His blessings many times a day. Answer questions simply and honestly, staying close to the Quran. Above all, let your child see that you love Allah, and they will want to know Him too.
 
-> **Looking for a kindergarten that nurtures your child's love for Allah?** QAF School in Ottawa offers full-day Islamic JK and SK with Quran, duas, Islamic Studies and Arabic immersion in a Montessori-inspired classroom. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

@@ -153,13 +153,13 @@ Parents can run most of this plan at home, but a qualified teacher adds two thin
 
 If you are in Ottawa, our overview of [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) compares weekday, weekend and online options, and the [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) guide covers Sunday programs. For a child aged 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) at QAF runs Sundays from 11 AM to 3 PM at 900 Dynes Rd and includes Quran alongside Arabic, math and STEM, and soccer ($190/month, September–June). QAF also runs Quran halaqat with a parent portal that shows attendance and hifz progress, so you can see each week’s portion being checked.
 
-For younger children, the Quran in our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) focuses on short surahs from Juz Amma, which lines up with the gentle track above.
+For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, where daily Quran focuses on short surahs from Juz Amma, which lines up with the gentle track above.
 
 ## Is QAF right for your family?
 
-QAF’s Quran learning suits families in or near Nepean who want a structured, in-person setting with a teacher listening regularly. The Sunday Camp fits children aged 8–15 who attend public or private school during the week and need one dependable Quran-and-Arabic day. The full-day JK/SK program fits 4- and 5-year-olds whose parents want Quran, Arabic and Islamic studies woven into the school day.
+QAF’s Quran learning suits families in or near Nepean who want a structured, in-person setting with a teacher listening regularly. The Sunday Camp fits children aged 8–15 who attend public or private school during the week and need one dependable Quran-and-Arabic day. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
-It is not the best fit if your child is outside those age ranges, if you live across the city and a weekly drive to Dynes Road is unrealistic, or if you want a full-time hifz school where memorization is the main focus of the day. In those cases, a local masjid program or a vetted online teacher combined with this plan at home may serve you better. Either way, the plan above works with any good teacher.
+It is not the best fit if your child is under 8, if you live across the city and a weekly drive to Dynes Road is unrealistic, or if you want a full-time hifz school where memorization is the main focus of the day. In those cases, a local masjid program or a vetted online teacher combined with this plan at home may serve you better. Either way, the plan above works with any good teacher.
 
 ## Final thoughts
 

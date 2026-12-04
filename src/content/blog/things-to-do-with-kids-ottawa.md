@@ -149,6 +149,6 @@ A little planning makes outings smoother when you are fitting in prayers and loo
 
 There are wonderful things to do with kids in Ottawa in every season, and many of the best are free or low-cost. Mix a museum visit in the free hour, a walk in Gatineau Park and a library storytime, and you have a full month of family outings.
 
-If you are new to the city and also exploring schools, our guides to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) and [junior kindergarten in Ottawa](/blog/junior-kindergarten-ottawa-guide) can help. For older kids aged 8–15, [QAF Sunday Camp](/sunday-camp) offers Quran, Arabic, STEM and soccer on Sundays from 11 AM to 3 PM.
+If you are new to the city and also exploring schools, the guides to [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) and [junior kindergarten in Ottawa](https://rootedfaith.ca/blog/junior-kindergarten-ottawa-guide) from our partner, Rooted Faith Islamic Academy, can help. For older kids aged 8–15, [QAF Sunday Camp](/sunday-camp) offers Quran, Arabic, STEM and soccer on Sundays from 11 AM to 3 PM.
 
-> **Looking for an Islamic kindergarten in Ottawa?** QAF School offers full-day Islamic JK and SK at 900 Dynes Rd in Nepean, with daily Arabic, Quran and Islamic Studies. [Submit an inquiry or book a visit](/inquiry).
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

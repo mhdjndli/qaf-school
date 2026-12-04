@@ -125,7 +125,7 @@ Signs your child is ready:
 - They imitate sounds accurately and enjoy repeating.
 - They show interest when older siblings or parents read.
 
-Early Arabic exposure makes a real difference. Children who hear Arabic daily tend to master tricky letters faster, which is one reason we wrote about [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
+Early Arabic exposure makes a real difference. Children who hear Arabic daily tend to master tricky letters faster, which is one reason we wrote about [why early Arabic immersion matters](https://rootedfaith.ca/blog/why-early-arabic-immersion-matters).
 
 ## How long it takes to start reading the Quran
 
@@ -156,10 +156,10 @@ After the qaida, most teachers move children to Juz Amma or a simplified Mushaf 
 
 In Ottawa, families typically learn a qaida through mosque weekend programs, private or online tutors, or Islamic schools. Our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) covers the local options, and if you are weighing a tutor on a screen versus a teacher in a room, read [online vs in-person Quran classes](/blog/online-vs-in-person-quran-classes).
 
-At QAF, our JK and SK students build their Arabic foundations through daily Arabic immersion and learn short surahs from Juz Amma as part of the [kindergarten program](/program). For children aged 8 to 15, [QAF Sunday Camp](/sunday-camp) includes Quran and Arabic reading and writing alongside math, STEM and soccer.
+At QAF, [QAF Sunday Camp](/sunday-camp) includes Quran in small groups by level and Arabic reading and writing for children aged 8 to 15, alongside math, STEM and soccer, so a child still working through a qaida and a fluent reader each work at the right pace. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, where children build Arabic foundations every day.
 
 ## Final thoughts
 
 There is no single best primer. Noorani Qaida is a reliable default for young children, the Baghdadi method rewards patient teacher-led learning, and Iqra suits independent, self-paced practice. Pick the one your teacher knows, practise a little every day, and your child will be reading their first lines of the Quran sooner than you expect.
 
-> **Building a strong start in Arabic and Quran?** QAF’s full-day Islamic JK/SK program in Ottawa includes daily Arabic immersion and short surahs from Juz Amma. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

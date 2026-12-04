@@ -129,7 +129,7 @@ Weekend programs can also anchor a screen-light weekend. Ottawa has many [weeken
 
 If your child is 8 to 15 and Sundays tend to drift into screen time, a structured Sunday program can help. Our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd in Nepean, with Quran, Arabic reading and writing, math and STEM, and soccer, alongside Muslim friends. It costs $190 per month from September to June.
 
-It is a good fit for families who want a regular, active, in-person Sunday with an Islamic focus. It is not the right fit if your child is younger than 8 (our weekday [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) serves ages 4 and 5), if your family keeps Sundays for travel or extended family, or if you live far from Nepean and prefer a program closer to home.
+It is a good fit for families who want a regular, active, in-person Sunday with an Islamic focus. It is not the right fit if your child is younger than 8 (for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address), if your family keeps Sundays for travel or extended family, or if you live far from Nepean and prefer a program closer to home.
 
 ## The bottom line
 

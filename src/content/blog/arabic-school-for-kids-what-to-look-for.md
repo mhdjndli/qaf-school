@@ -13,7 +13,7 @@ An Arabic school for kids is any structured program, weekday or weekend, in pers
 
 That sounds obvious, but many programs are run by dedicated volunteers with very little structure behind them. They can still be warm and worthwhile. You just want to know what you are signing up for, so your expectations match what the program can deliver.
 
-In our classrooms we have found that children make the fastest progress when three conditions meet: lessons build on each other week to week, children hear and use a lot of Arabic in each session, and someone at home spends a few minutes a day on practice. A program can control the first two. The third is on you, and a good school will tell you exactly what to do.
+In our classes we have found that children make the fastest progress when three conditions meet: lessons build on each other week to week, children hear and use a lot of Arabic in each session, and someone at home spends a few minutes a day on practice. A program can control the first two. The third is on you, and a good school will tell you exactly what to do.
 
 ## Types of Arabic programs at a glance
 
@@ -137,7 +137,7 @@ Ottawa families have more choice than many people realize. Here is a quick map o
 
 **Weekend Islamic schools.** Many mosques and community organizations run Saturday or Sunday programs that combine Arabic with Quran and Islamic studies. Our overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) explains how to compare them.
 
-**Full-time Islamic schools.** Several schools teach Arabic every day as part of the regular timetable. See [Ottawa's Islamic schools compared](/blog/islamic-schools-in-ottawa-guide) for an overview.
+**Full-time Islamic schools.** Several schools teach Arabic every day as part of the regular timetable. See [Ottawa's Islamic schools compared](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) for an overview.
 
 **Online classes and tutors.** These can fill gaps, especially for families outside the city. Our guide to [online Arabic classes for kids](/blog/learn-arabic-online-for-kids) covers how to vet them.
 
@@ -147,7 +147,7 @@ QAF Sunday Camp is a weekly program for children aged 8 to 15, held every Sunday
 
 It suits families whose children attend public, Catholic or private school during the week and who want structured Arabic and Quran in one predictable block, rather than several separate weeknight activities.
 
-It is not the right fit if your child is younger than 8 (for ages 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) teaches Arabic daily), if you live far enough away that a weekly drive to Nepean would not be sustainable, or if your main goal is conversational fluency, which needs more weekly exposure than any single weekend program can provide. In that case, a weekend class plus daily home practice, or more intensive tutoring, is a better plan.
+It is not the right fit if your child is younger than 8 (for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at 900 Dynes Rd, the same address as QAF, with Arabic every day), if you live far enough away that a weekly drive to Nepean would not be sustainable, or if your main goal is conversational fluency, which needs more weekly exposure than any single weekend program can provide. In that case, a weekend class plus daily home practice, or more intensive tutoring, is a better plan.
 
 ## The bottom line
 

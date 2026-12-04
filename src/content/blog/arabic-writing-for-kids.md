@@ -164,20 +164,20 @@ Children should learn **naskh** first. Naskh is the clear, rounded style used in
 
 Each week's example words use only letters your child has already practised. Move faster or slower depending on your child. Some children need two weeks for a single family, and that is perfectly fine.
 
-## Arabic writing at QAF School
+## Arabic writing at QAF
 
-At QAF School, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for 4- and 5-year-olds follows a Montessori-inspired approach, with a long morning work cycle from 9:20 to 11:00 in a prepared environment. That hands-on style suits pre-writing well, because Montessori-style practical activities build the hand control children need for writing, alongside daily Arabic immersion, Quran and Islamic Studies. The program runs full-day, September to June, at 900 Dynes Rd in Nepean, and is aligned with Ontario's kindergarten curriculum.
+For ages 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes an Arabic reading and writing class every week, along with Quran, math and STEM, and soccer, on Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. Juniors work on letters and reading fluency; seniors move into writing and everyday vocabulary.
 
-For ages 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Arabic reading and writing, along with Quran, math and STEM, and soccer, on Sundays from 11 AM to 3 PM. To compare other programs across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
+For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address. Its Montessori-inspired approach suits pre-writing well, because hands-on practical activities build the hand control children need for writing, alongside daily Arabic, Quran and Islamic Studies. To compare other programs across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 
 ## Is QAF right for your family?
 
-Our kindergarten suits families with a 4- or 5-year-old who can reach Nepean each weekday and want Arabic, Quran and Islamic values built into a full school day. It is a good fit if you'd like your child's first Arabic letters to come from teachers who see them every day, rather than from occasional practice at home.
+Sunday Camp suits children aged 8 to 15 who attend another school during the week and need steady, structured Arabic reading and writing practice, at $190 per month from September to June. It is a good fit if you'd like a teacher to check your child's letter forms every week, with the home plan above filling the days in between.
 
-Sunday Camp suits children aged 8 to 15 who attend another school during the week and need steady, structured Arabic reading and writing practice, at $190 per month from September to June. QAF may not be practical for children aged 6 or 7, or for families who live far from Nepean. For those families, our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options, and the plan above works well at home.
+QAF may not be practical for children under 8, or for families who live far from Nepean. For those families, our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options, and the plan above works well at home.
 
 ## Small hands, steady practice
 
 Beautiful Arabic handwriting comes from short, regular practice and lots of encouragement, not from long worksheets. Build strong hands first, teach right to left from day one, learn the letters in shape families and celebrate every neat ب along the way.
 
-> **See how young children learn Arabic at QAF.** Book a visit to our JK/SK classroom in Nepean, or ask about Sunday Camp for ages 8–15. [Submit an inquiry](/inquiry) to choose a time, or call or WhatsApp us with questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

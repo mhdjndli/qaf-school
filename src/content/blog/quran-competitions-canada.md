@@ -127,7 +127,7 @@ At QAF, [our Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs every Su
 
 QAF Sunday Camp suits children aged 8 to 15 who attend school during the week and need one structured day of Quran and Arabic, close to Nepean, Barrhaven, Centretown and the south end. It costs $190 per month from September to June, with junior and senior classes so children learn at their level. Weekly Quran time and tracked revision are exactly what competition preparation needs.
 
-It may not suit a teen who wants intensive daily hifz or advanced ijazah-level study; that calls for more frequent one-to-one time. If you live in Orléans or Kanata, a closer weekend option may be more realistic. Younger children (4 and 5) can start their Quran journey in our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), which includes daily short surahs from Juz Amma.
+It may not suit a teen who wants intensive daily hifz or advanced ijazah-level study; that calls for more frequent one-to-one time. If you live in Orléans or Kanata, a closer weekend option may be more realistic. For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, where the Quran journey starts with daily short surahs from Juz Amma.
 
 ## Final thoughts
 

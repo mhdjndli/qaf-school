@@ -185,14 +185,14 @@ When a child is sick, disappointed or grieving:
 
 ## Building gratitude at school and on weekends
 
-Gratitude sticks best when children hear the same words at home and at school. In an Islamic classroom, duas and adab are part of the daily rhythm. At QAF, our [Islamic JK/SK program](/program) for ages 4 and 5 teaches daily duas, adab and short surahs from Juz Amma, alongside Arabic immersion and a Montessori-inspired day aligned with Ontario's kindergarten curriculum.
+Gratitude sticks best when children hear the same words at home and at school. In an Islamic classroom, duas and adab are part of the daily rhythm. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with daily duas, adab and short surahs alongside Arabic in a Montessori-inspired day.
 
-For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets every Sunday from 11 AM to 3 PM at 900 Dynes Rd. It offers Quran, Arabic, math and STEM, and soccer, at $190 a month from September to June. If you're exploring options, our overview of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compares programs across the city.
+For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets every Sunday from 11 AM to 3 PM at 900 Dynes Rd. It offers Quran, Arabic, math and STEM, and soccer, at $190 a month from September to June. If you're exploring options, Rooted Faith's overview of [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) compares programs across the city.
 
 ## Is QAF right for your family?
 
-QAF suits families within a reasonable drive of Nepean who want their 4- or 5-year-old to learn duas, Quran and good character every day in a full-day Islamic kindergarten. The day runs 9 AM to 4 PM, Monday to Friday, September to June. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available. It also suits public-school families with children aged 8 to 15 who want a weekly Islamic community on Sundays.
+QAF suits families within a reasonable drive of Nepean with children aged 8 to 15 in public or Catholic school who want a weekly Islamic community on Sundays, with Quran, Arabic and friends.
 
-It's not the right fit for children aged 6–7 or over 15, as we don't run programs for those ages. A long daily commute from Orléans or Kanata may also be too much. Wherever your child learns, the activities above work at home starting tonight.
+It's not the right fit for children under 8 or over 15, as we don't run programs for those ages. A long weekly drive from Orléans or Kanata may also be too much. Wherever your child learns, the activities above work at home starting tonight.
 
-> **Want gratitude, duas and Quran woven into your child's school day?** Book a visit to see our Islamic JK/SK in action: [submit an inquiry](/inquiry). Or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

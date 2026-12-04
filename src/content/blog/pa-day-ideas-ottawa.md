@@ -98,6 +98,6 @@ QAF does not run PA day camps. Where we can help is the rest of the year. Many p
 
 If your child is 8 to 15, **QAF Sunday Camp** runs Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean, near Prince of Wales Drive, from September to June. Each week combines Quran, Arabic reading and writing, math and STEM, and soccer, in junior and senior classes, for $190 a month. It suits families in Nepean, Barrhaven, Hunt Club and nearby neighbourhoods. If you live far east or west, a program closer to home may suit you better; see our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) and [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa).
 
-For ages 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) runs full days, Monday to Friday.
+For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
 > **Want Quran, Arabic and Muslim friends every week, not just on PA days?** See the schedule and register for [QAF Sunday Camp](/sunday-camp), or call or WhatsApp us with questions.

@@ -145,7 +145,7 @@ The Prophet ﷺ told of a man who climbed down a well to bring water in his shoe
 
 **Tell the story behind the manner.** "The Prophet ﷺ said a smile is charity" is far more memorable than "Smile, please."
 
-**Praise specifically.** "You knocked and waited. That's real adab" builds identity. Our guide to [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years) explains why.
+**Praise specifically.** "You knocked and waited. That's real adab" builds identity. Our guide to [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years) explains why.
 
 **Pick one manner a week.** Write it on the fridge and notice it every time it happens.
 
@@ -153,18 +153,18 @@ The Prophet ﷺ told of a man who climbed down a well to bring water in his shoe
 
 ## Adab at school in Ottawa
 
-Manners stick when home and school use the same words. At QAF School in Nepean, adab is part of daily learning in our full-day Islamic JK and SK classrooms, alongside Quran, duas, Islamic Studies and daily Arabic. The Montessori-inspired environment helps: children practise courtesy every day by greeting, waiting their turn, tidying materials and caring for shared spaces. Our article on how [Montessori meets Islamic values](/blog/montessori-meets-islamic-values) shows how the two fit together.
+Manners stick when home and school use the same words. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with adab part of every day alongside Quran, duas, Islamic Studies and Arabic. Its article on how [Montessori meets Islamic values](https://rootedfaith.ca/blog/montessori-meets-islamic-values) shows how practising courtesy, waiting turns and caring for shared spaces fit together.
 
-If you're comparing options, our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) covers full-time schools, and the overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) suits families whose children attend public school.
+If you're comparing options, Rooted Faith's guide to [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) covers full-time schools, and the overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) suits families whose children attend public school.
 
 ## Is QAF right for your family?
 
-QAF is a good fit if your child is 4 or 5 and you want manners, Quran and Arabic woven into a full school day rather than added on at weekends. [Our Islamic JK/SK program](/program) runs 9:00 AM to 4:00 PM, Monday to Friday, September to June, at 900 Dynes Rd, aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 annual resource fee, with a sibling discount.
+QAF is a good fit if your child is 8 to 15 and you want a weekly program where Quran and Arabic come with Muslim friends and a teacher who expects good adab. Our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd, September to June, for $190 a month.
 
-It's probably not the right fit if your child is already in Grade 1, or if a daily drive to Nepean isn't realistic. Everything in this guide works at home, and a weekend program can reinforce it. Children aged 2.5 to 4 can join our full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa), and children aged 8–15 can join our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+It's probably not the right fit if your child is under 8, or if a weekly drive to Nepean isn't realistic. Everything in this guide works at home, and a weekend program near you can reinforce it.
 
 ## Bringing it all together
 
 Islamic manners for kids aren't a list to memorise. They're habits built one moment at a time: a salam at the door, a Bismillah at the table, a knock before entering, a kind word after a sneeze. Choose one manner this week, model it, tell the story behind it and praise every attempt. Twenty manners, one a week, is a beautiful first year of adab.
 
-> **Want your child's school day to reinforce the adab you teach at home?** [Book a visit to QAF School](/inquiry) and see our Islamic JK/SK classrooms in Ottawa, or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

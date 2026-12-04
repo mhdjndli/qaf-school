@@ -146,10 +146,10 @@ If your child attends a halaqah, ask how progress is recorded and shared with pa
 
 If you are looking for local support, our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) covers the main options, and [online vs in-person Quran classes](/blog/online-vs-in-person-quran-classes) can help you choose the right format.
 
-At QAF, our JK and SK students learn short surahs from Juz Amma as part of daily Quran time in our [full-day kindergarten program](/program). For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) includes Quran alongside Arabic, math and STEM.
+At QAF, [QAF Sunday Camp](/sunday-camp) for ages 8 to 15 includes Quran in small groups by level alongside Arabic, math and STEM, and soccer. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Quran from the short surahs of Juz Amma.
 
 ## Final thoughts
 
 Quran memorization for kids is a marathon, not a sprint. Start with listening, keep each lesson tiny, revise every day, and celebrate every surah. A child who memorizes slowly but loves the Quran will carry it for life.
 
-> **Want your child to start their Quran journey early?** QAF’s full-day Islamic JK/SK program in Ottawa includes daily Quran with short surahs from Juz Amma. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

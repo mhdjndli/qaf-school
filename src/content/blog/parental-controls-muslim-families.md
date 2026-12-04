@@ -11,7 +11,7 @@ Setting up parental controls for kids takes about an hour and protects them for 
 
 Every family wants its children to be safe online. Muslim parents often add a second goal: protecting the values, modesty and adab they work hard to nurture at home. Autoplay, algorithm-driven recommendations and in-app ads can undo that quickly, especially for children who can't yet read.
 
-Parental controls are not about mistrust. They are a way of building a safe "garden" where children can explore, while you choose what grows in it. As children mature, you gradually open the gate. For more on raising children with a confident Muslim identity, see our article on [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years).
+Parental controls are not about mistrust. They are a way of building a safe "garden" where children can explore, while you choose what grows in it. As children mature, you gradually open the gate. For more on raising children with a confident Muslim identity, see our article on [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years).
 
 ## How much screen time is right for kids?
 
@@ -193,6 +193,6 @@ If your child attends an Ontario public school, the province introduced rules in
 
 Pick one layer and set it up this weekend. For most families with young children, the biggest win is YouTube Kids in "Approve content yourself" mode, followed by Family Link or Screen Time. Add router filtering when you have another hour, and keep building your halal playlist over time.
 
-If you'd like a partner in raising children with strong Islamic values, QAF's full-day Islamic Junior and Senior Kindergarten in Ottawa combines a Montessori-inspired environment with daily Arabic, Quran, Islamic Studies and adab. Families stay connected through ClassDojo; our [ClassDojo parent guide](/blog/classdojo-parent-guide) explains how it works.
+If you'd like a partner in raising children with strong Islamic values, [QAF Sunday Camp](/sunday-camp) gives children aged 8 to 15 a screen-free Sunday of Quran, Arabic, math and STEM, and soccer with Muslim friends, every week from 11 AM to 3 PM at 900 Dynes Rd. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address.
 
-> **Looking for a school that shares your values?** [Submit an inquiry](/inquiry) to book a visit to QAF and see our classrooms in action.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

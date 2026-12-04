@@ -148,6 +148,6 @@ At QAF, children aged 8–15 can join our [Sunday Quran and Arabic camp in Ottaw
 
 QAF’s Sunday Camp suits families in Ottawa with children aged 8–15 who want steady weekly Quran teaching, with a teacher checking recitation, plus a fun, social Sunday. It works best when parents can support 10–20 minutes of revision at home on other days, because one day a week is not enough on its own to memorize a surah of 83 ayat.
 
-It may not suit you if your child is under 8 (our JK/SK program for ages 4–5 focuses on short surahs from Juz Amma, not Yasin), if you need an intensive daily hifz program, or if the drive to Dynes Rd in Nepean is too long on a Sunday. In that case, our guide to [hifz programs in Ottawa](/blog/hifz-program-ottawa) may help you compare options.
+It may not suit you if your child is under 8 (younger children are better served by short surahs from Juz Amma than by Yasin), if you need an intensive daily hifz program, or if the drive to Dynes Rd in Nepean is too long on a Sunday. In that case, our guide to [hifz programs in Ottawa](/blog/hifz-program-ottawa) may help you compare options.
 
 > **Ready for a teacher to guide your child through Surah Yasin?** See the schedule, classes and fees for [QAF Sunday Camp](/sunday-camp), or call or WhatsApp us with your questions.

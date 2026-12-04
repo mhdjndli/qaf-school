@@ -113,7 +113,7 @@ For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) includes Quran in small groups
 
 QAF fits families who want steady, long-term Quran progress with visibility for parents, and who live within reach of Nepean: Barrhaven, Centretown, the south end and nearby areas. It suits children aged 8 to 15 in regular school who do well with a structured, social Sunday, and families who want halaqah progress they can actually see.
 
-It is not the best fit if your child is aiming for a fast, full-time hifz finish, or if the drive to 900 Dynes Rd would make weekly attendance unrealistic; consistency matters more than any single program. For four- and five-year-olds, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) builds the foundation with daily Quran from Juz Amma. You can also browse [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) by area.
+It is not the best fit if your child is aiming for a fast, full-time hifz finish, or if the drive to 900 Dynes Rd would make weekly attendance unrealistic; consistency matters more than any single program. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, building the foundation with daily Quran from Juz Amma. You can also browse [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) by area.
 
 ## The timeline that matters
 

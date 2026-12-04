@@ -3,7 +3,7 @@ The easiest halal lunch ideas for kids are simple foods your child already likes
 > **Key takeaways**
 > - A balanced school lunch follows Canada's Food Guide: half vegetables and fruit, a quarter whole grains and a quarter protein, with water to drink.
 > - Halal goes beyond meat: check snacks for gelatin, and keep halal food separate from non-halal food at home and when eating out.
-> - Nut-free means no peanuts, tree nuts or "may contain" products. Many Ontario schools, including QAF, are nut-free.
+> - Nut-free means no peanuts, tree nuts or "may contain" products. Many Ontario schools are nut-free.
 > - Keep cold food cold with an ice pack and hot food hot in a pre-warmed thermos. Health Canada's danger zone is 4 °C to 60 °C.
 
 ## What makes a good halal school lunch?
@@ -156,7 +156,7 @@ Two small pancakes with cream cheese or labneh and berries. A fun change for pic
 
 ## Halal, nut-free snack ideas
 
-At QAF, families pack a lunch plus two snacks each day, and many schools follow a similar routine. These snacks are easy, nut-free and halal-friendly.
+Many schools ask families to pack a lunch plus two snacks each day. These snacks are easy, nut-free and halal-friendly.
 
 ### 31. Fresh fruit
 
@@ -234,7 +234,7 @@ Health Canada lists 11 [priority food allergens](https://www.canada.ca/en/health
 4. **Step 4: Watch bakery items, granola bars and trail mixes**, which often contain or may contain nuts.
 5. **Step 5: Teach your child not to trade or share food.**
 
-QAF School is nut-free, and all food must be halal. This makes lunch simpler for families, because every child at the table follows the same rules.
+Many Islamic schools are nut-free and require all food to be halal. That makes lunch simpler for families, because every child at the table follows the same rules.
 
 ## Food safety for packed lunches
 
@@ -257,8 +257,8 @@ On busy weeks, keep a "lunch shelf" in the pantry with nut-free crackers, canned
 
 ## Making halal lunches easy
 
-The best halal lunch ideas for kids are the ones you can repeat without stress. Choose eight or ten favourites from this list, rotate them through the week, and let your child help pack. Practising opening their own containers at home is worth it too: it is one of the self-care skills on our [JK readiness checklist](/blog/jk-readiness-checklist).
+The best halal lunch ideas for kids are the ones you can repeat without stress. Choose eight or ten favourites from this list, rotate them through the week, and let your child help pack. Practising opening their own containers at home is worth it too: it is one of the self-care skills on the [JK readiness checklist](https://rootedfaith.ca/blog/jk-readiness-checklist) from our partner school, Rooted Faith Islamic Academy.
 
-For more on your child's school day, read [what a day looks like at QAF](/blog/what-a-day-looks-like-at-qaf), or visit our [parents page](/parents) and [FAQ](/faq).
+If your child is starting preschool or kindergarten, Rooted Faith shows [what a day looks like at Rooted Faith](https://rootedfaith.ca/blog/a-day-at-rooted-faith); it runs a full-day Islamic preschool and JK/SK for ages 2.5 to 5 at the same address as QAF.
 
-> **Looking for a halal, nut-free Islamic kindergarten in Ottawa?** QAF School offers full-day Islamic JK and SK with daily Arabic, Quran and Islamic Studies. [Submit an inquiry or book a visit](/inquiry).
+> **Packing for Sundays too?** [QAF Sunday Camp](/sunday-camp) runs 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, soccer, and a break and snack with friends. [Contact us](/contact) with questions.

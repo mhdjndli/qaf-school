@@ -177,7 +177,7 @@ Quran apps are only as good as the habits around them. A few rules make a big di
 
 ## Quran apps and classroom learning in Ottawa
 
-In our classroom, we see apps work best as support for what children learn with a teacher. At QAF, JK and SK students learn short surahs from Juz Amma together each day, and parents follow progress through ClassDojo photos, videos and updates, so families can choose the same surahs to play at home. For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) offers in-person Quran and Arabic.
+In our classes, we see apps work best as support for what children learn with a teacher. For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) offers in-person Quran in small groups by level, plus Arabic, every Sunday, so families can play the surahs their child is working on at home during the week. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Quran from the short surahs of Juz Amma.
 
 For other local options, see our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa).
 
@@ -185,4 +185,4 @@ For other local options, see our guide to [Quran classes for kids in Ottawa](/bl
 
 Start with Quran.com for free, accurate listening. Add Thurayya for young memorizers or Learn Quran Tajwid for readers, and move to Tarteel when your child is older and memorizing seriously. Keep sessions short and supervised, and always pair screen practice with reciting to a real person.
 
-> **Want a strong Quran foundation from the start?** QAF’s full-day Islamic JK/SK program in Ottawa includes daily Quran, Arabic immersion and Islamic Studies. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

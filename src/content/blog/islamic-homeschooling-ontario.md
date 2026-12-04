@@ -113,7 +113,7 @@ Here is a side-by-side comparison of the three paths Muslim families in Ontario 
 | **Teachers** | Parents, plus tutors and classes | Trained teachers in one setting | Certified teachers plus weekend teachers |
 | **Best for** | Families with time, structure and a strong support network | Families wanting faith and academics integrated daily | Families wanting public school plus regular Islamic learning |
 
-For a deeper look at the two school options, see our comparison of [Islamic school vs public school in Ontario](/blog/islamic-school-vs-public-school-ontario).
+For a deeper look at the two school options, see our comparison of [Islamic school vs public school in Ontario](https://rootedfaith.ca/blog/islamic-school-vs-public-school-ontario).
 
 ## Hybrid options: the middle path
 
@@ -144,4 +144,4 @@ If the answers feel solid, homeschooling can be a deeply rewarding way to raise 
 
 Ontario gives families wide freedom to homeschool: notify your board, plan for literacy and numeracy, and you are free to build an education around your faith. The families who thrive are those who plan for the hard parts, especially Quran instruction, Arabic and community, from the start. Whatever path you choose, consistency matters more than perfection.
 
-> **Homeschooling and want a weekly Islamic program for your 8- to 15-year-old?** QAF Sunday Camp offers Quran, Arabic, STEM and soccer every Sunday in Ottawa. [Learn about Sunday Camp](/sunday-camp) or [submit an inquiry](/inquiry) to ask about spaces.
+> **Homeschooling and want a weekly Islamic program for your 8- to 15-year-old?** QAF Sunday Camp offers Quran, Arabic, STEM and soccer every Sunday in Ottawa. [Learn about Sunday Camp](/sunday-camp) or [contact us](/contact) to ask about spaces.

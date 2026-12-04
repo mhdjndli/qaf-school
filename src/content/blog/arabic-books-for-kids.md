@@ -73,7 +73,7 @@ The [Etisalat Award for Arabic Children's Literature](https://en.wikipedia.org/w
 
 Award winners are not always easy to find in Canada, so check online Arabic bookstores or ask a library to request them.
 
-> **Tip:** In our classroom, we've found that children ask for the same Arabic picture book again and again. That is exactly what you want: each rereading adds words they recognize.
+> **Tip:** Teachers often find that young children ask for the same Arabic picture book again and again. That is exactly what you want: each rereading adds words they recognize.
 
 ## Levelled readers for children learning to read (ages 4–9)
 
@@ -155,16 +155,14 @@ Children learn the most from the second, fifth and tenth reading of a book. Keep
 
 ## Is QAF right for your family?
 
-Books at home work best alongside daily Arabic with a teacher. Our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5 includes daily Arabic immersion within a full day, 9:00 AM to 4:00 PM, September to June, at 900 Dynes Rd in Nepean. Children build the listening and letter skills that make Arabic books feel familiar.
+Books at home work best alongside regular Arabic with a teacher. For ages 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Arabic reading and writing along with Quran, math and STEM, and soccer, on Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. To compare other programs, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 
-For ages 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Arabic reading and writing along with Quran, math and STEM, and soccer, on Sundays from 11 AM to 3 PM. To compare other programs, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
+Sunday Camp is a good fit if your child is 8 to 15, already in another school during the week, and you live within a reasonable drive of Nepean. At $190 per month, September to June, it adds steady Arabic reading and writing to the weekend, and families who don't speak Arabic at home often find a weekly class makes Arabic books at home much easier to share.
 
-QAF's kindergarten is a good fit if your child is 4 or 5, you live within a reasonable drive of Nepean, and you want Arabic and Quran woven into a full school day that is aligned with Ontario's kindergarten curriculum. Families who don't speak Arabic at home often find daily immersion makes Arabic books at home much easier.
-
-If your child is 8 to 15 and already in another school, our Sunday Camp ($190 per month, September to June) adds Arabic reading and writing on weekends. QAF may not suit children aged 6 or 7, or families far from Nepean on weekdays. In that case, our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options, and the reading plan above works at any age.
+QAF's programs start at age 8. For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with Arabic every day. If Nepean is too far, our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options, and the reading plan above works at any age.
 
 ## Build your Arabic bookshelf one stage at a time
 
 Start with three to five books at your child's level, read them often, and add a levelled series once your child knows the letters. Within a few months, Arabic books stop being "homework" and become part of bedtime.
 
-> **See Arabic learning in action.** Book a visit to QAF's JK/SK classroom in Nepean, or ask about Sunday Camp for ages 8–15. [Submit an inquiry](/inquiry) to choose a time, or call or WhatsApp us with questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

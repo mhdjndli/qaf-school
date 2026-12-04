@@ -30,7 +30,7 @@ These are typical patterns from classroom experience, not fixed rules. A focused
 
 ### Ages 3–5: the listening years
 
-Young children absorb rhythm and sound with ease. In our kindergarten classrooms, children aged 4 and 5 learn short surahs from Juz Amma through daily listening, repetition and recitation together, long before they read fluently. This is not formal hifz, but it lays the groundwork: a love of the Quran, a good ear and the habit of reciting. Our list of [short surahs for kids](/blog/short-surahs-for-kids) suggests a gentle order.
+Young children absorb rhythm and sound with ease. In a good Islamic kindergarten, children aged 4 and 5 learn short surahs from Juz Amma through daily listening, repetition and recitation together, long before they read fluently. This is not formal hifz, but it lays the groundwork: a love of the Quran, a good ear and the habit of reciting. Our list of [short surahs for kids](/blog/short-surahs-for-kids) suggests a gentle order.
 
 ### Ages 6–9: the usual starting window
 
@@ -104,15 +104,15 @@ If your child cries before most sessions, forgets yesterday’s lesson every day
 
 ## Starting the journey in Ottawa
 
-At QAF, children aged 4 and 5 in our [Islamic JK/SK program in Ottawa](/program) learn short surahs from Juz Amma as part of daily Quran time, which is the listening-years stage done well. For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) includes Quran in small groups every Sunday from 11 AM to 3 PM at 900 Dynes Rd, and QAF runs Quran and hifz halaqat with a parent portal that shows attendance and hifz progress.
+For ages 4 and 5, QAF's partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic JK/SK at the same address where children learn short surahs as part of daily Quran time, which is the listening-years stage done well. At QAF, for ages 8 to 15, [QAF Sunday Camp](/sunday-camp) includes Quran in small groups every Sunday from 11 AM to 3 PM at 900 Dynes Rd, and QAF runs Quran and hifz halaqat with a parent portal that shows attendance and hifz progress. For ages 9 to 13, the [Tuesday program](/tuesday) adds an evening of Quran, Tajweed and Sira; it is full this year, with a waitlist open.
 
 For a wider view of local options, see our guides to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) and [hifz programs in Ottawa](/blog/hifz-program-ottawa).
 
 ## Is QAF right for your family?
 
-QAF fits families in and around Nepean, Barrhaven and the south end who want to build a Quran foundation early and keep it growing. If your child is 4 or 5, our kindergarten includes daily Quran within a full-day, September-to-June program. If your child is 8 to 15, Sunday Camp and our halaqat offer a steady, trackable path alongside regular school.
+QAF fits families in and around Nepean, Barrhaven and the south end who want a steady Quran path alongside regular school. If your child is 8 to 15, Sunday Camp and our halaqat offer a steady, trackable path, and the Tuesday program adds a weekday session for ages 9 to 13.
 
-QAF is not the right fit if your child is 6 or 7 and you want a weekday program for them, since our kindergarten serves ages 4 and 5 and Sunday Camp starts at 8. It is also not ideal if you live far from Nepean or want full-time hifz. In those cases, compare [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) closer to home.
+QAF is not the right fit if your child is under 8, since Sunday Camp starts at that age. It is also not ideal if you live far from Nepean or want full-time hifz. In those cases, compare [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) closer to home.
 
 ## The right time is the ready time
 

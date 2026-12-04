@@ -110,12 +110,12 @@ That repeated, back-and-forth talk is exactly what child development researchers
 
 ## Is QAF right for your family?
 
-If your child is 4 or 5 and you would like Arabic woven into every day, not just practised at home, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) may be a good fit. QAF offers full-day Junior and Senior Kindergarten with daily Arabic immersion in a Montessori-inspired setting at 900 Dynes Rd in Nepean, aligned with Ontario's kindergarten curriculum and including Quran, duas and Islamic manners. The day runs 9:00 AM to 4:00 PM, Monday to Friday, from September to June, and many of our families do not speak Arabic at home.
+QAF's programs are for children aged 8 to 15. Our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd in Nepean, with Arabic reading and writing, Quran, math and STEM, and soccer, for $190 a month from September to June. Many of our families do not speak Arabic at home.
 
-It may not suit you if your child is outside the 4–5 age range, or if a daily trip to Nepean is not practical. For ages 8 to 15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) offers weekly Arabic reading and writing, and our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) covers other options across the city.
+If your child is 2.5 to 5 and you would like Arabic woven into every day, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Arabic immersion in a Montessori-inspired setting. Our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) covers other options across the city.
 
 ## The bottom line
 
 Colors in Arabic for kids are one of the easiest and most rewarding places to start: six core words with one pattern, a handful of colours named after fruit and flowers, and endless chances to practise in everyday life. Name colours at snack, while dressing and on every walk, play a few games each week, and your child will soon be telling you their لَوْنِي الْمُفَضَّلُ.
 
-> **See colours, songs and Arabic in action.** Visit our JK/SK classroom at 900 Dynes Rd and see how children learn Arabic through play every day. [Submit an inquiry to book a visit](/inquiry), or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

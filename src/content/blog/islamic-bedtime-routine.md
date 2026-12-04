@@ -116,18 +116,18 @@ The Prophet ﷺ taught that "a good dream is from Allah, and a bad dream is from
 
 ## How the routine connects to the school day
 
-A calm bedtime makes for a calm morning, and children who sleep well settle into class more easily. At QAF School in Nepean, our full-day Islamic JK and SK children learn the same duas and short surahs from Juz Amma during the day that families use at night, so home and school reinforce each other. Drop-off is 8:45–9:00 AM, so a steady bedtime makes the mornings far easier.
+A calm bedtime makes for a calm morning, and children who sleep well settle into class more easily. For ages 2.5 to 5, QAF's partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool and JK/SK at 900 Dynes Rd in Nepean, where children learn the same duas and short surahs during the day that families use at night, so home and school reinforce each other.
 
-If you're comparing options, our guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) lays out full-time and weekend choices, and families with older children often add one of the [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) to build up Ayat al-Kursi and Al-Mulk.
+If you're comparing options, Rooted Faith's guide to [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) lays out full-time and weekend choices, and families with older children often add one of the [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) to build up Ayat al-Kursi and Al-Mulk.
 
 ## Is QAF right for your family?
 
-QAF fits families with a 4- or 5-year-old who want the duas, surahs and adab practised at home to be part of the school day too. [Our Islamic JK/SK program](/program) runs September to June, 9:00 AM to 4:00 PM, at 900 Dynes Rd, with daily Arabic, Quran and Islamic Studies in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 resource fee.
+QAF fits families with children aged 8 to 15 who want the surahs practised at home, like Ayat al-Kursi and Al-Mulk, to grow with a teacher each week. Our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd, September to June, with Quran in small groups by level, Arabic, math and STEM, and soccer, for $190 a month.
 
-It isn't the right fit if your child is outside the 4–5 age range or the daily drive to Nepean doesn't work for you. The bedtime routine in this guide works anywhere, and older children aged 8–15 can build their Quran on Sundays at our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+It isn't the right fit if your child is under 8 or the weekly drive to Nepean doesn't work for you. The bedtime routine in this guide works anywhere.
 
 ## Bringing it all together
 
 An Islamic bedtime routine for kids doesn't need to be long. Wudu, a shaken-out bed, three short surahs, Ayat al-Kursi, a story and "Bismika Allahumma amutu wa ahya" on the right side: that's the whole Sunnah, and it fits in twenty minutes. Start with one or two steps tonight and keep the order the same. In a few months your child will be leading it, and you'll have given them a habit that lasts long after they've outgrown bedtime stories.
 
-> **Want the duas and surahs your child says at night to be part of their school day?** [Book a visit to QAF School](/inquiry) to see our Islamic JK/SK classrooms in Ottawa, or call or WhatsApp us.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

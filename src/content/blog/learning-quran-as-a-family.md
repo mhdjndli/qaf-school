@@ -116,13 +116,13 @@ Hand over leadership. Ask a teen to prepare a two-minute reflection on the focus
 
 A family halaqa is the heart of Quran learning, but children also need a teacher who corrects tajweed and sets a clear path. Our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) compares local formats for different ages and schedules.
 
-At QAF, children aged 8 to 15 study Quran every Sunday from 11 AM to 3 PM at 900 Dynes Rd in [our Sunday Quran and Arabic camp in Ottawa](/sunday-camp), alongside Arabic reading and writing, math and STEM, and soccer. QAF also runs Quran and hifz halaqat with a parent portal that shows attendance and hifz progress, which makes it easy to choose what to revise in your family halaqa each week. For 4- and 5-year-olds, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) includes daily Quran with short surahs from Juz Amma, so your youngest arrives at the family circle with something to recite.
+At QAF, children aged 8 to 15 study Quran every Sunday from 11 AM to 3 PM at 900 Dynes Rd in [our Sunday Quran and Arabic camp in Ottawa](/sunday-camp), alongside Arabic reading and writing, math and STEM, and soccer. QAF also runs Quran and hifz halaqat with a parent portal that shows attendance and hifz progress, which makes it easy to choose what to revise in your family halaqa each week. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Quran from the short surahs of Juz Amma, so your youngest can arrive at the family circle with something to recite.
 
 ## Is QAF right for your family?
 
-QAF is a good fit if you have children aged 4–5 who need a full-day Islamic JK/SK, or children aged 8–15 who attend school during the week and would benefit from a structured Sunday of Quran and Arabic. Sunday Camp is $190 per month from September to June, with junior and senior classes, in Nepean near Prince of Wales Drive. Many siblings of different ages can each find a fit across the two programs.
+QAF is a good fit if you have children aged 8–15 who attend school during the week and would benefit from a structured Sunday of Quran and Arabic. Sunday Camp is $190 per month from September to June, with junior and senior classes, in Nepean near Prince of Wales Drive, so siblings of different ages can each find their level. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
-It may not be the right fit if your children are 6 or 7 (between our kindergarten and Sunday Camp ages), if you live far from Nepean, or if you want intensive daily hifz. In those cases, a local mosque class or tutor, plus a strong family halaqa, can be the right combination.
+It may not be the right fit if your children are under 8, if you live far from Nepean, or if you want intensive daily hifz. In those cases, a local mosque class or tutor, plus a strong family halaqa, can be the right combination.
 
 ## Final thoughts
 

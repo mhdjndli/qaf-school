@@ -127,7 +127,7 @@ If your family reads Urdu or Persian, you may know a slightly different set of d
 | 7–9 | Count to 100 using the "ones and tens" rule; read page numbers | Board games, dice games, reading the mushaf's page numbers |
 | 10+ | Use numbers in sentences; begin number–noun agreement | Telling time, prices, simple word problems in Arabic |
 
-In our kindergarten classroom we have found that children learn numbers fastest when counting is woven into the day: counting classmates at circle, counting steps on the way outside, counting crackers at snack. Ten seconds of counting, many times a day, beats a long worksheet.
+Early-years teachers often find that children learn numbers fastest when counting is woven into the day: counting classmates at circle, counting steps on the way outside, counting crackers at snack. Ten seconds of counting, many times a day, beats a long worksheet.
 
 ## 10 games for learning Arabic numbers
 
@@ -164,16 +164,16 @@ Arabic numbers become meaningful when children see them in real life:
 
 ## Is QAF right for your family?
 
-For ages 4 and 5, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) teaches Arabic through daily immersion, so counting, numbers and early math happen in Arabic as part of a Montessori-inspired day, alongside a program aligned with Ontario's kindergarten curriculum. Full-day JK and SK run 9:00 AM to 4:00 PM, Monday to Friday, September to June, at 900 Dynes Rd in Nepean. Tuition is $690 per month for 10 months plus a $190 annual resource fee.
+For ages 8 to 15, QAF Sunday Camp combines Arabic reading and writing with Quran, math and STEM, and soccer, every Sunday from 11 AM to 3 PM at 900 Dynes Rd in Nepean, for $190 per month. See the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
 
-For ages 8 to 15, QAF Sunday Camp combines Arabic reading and writing with Quran, math and STEM, and soccer, every Sunday from 11 AM to 3 PM, for $190 per month. See the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, where counting and early math happen in Arabic as part of a Montessori-inspired day.
 
-Wherever you live in Ottawa, many families add structured Arabic through a weekend program or a full-time Islamic school. Our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) compares the routes, and our overview of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) covers full-time options.
+Wherever you live in Ottawa, many families add structured Arabic through a weekend program or a full-time Islamic school. Our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) compares the routes, and our overview of [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) covers full-time options.
 
-QAF is less suitable if your child is 6 or 7 (between our two programs), or if a regular drive to Nepean is not realistic. In that case, a local weekend program plus daily counting games at home will still take your child a long way.
+QAF is less suitable if your child is under 8, or if a weekly drive to Nepean is not realistic. In that case, a local weekend program plus daily counting games at home will still take your child a long way.
 
 ## The bottom line
 
 Arabic numbers for kids are easier than they look. Learn ten words, notice the pattern for the teens and tens, remember the "ones first" rule for 21 to 99, and spend a few days on the Eastern digits, especially ٦ and ٧. Then count everything, every day. By the time your child can find a page in the mushaf by its number, Arabic counting will feel completely natural.
 
-> **See Arabic in a kindergarten day.** Book a visit to our JK/SK classroom at 900 Dynes Rd and watch children count, sing and learn in Arabic. [Submit an inquiry to book a visit](/inquiry), or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

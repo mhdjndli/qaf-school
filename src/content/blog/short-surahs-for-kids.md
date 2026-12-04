@@ -187,7 +187,7 @@ For a full plan on pacing, revision and tracking progress, read our step-by-step
 
 ## Learning short surahs in Ottawa
 
-At QAF, short surahs from Juz Amma are part of every day in our full-day Islamic JK and SK [kindergarten program](/program), together with duas, adab, Islamic Studies and daily Arabic immersion. Children recite together, learn the meanings through stories and activities, and parents can follow along through ClassDojo updates and practise at home.
+For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, where short surahs from Juz Amma are part of every day, together with duas, adab, Islamic Studies and Arabic. For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) continues with Quran in small groups by level every Sunday.
 
 If you are looking for Quran classes for older children in Ottawa, see our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa).
 
@@ -195,4 +195,4 @@ If you are looking for Quran classes for older children in Ottawa, see our guide
 
 Start with Al-Fatiha, Al-Ikhlas, Al-Falaq and An-Nas, then move through the list one surah at a time. Teach by ear, explain the meaning simply, revise every day and make each new surah a celebration. Within a year or two, many children carry a treasury of surahs they will recite for the rest of their lives.
 
-> **Want your child to learn Quran and Arabic in a warm Islamic setting?** QAF’s full-day JK/SK program in Ottawa includes daily short surahs from Juz Amma. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

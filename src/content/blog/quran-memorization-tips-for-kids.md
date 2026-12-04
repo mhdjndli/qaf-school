@@ -201,7 +201,7 @@ At QAF, children aged 8 to 15 study Quran every Sunday, 11 AM to 3 PM, at 900 Dy
 
 QAF is a good fit if your child is 8 to 15, attends school during the week and would benefit from a weekly, structured Quran class with clear progress updates. Sunday Camp is $190 per month from September to June, with junior and senior classes so children learn at their level. It is in Nepean, near Prince of Wales Drive, which is convenient for much of the south and west end.
 
-It may not be the right fit if your child needs daily, intensive hifz; in that case, ask us about our halaqat or look for a dedicated full-time program. Families far from Nepean might find a closer option. For 4- and 5-year-olds, our [Islamic JK/SK program](/program) includes daily Quran with short surahs from Juz Amma.
+It may not be the right fit if your child needs daily, intensive hifz; in that case, ask us about our halaqat or look for a dedicated full-time program. Families far from Nepean might find a closer option. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Quran from the short surahs of Juz Amma.
 
 ## Final thoughts
 

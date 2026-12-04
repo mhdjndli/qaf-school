@@ -196,13 +196,13 @@ Parents can comfortably teach topics 1–8. Case endings and verb forms are easi
 
 For children aged 8 to 15, the age when explicit grammar becomes useful, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. Students study Arabic reading and writing and Quran in junior and senior classes, along with math and STEM and soccer, for $190 per month from September to June.
 
-For younger children, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5 offers daily Arabic immersion, which is where the natural grammar of the early years comes from. To compare other options across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
+For younger children, daily Arabic immersion is where the natural grammar of the early years comes from; for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address. To compare other options across the city, see our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 
 ## Is QAF right for your family?
 
 QAF's Sunday Camp suits children aged 8 to 15 who go to public, Catholic or private school during the week and need steady Arabic and Quran learning in a structured group, with friends their own age. Junior and senior classes mean an 8-year-old and a 14-year-old aren't working from the same page.
 
-It may not be the right fit if your child needs intensive one-to-one grammar study, such as preparation for an advanced Arabic exam, or if Sunday afternoons in Nepean are hard for your family to reach. Our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options, and for children under 8, our JK/SK program or home reading is a better starting point.
+It may not be the right fit if your child needs intensive one-to-one grammar study, such as preparation for an advanced Arabic exam, or if Sunday afternoons in Nepean are hard for your family to reach. Our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) lists other options, and for children under 8, home reading and plenty of spoken Arabic are a better starting point.
 
 ## Grammar is a key, not a gate
 

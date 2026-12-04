@@ -135,8 +135,8 @@ Local families can give memories instead of more things.
 
 ## Is QAF right for your family?
 
-For many parents, the biggest gift is a strong Islamic foundation in the early years. QAF's full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) is for children aged 4 and 5. It runs 9 AM to 4 PM, Monday to Friday, September to June, with daily Arabic immersion, Quran from Juz Amma, duas and adab, in a Montessori-inspired classroom aligned with Ontario's kindergarten curriculum. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available.
+For many parents, the biggest gift is a strong Islamic foundation that keeps growing. QAF Sunday Camp gives children aged 8 to 15 Quran, Arabic reading and writing, math and STEM, and soccer every Sunday from 11 AM to 3 PM at 900 Dynes Rd, September to June, for $190 a month. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
-QAF is a great fit if you live within a reasonable drive of Nepean and want faith woven into every school day. It's not the right fit for children aged 6–7 or over 15, as we don't run programs for those ages. If the weekday commute to Dynes Road isn't realistic, a weekend option near you may suit your family better.
+QAF is a great fit if you live within a reasonable drive of Nepean. It's not the right fit for children under 8 or over 15, as we don't run programs for those ages; for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address. If the drive to Dynes Road isn't realistic, a weekend option near you may suit your family better.
 
-> **Thinking about an Islamic start for your child?** Book a visit to see our JK/SK classroom: [submit an inquiry](/inquiry). Or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

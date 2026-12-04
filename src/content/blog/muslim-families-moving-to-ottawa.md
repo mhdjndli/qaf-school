@@ -25,11 +25,11 @@ Most families find it easiest to tackle these in order.
 
 ## Choosing a neighbourhood: start from masjid and school
 
-Ottawa is spread out, and school runs across the city add up quickly. Rather than choosing a neighbourhood first, map the places you will visit every week. The table shows community anchors in some of the areas where many Muslim families look, with approximate drive times to our school at 900 Dynes Rd in Nepean for reference.
+Ottawa is spread out, and school runs across the city add up quickly. Rather than choosing a neighbourhood first, map the places you will visit every week. The table shows community anchors in some of the areas where many Muslim families look, with approximate drive times to QAF at 900 Dynes Rd in Nepean for reference.
 
 | Area | Masjid or Islamic centre nearby | Full-time Islamic schools nearby | Approx. drive to 900 Dynes Rd* |
 |---|---|---|---|
-| Nepean (central) | Masjid ar-Rahmah and the Ottawa Main Mosque are a short drive away | QAF School (JK/SK), Ottawa Islamic School (10 Coral Ave) and others | Under 10 min |
+| Nepean (central) | Masjid ar-Rahmah and the Ottawa Main Mosque are a short drive away | Rooted Faith Islamic Academy (preschool and JK/SK, at 900 Dynes Rd), Ottawa Islamic School (10 Coral Ave) and others | Under 10 min |
 | South Keys / Hunt Club | Masjid ar-Rahmah, 1216 Hunt Club Rd | QAF is about 6–7 km away | 10–15 min |
 | Centretown / Westboro | Centretown Mosque (397 Kent St); Ottawa Main Mosque (251 Northwestern Ave) | QAF is about 4–7 km away | 6–20 min |
 | Barrhaven | South Nepean Muslim Community (SNMC), 3020 Woodroffe Ave | SNMC Albushra School (JK–Grade 6) | 17–25 min |
@@ -40,7 +40,7 @@ Ottawa is spread out, and school runs across the city add up quickly. Rather tha
 
 *Measured on a map, outside rush hour. Real times vary with traffic and season.
 
-For a closer look at specific areas, read our guides for [Muslim families in Barrhaven](/blog/islamic-school-barrhaven) and [Orléans families](/blog/islamic-school-orleans). Our comparison of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) covers every full-time school by grade and location.
+For a closer look at specific areas, read our guides for [Muslim families in Barrhaven](https://rootedfaith.ca/blog/islamic-school-barrhaven) and [Orléans families](https://rootedfaith.ca/blog/islamic-school-orleans). Our comparison of [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) covers every full-time school by grade and location.
 
 A practical tip: before you sign a lease, drive your likely morning route at 8:15 AM on a weekday. A 15 km trip that looks easy on a Sunday can feel very different in January.
 
@@ -56,7 +56,7 @@ If you are new to Ontario, here are the basics.
 
 Ottawa's boards also run International Languages classes, including Arabic, on Saturday mornings at schools across the city.
 
-For a deeper walkthrough of documents, ESL support and registration, see our [newcomer guide to Ottawa schools](/blog/newcomer-guide-ottawa-schools).
+For a deeper walkthrough of documents, ESL support and registration, see our [newcomer guide to Ottawa schools](https://rootedfaith.ca/blog/newcomer-guide-ottawa-schools).
 
 ## Masjids and community life
 
@@ -78,14 +78,14 @@ Finding halal food in Ottawa is not hard. Halal butchers, grocers and restaurant
 Two habits help newcomer families:
 
 - **Ask how "halal" is certified.** Standards vary, so ask the shop or restaurant which certifier or supplier they use.
-- **Plan school lunches early.** Many Ottawa schools and child care centres are nut-aware or nut-free, and children usually bring a packed lunch. At our school, all food must be halal and nut-free, with a packed lunch and two snacks.
+- **Plan school lunches early.** Many Ottawa schools and child care centres are nut-aware or nut-free, and children usually bring a packed lunch.
 
 ## Health care, benefits and child care
 
 Beyond OHIP and the Canada Child Benefit, a few things are worth knowing:
 
 - **Family doctors:** finding one can take time. Ask at your masjid and at your settlement agency, and use walk-in clinics in the meantime.
-- **Child care:** many licensed programs are enrolled in the Canada-wide (CWELCC) fee-reduction system, and the City of Ottawa offers an income-tested fee subsidy. You register on the city's child care waitlist first, so start early. Our [Ottawa child care subsidy guide](/blog/ottawa-child-care-subsidy-guide) walks through it.
+- **Child care:** many licensed programs are enrolled in the Canada-wide (CWELCC) fee-reduction system, and the City of Ottawa offers an income-tested fee subsidy. You register on the city's child care waitlist first, so start early. Our [Ottawa child care subsidy guide](https://rootedfaith.ca/blog/ottawa-child-care-subsidy-guide) walks through it.
 - **Children's dental and vision:** ask your settlement worker which public programs your family qualifies for, since eligibility depends on income and status.
 
 ## Newcomer services in Ottawa
@@ -99,14 +99,14 @@ Free settlement help is one of the best-kept secrets for new families. Two long-
 
 The first year after a move is when routines are easiest to set. A few choices make a big difference:
 
-- **Ages 4–5:** a full-day Islamic kindergarten gives children Quran, Arabic and Islamic manners every day while they adjust to a new country. [Our Islamic JK/SK program](/program) runs 9:00 AM to 4:00 PM, Monday to Friday, at 900 Dynes Rd. It is Montessori-inspired, aligned with Ontario's kindergarten curriculum and includes daily Arabic immersion. Tuition is $690 per month for 10 months plus a $190 annual resource fee, with a sibling discount.
-- **Ages 8–15:** [QAF Sunday Camp](/sunday-camp) runs Sundays from 11 AM to 3 PM with Quran, Arabic reading and writing, math and STEM, and soccer, for $190 a month from September to June.
+- **Ages 2.5–5:** a full-day Islamic preschool or kindergarten gives children Quran, Arabic and Islamic manners every day while they adjust to a new country. QAF's partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at 900 Dynes Rd, Monday to Friday.
+- **Ages 8–15:** [QAF Sunday Camp](/sunday-camp) runs Sundays from 11 AM to 3 PM with Quran, Arabic reading and writing, math and STEM, and soccer, for $190 a month from September to June. For ages 9 to 13, the [QAF Tuesday program](/tuesday) adds an evening of Quran, Tajweed and Sira (full this year; waitlist open).
 - **Everyone:** keep the home language strong. Children who arrive speaking Arabic, Somali, Urdu or another language benefit from keeping it while they add English and French.
 
 ## Is QAF right for your family?
 
-QAF is a good fit for newly arrived families with a child aged 4 or 5 who live or plan to live within a reasonable drive of Nepean. That includes central Nepean, South Keys, Centretown, Westboro and Barrhaven. It suits parents who want a warm, structured start where faith and Arabic are part of every day, and who like daily updates on ClassDojo while they settle in.
+QAF is a good fit for newly arrived families with a child aged 8 to 15 who live or plan to live within a reasonable drive of Nepean. That includes central Nepean, South Keys, Centretown, Westboro and Barrhaven. Sunday Camp suits parents who want their child to keep Quran and Arabic going, and make Muslim friends, while they settle into a new school.
 
-It is not the right fit for every newcomer. If you settle in Orléans, Kanata or Stittsville, a daily drive to Dynes Rd is long, and a full-time school or weekend program closer to home will serve you better. We offer JK and SK only, so you will also choose a Grade 1 school later. Children aged 6 and 7 are too young for our Sunday Camp, which starts at 8.
+It is not the right fit for every newcomer. If you settle in Orléans, Kanata or Stittsville, a weekly drive to Dynes Rd is long, and a weekend program closer to home may serve you better. QAF's programs start at age 8; for younger children, see the early-years options above.
 
-> **New to Ottawa? Visit before you decide.** Seeing the classroom and meeting the teachers is the fastest way to know if QAF fits your family. [Submit an inquiry to book a visit](/inquiry), or call or WhatsApp us with your questions.
+> **New to Ottawa?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

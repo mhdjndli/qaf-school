@@ -143,7 +143,7 @@ For more ideas, our list of [Quran memorization tips for kids](/blog/quran-memor
 
 QAF is a good fit if your child is 8 to 15, attends school during the week and needs steady Quran time with progress you can actually see. Sunday Camp costs $190 per month from September to June, with junior and senior classes, at 900 Dynes Rd in Nepean. If your family wants a hifz halaqah with portal updates, [contact us](/contact) to ask about current groups and times.
 
-It may not suit you if you live far from Nepean and cannot make the Sunday drive; our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) can point you to closer options. It is also not a full-time hifz school. For 4- and 5-year-olds, our [Islamic JK/SK program](/program) includes daily Quran with short surahs from Juz Amma.
+It may not suit you if you live far from Nepean and cannot make the Sunday drive; our guide to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) can point you to closer options. It is also not a full-time hifz school. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Quran from the short surahs of Juz Amma.
 
 ## Final thoughts
 

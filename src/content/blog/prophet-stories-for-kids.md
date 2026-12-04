@@ -147,18 +147,18 @@ For more, [Quran stories for kids](/blog/stories-from-the-quran-for-kids) covers
 
 ## Learning prophet stories in Ottawa
 
-If you're in Ottawa, you don't have to do this alone. Many masjid weekend schools teach the prophets as part of Islamic Studies; our overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) and the wider guide to [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) compare options.
+If you're in Ottawa, you don't have to do this alone. Many masjid weekend schools teach the prophets as part of Islamic Studies; our overview of [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) and the wider guide to [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) compare options.
 
-At QAF School, our full-day Islamic JK and SK classrooms at 900 Dynes Rd in Nepean weave prophet stories into Islamic Studies alongside short surahs from Juz Amma, duas and daily Arabic. For older children, the [QAF Sunday Camp](/sunday-camp) (ages 8–15, Sundays 11 AM–3 PM) combines Quran and Arabic with math, STEM and soccer, so the stories they hear at home are reinforced in class.
+At QAF, the [QAF Sunday Camp](/sunday-camp) (ages 8–15, Sundays 11 AM–3 PM at 900 Dynes Rd) combines Quran and Arabic with math, STEM and soccer, and the [Tuesday program](/tuesday) for ages 9 to 13 covers Sira, the life of the Prophet Muhammad ﷺ, alongside Quran and Tajweed (full this year; waitlist open).
 
 ## Is QAF right for your family?
 
-QAF suits families in Ottawa with a child aged 4 or 5 who want a full-day, September-to-June kindergarten where Islamic Studies, Quran, duas and Arabic sit alongside a Montessori-inspired program aligned with Ontario's kindergarten curriculum. Days run 9:00 AM–4:00 PM, Monday to Friday, and tuition is $690 a month for 10 months plus a $190 resource fee. [Our Islamic JK/SK program](/program) explains the day in detail.
+QAF suits families in Ottawa with a child aged 8 to 15 in public or Catholic school who want steady weekly Quran and Arabic with other Muslim kids. Sunday Camp costs $190 a month from September to June.
 
-It is less of a fit if your child is 6 or 7 (too old for JK/SK and too young for Sunday Camp), or if a daily drive to Nepean isn't practical; a local weekend program or [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) closer to home may suit you better. For 8- to 15-year-olds in public school, Sunday Camp is the lighter-touch option at $190 a month.
+It is less of a fit if your child is under 8, or if a weekly drive to Nepean isn't practical; a local weekend program or [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) closer to home may suit you better. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with prophet stories part of daily Islamic Studies.
 
 ## Bringing it all together
 
 You don't need to master all 25 at once. Pick one prophet, tell the story from the Quran in simple words, give it one lesson and one dua, and let your child hear it many times. Over a year, those 25 stories become 25 friends your child can turn to: Yunus when they are scared, Yusuf when they are hurt, Ayyub when they are sick and Muhammad ﷺ every single day.
 
-> **Want your child to hear these stories every day, in a classroom built around faith and Arabic?** [Book a visit to QAF School](/inquiry) to see our Islamic JK/SK program in Ottawa, or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

@@ -141,7 +141,7 @@ For children aged 8 to 15, [QAF Sunday Camp](/sunday-camp) runs every Sunday fro
 
 QAF suits families in Nepean, Barrhaven, the south end and central Ottawa who want a part-time Quran and hifz path that respects their child’s school week. It works well if your child is 8 to 15, attends regular school and benefits from a social, structured Sunday, or if you want a halaqah with clear progress reporting.
 
-It may not be the right fit if your child is ready for full-time hifz with a page-a-day target, or if you live far from Nepean and a weekly drive is unrealistic; a closer program attended every week will do more good. For children aged 4 and 5, our Islamic JK/SK [program](/program) includes daily Quran with short surahs from Juz Amma, a natural first step before hifz.
+It may not be the right fit if your child is ready for full-time hifz with a page-a-day target, or if you live far from Nepean and a weekly drive is unrealistic; a closer program attended every week will do more good. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Quran from the short surahs of Juz Amma, a natural first step before hifz.
 
 ## A slow, steady path to the Quran
 

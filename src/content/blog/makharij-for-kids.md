@@ -122,7 +122,7 @@ The **khayshum** is the passage at the back of the nose. It is the source of **g
 | 7–10 | Naming the five areas, fixing tricky pairs | Printed chart, minimal pairs, recording and listening back |
 | 10+ | Full 17 makharij and letter qualities (sifat) | Structured tajweed study with a qualified teacher |
 
-In QAF’s [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), for example, JK and SK children practise letter sounds every day through Arabic and Quran time. At that age the focus is on copying the teacher until the sound is right, not on terms like *halq*. If your child is still learning the letters themselves, our guide on [how to teach the Arabic alphabet to kids](/blog/teach-arabic-alphabet-to-kids) is a good starting point, and [Noorani Qaida vs Qaida Baghdadia](/blog/noorani-qaida-vs-qaida-baghdadia) compares the primers most teachers use.
+In a good Islamic kindergarten, for example, JK and SK children practise letter sounds every day through Arabic and Quran time. At that age the focus is on copying the teacher until the sound is right, not on terms like *halq*. If your child is still learning the letters themselves, our guide on [how to teach the Arabic alphabet to kids](/blog/teach-arabic-alphabet-to-kids) is a good starting point, and [Noorani Qaida vs Qaida Baghdadia](/blog/noorani-qaida-vs-qaida-baghdadia) compares the primers most teachers use.
 
 ## Fun makharij games for home
 
@@ -143,9 +143,9 @@ For Arabic-specific sounds, a qualified Quran teacher who listens regularly is t
 
 ## Is QAF right for your family?
 
-QAF suits families in and around Nepean who want their children to learn correct Arabic sounds from a teacher, in person and regularly. Our JK/SK program is for 4- and 5-year-olds, with daily Arabic immersion and Quran built into a full school day from 9 AM to 4 PM. For ages 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd, combining Quran and Arabic reading and writing with math, STEM and soccer, for $190 a month from September to June.
+QAF suits families in and around Nepean who want their children to learn correct Arabic sounds from a teacher, in person and regularly. For ages 8–15, the [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd, combining Quran and Arabic reading and writing with math, STEM and soccer, for $190 a month from September to June. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
-QAF is not the right fit for children outside those age ranges, or for families who need a specialized one-to-one speech or tajweed program. If you live across the city, a closer masjid class may also be more practical for weekly practice.
+QAF is not the right fit for children under 8, or for families who need a specialized one-to-one speech or tajweed program. If you live across the city, a closer masjid class may also be more practical for weekly practice.
 
 ## Final thoughts
 

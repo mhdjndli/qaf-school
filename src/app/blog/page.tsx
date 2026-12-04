@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Blog · Islamic Parenting, Quran & Arabic Guides",
   alternates: { canonical: "/blog" },
   description:
-    "Guides for Muslim parents from QAF School in Ottawa: choosing a school, Quran and Arabic for kids, duas, Ramadan ideas, apps compared, and Islamic parenting tips.",
+    "Guides for Muslim parents from QAF Islamic Academy, which runs Quran, Arabic and Islamic programs for kids in Ottawa: Quran and Arabic at home, duas, Ramadan ideas, apps compared, and Islamic parenting tips.",
 };
 
 const categoryId = (cat: string) =>
@@ -30,9 +30,10 @@ export default function Blog() {
             The QAF Blog
           </h1>
           <p className="text-text-light text-lg max-w-2xl mx-auto">
-            Practical guides for Muslim parents from Ottawa&rsquo;s Islamic
-            kindergarten: choosing a school, Quran and Arabic at home, Islamic
-            parenting, and the apps and tools that actually help.
+            Practical guides for Muslim parents from QAF Islamic Academy, which
+            runs Quran, Arabic and Islamic programs for kids in Ottawa: Quran and
+            Arabic at home, Islamic parenting, and the apps and tools that
+            actually help.
           </p>
         </div>
       </section>
@@ -126,17 +127,17 @@ export default function Blog() {
       <section className="bg-gradient-to-r from-orange to-red py-16 text-center text-white">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="font-heading text-3xl font-bold mb-4 text-white">
-            Ready to learn more about QAF?
+            Looking for a weekly Quran and Arabic program?
           </h2>
           <p className="text-white/90 text-lg mb-8">
-            The best way to experience QAF is in person. Submit an inquiry and
-            we&rsquo;ll invite you in to see our classroom.
+            QAF Sunday Camp runs every Sunday from 11 AM to 3 PM for ages 8 to
+            15: Quran, Arabic reading and writing, math and STEM, and soccer.
           </p>
           <Link
-            href="/inquiry"
+            href="/sunday-camp"
             className="inline-block bg-white text-orange-dark px-8 py-4 rounded-lg font-bold text-lg hover:bg-cream transition-all hover:-translate-y-0.5 hover:shadow-lg"
           >
-            Submit Inquiry &rarr;
+            See Sunday Camp &rarr;
           </Link>
         </div>
       </section>

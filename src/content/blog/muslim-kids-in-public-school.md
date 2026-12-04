@@ -148,7 +148,7 @@ QAF Sunday Camp suits children aged 8 to 15 who attend public or Catholic school
 
 It is easiest to attend for families in Nepean, Barrhaven, Centretown, Westboro and nearby areas. If you are in Orléans or Kanata, a local mosque program may be easier to sustain every week.
 
-For younger children, QAF also runs a full-day [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) for ages 4 and 5. Families who want faith woven into the whole school day from the start sometimes choose that, then move to public school with a weekend program later. Our comparison of [Islamic school vs public school in Ontario](/blog/islamic-school-vs-public-school-ontario) can help you weigh both paths.
+For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at 900 Dynes Rd, the same address as QAF. Families who want faith woven into the whole school day from the start sometimes choose that, then move to public school with a weekend program later. Rooted Faith's comparison of [Islamic school vs public school in Ontario](https://rootedfaith.ca/blog/islamic-school-vs-public-school-ontario) can help you weigh both paths.
 
 ## Confident at school, rooted at home
 

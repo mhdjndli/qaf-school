@@ -167,10 +167,10 @@ If you live in Ottawa, you have more support than you might expect.
 - **Ottawa Catholic School Board:** The OCSB also runs an International Languages program on Saturdays. Check its current language list and registration dates.
 - **Weekend and mosque programs:** Our roundup of [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) compares local options.
 - **QAF Sunday Camp:** For ages 8 to 15, QAF's [Sunday Camp](/sunday-camp) includes Arabic reading and writing alongside Quran, math, STEM and soccer, Sundays from 11 AM to 3 PM.
-- **Full-day kindergarten:** At QAF, our Junior and Senior Kindergarten includes daily Arabic immersion, Quran and Islamic Studies. Starting early makes a real difference, because young children absorb the sounds of a new language with ease.
+- **Full-day preschool and kindergarten:** For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with daily Arabic, Quran and Islamic Studies. Starting early makes a real difference, because young children absorb the sounds of a new language with ease.
 
 ## Start small, stay consistent
 
 Teaching Arabic at home is not about perfect grammar or a perfect accent. It is about making Arabic a warm, everyday part of family life: a greeting in the morning, a song in the car, a story at bedtime. Add a good teacher, and your child has everything they need to grow.
 
-> **Want Arabic to be part of your child's school day?** QAF offers full-day Islamic JK and SK in Ottawa with daily Arabic immersion. [Submit an inquiry](/inquiry) to book a visit, or explore our [Sunday Camp](/sunday-camp) for ages 8 to 15.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

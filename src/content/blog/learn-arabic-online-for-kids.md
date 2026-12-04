@@ -142,7 +142,7 @@ QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) is an in-person opt
 
 Sunday Camp suits Ottawa families with children aged 8 to 15 who attend public or other school during the week and want structured Arabic and Quran with a real teacher in the room, plus time with other Muslim kids. Because it's a four-hour day that also includes STEM and soccer, it works well for children who find a screen lesson hard to sit through.
 
-It's not the right fit if your child is younger than 8 (for ages 4 and 5, look at our full-day kindergarten instead), if you live outside the Ottawa area, or if Sundays are already taken. In those cases, a well-vetted online program, used with the checklist above, may be the best solution.
+It's not the right fit if your child is younger than 8 (for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at 900 Dynes Rd, the same address as QAF), if you live outside the Ottawa area, or if Sundays are already taken. In those cases, a well-vetted online program, used with the checklist above, may be the best solution.
 
 ## The bottom line
 

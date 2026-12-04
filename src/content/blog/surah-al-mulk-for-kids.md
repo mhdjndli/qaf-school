@@ -147,6 +147,6 @@ QAF’s [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) is for ages 8–1
 
 QAF Sunday Camp is a good fit if your child is 8–15, you live within a reasonable Sunday drive of Nepean, and you want a teacher to listen to their recitation every week, while you keep up the nightly routine at home. Children who enjoy a full, social day (Quran and Arabic in the morning, STEM and soccer later) tend to thrive.
 
-It is not the right fit if your child is younger than 8 (for ages 4–5, see our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa)), if you need a daily or intensive hifz program, or if Sunday afternoons are already committed. For those families, a local mosque halaqa or a trusted online teacher, plus Al-Mulk every night at home, is a great plan.
+It is not the right fit if your child is younger than 8 (for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address), if you need a daily or intensive hifz program, or if Sunday afternoons are already committed. For those families, a local mosque halaqa or a trusted online teacher, plus Al-Mulk every night at home, is a great plan.
 
 > **Want a teacher to hear your child recite Al-Mulk?** See the classes, schedule and fees for [QAF Sunday Camp](/sunday-camp), or call or WhatsApp us with your questions.

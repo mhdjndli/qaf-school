@@ -133,7 +133,7 @@ Ask your local masjid whether it runs winter break programs for youth. Many Otta
 | $100–$300 | Add a few City holiday camp days or swim passes |
 | $300+ | Add a ski day, private lessons or a full week of day camp |
 
-Dress well and the cold costs nothing. A good snowsuit, waterproof mitts and a warm hat let kids stay outside for an hour or more. Our [winter clothes guide](/blog/kids-winter-clothing-school-ottawa) explains what to buy and how to layer for Ottawa winters.
+Dress well and the cold costs nothing. A good snowsuit, waterproof mitts and a warm hat let kids stay outside for an hour or more. Our [winter clothes guide](https://rootedfaith.ca/blog/kids-winter-clothing-school-ottawa) explains what to buy and how to layer for Ottawa winters.
 
 ## Planning ahead for 2027
 
@@ -141,18 +141,18 @@ The winter break is short, and the next stretch of the year comes quickly.
 
 - **Ramadan 2027** is expected to begin around February 8, with Eid al-Fitr around March 9 or 10, depending on moon sighting. The break is a good time to plan Ramadan crafts and a family goal.
 - **March Break 2027** is March 15–19 for the Ottawa Catholic School Board. Camp registration often opens in January.
-- **Kindergarten for September 2027:** Winter break is a good time to tour schools and compare [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide), because registration timelines start early in the new year.
+- **Kindergarten for September 2027:** Winter break is a good time to tour schools, including our partner [Rooted Faith Islamic Academy](https://rootedfaith.ca) for preschool and JK/SK, and compare [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide), because registration timelines start early in the new year.
 
 ## A weekly anchor after the break
 
 Many parents notice over the break how much their children enjoy time with other Muslim kids. If you want that every week, a [weekend Islamic school in Ottawa](/blog/weekend-islamic-schools-ottawa) is the simplest way to keep it going once school starts again.
 
-For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. It covers Quran, Arabic reading and writing, math and STEM, and soccer, at $190 a month from September to June. For four- and five-year-olds, our full-day [Islamic JK/SK program](/program) runs 9 AM to 4 PM on weekdays, with daily Arabic immersion and Quran.
+For ages 8 to 15, QAF's [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean. It covers Quran, Arabic reading and writing, math and STEM, and soccer, at $190 a month from September to June. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
 ## Is QAF right for your family?
 
-QAF suits families in Nepean and the nearby south and west end who want a full-day Islamic kindergarten for a child aged 4 or 5. Tuition is $690 a month for 10 months plus a $190 resource fee, and a sibling discount is available. It also suits public-school families with an 8- to 15-year-old who want one strong Sunday of Quran, Arabic, STEM and sport.
+QAF suits families in Nepean and the nearby south and west end with an 8- to 15-year-old in public or Catholic school who want one strong Sunday of Quran, Arabic, STEM and sport, at $190 a month from September to June.
 
-It's not the right fit for children aged 6–7 or over 15, as we don't run programs for those ages. If you live in Orléans, Kanata or farther out, the weekday drive to Dynes Road may be too much, and a closer weekend program may serve you better. Our guide to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) lists options across the city.
+It's not the right fit for children under 8 or over 15, as we don't run programs for those ages. If you live in Orléans, Kanata or farther out, the weekly drive to Dynes Road may be too much, and a closer weekend program may serve you better. Our guide to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) lists options across the city.
 
-> **Planning ahead for September 2027?** Book a visit and see a day in our Islamic JK/SK: [submit an inquiry](/inquiry). Or call or WhatsApp us with your questions.
+> **Want a weekly anchor after the break?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

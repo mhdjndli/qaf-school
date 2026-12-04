@@ -95,7 +95,7 @@ A practical approach for most families:
 2. **Add fusha through stories, songs and school.** Picture books, nasheeds and Arabic classes typically use standard Arabic.
 3. **Connect both to Quran.** Short surahs, duas and their meanings show children why Arabic matters beyond the home.
 
-Children handle this well, the same way Canadian children understand both casual and formal French. Our article on [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters) explores the benefits, and [how to teach Arabic at home](/blog/teach-arabic-at-home) gives a step-by-step routine.
+Children handle this well, the same way Canadian children understand both casual and formal French. Our article on [why early Arabic immersion matters](https://rootedfaith.ca/blog/why-early-arabic-immersion-matters) explores the benefits, and [how to teach Arabic at home](/blog/teach-arabic-at-home) gives a step-by-step routine.
 
 ## Practical habits that keep three languages alive
 
@@ -120,13 +120,13 @@ Your school decision can carry one of the three languages for you. Here is how t
 
 A few important details:
 
-- **French-language schools** in Ontario serve children of French-language rights holders, who are [admitted automatically](https://www.ontario.ca/page/french-language-education); other families can apply and are reviewed by the board's admission committee. In Ottawa, see our [French immersion vs English comparison](/blog/french-immersion-vs-english-ottawa) for help choosing.
+- **French-language schools** in Ontario serve children of French-language rights holders, who are [admitted automatically](https://www.ontario.ca/page/french-language-education); other families can apply and are reviewed by the board's admission committee. In Ottawa, see our [French immersion vs English comparison](https://rootedfaith.ca/blog/french-immersion-vs-english-ottawa) for help choosing.
 - **Free heritage-language classes** are available in Ottawa. For example, the Ottawa Catholic School Board's [International and Indigenous Languages program](https://conted.ocsb.ca/international-indigenous-languages-elementary/) is open to students in JK to Grade 8 from any school board, is free for Ontario residents and lists Arabic among its languages. Check current locations and times when you register.
 - **Arabic classes and weekend programs** fill the literacy gap. Our guide to [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) compares options.
 
 ### Where QAF fits
 
-At QAF School in Ottawa, our full-day Islamic JK and SK program includes daily Arabic immersion alongside English instruction aligned with Ontario's Kindergarten Program, plus Quran from Juz Amma. For families raising trilingual children, it can give Arabic a strong classroom foundation in the early years before children move to an English, French immersion or French-language school for Grade 1. You can read more on our [program page](/arabic-kindergarten-ottawa).
+QAF's programs are for school-age children: [QAF Sunday Camp](/sunday-camp) gives 8- to 15-year-olds a weekly Arabic reading and writing class alongside Quran, math and STEM, and soccer, which suits trilingual families whose children attend an English, French immersion or French-language school during the week. For the early years, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Arabic alongside English instruction aligned with Ontario's Kindergarten Program; see its [Arabic kindergarten page](https://rootedfaith.ca/arabic-kindergarten-ottawa).
 
 ## When to seek help
 
@@ -144,4 +144,4 @@ Choose a professional who understands multilingual development and will assess y
 
 Raising trilingual kids in Canada is a long game, but a very winnable one. Give the heritage language the home, let school and community carry English and French, expect mixing and phases, and keep going. The reward is a child who can pray in Arabic, play in English, study in French and speak with their grandparents in the language of their family.
 
-> **Want Arabic to be part of your child's school day from the start?** QAF School offers daily Arabic immersion in a full-day Islamic JK and SK program in Ottawa. [Submit an inquiry](/inquiry) to book a visit and hear our classroom for yourself.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

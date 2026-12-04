@@ -157,4 +157,4 @@ These ideas fit naturally after the charity habits children build during the mon
 
 The best Eid gift ideas for kids are rarely the most expensive ones. Pick one fun gift, add something meaningful, wrap it with care, and spend the day together. That is the Eid your children will remember.
 
-> **Planning your child's next step?** QAF School offers full-day Islamic JK and SK in Ottawa with daily Arabic, Quran and Islamic Studies, so the values behind Eid are part of every school day. [Submit an inquiry or book a visit](/inquiry).
+> **Looking for a gift that lasts all year?** A season of [QAF Sunday Camp](/sunday-camp) gives children aged 8 to 15 Quran, Arabic reading and writing, math and STEM, and soccer every Sunday from 11 AM to 3 PM at 900 Dynes Rd, for $190 a month. [Contact us](/contact) with questions.

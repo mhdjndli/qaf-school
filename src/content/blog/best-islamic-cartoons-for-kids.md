@@ -151,10 +151,10 @@ The best Islamic cartoons for kids are a starting point. What makes the lesson s
 - **Use the dua in real life.** If the episode taught the dua for leaving home, say it together on your next outing. Our list of [daily duas for kids](/blog/daily-duas-for-kids) has the Arabic, transliteration and sources.
 - **Connect it to Allah.** A cartoon about rain is a chance to talk about Allah sending it. Our guide to [teaching kids about Allah](/blog/teaching-kids-about-allah) has more ideas.
 
-At QAF School in Ottawa, our JK and SK students learn duas, short surahs from Juz Amma and Islamic Studies through hands-on, Montessori-inspired activities, so a song your child picks up from Omar & Hana at home often meets a lesson they already know from class. You can see how the day is structured on our [program page](/program).
+For families in Ottawa with children aged 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, where children learn duas, short surahs and Islamic Studies through hands-on, Montessori-inspired activities, so a song picked up from Omar & Hana at home often meets a lesson they already know from class.
 
 ## Bringing it all together
 
 There has never been more good Islamic content for children. For toddlers, start with Omar & Hana or Zaky & Friends. As your child grows, add IQRA Cartoon, Nussa or Aya and Yusuf for longer stories. If you want a dedicated curated library, try the free trial of Muslim Kids TV or the free tier of Durioo+ before paying. Keep viewing short, watch together, and let every episode lead back to real-life duas, manners and conversations about Allah.
 
-> **Want your child's day filled with Quran, duas and Arabic, not just on screen?** QAF School offers full-day Islamic JK and SK in Ottawa. [Submit an inquiry](/inquiry) to book a visit.
+> **Want Quran and Arabic off the screen, with friends?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions.

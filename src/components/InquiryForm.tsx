@@ -9,18 +9,6 @@ const SOURCES = [
   "Other",
 ] as const;
 
-const PROGRAMS = [
-  { value: "preschool", label: "Preschool (ages 2.5\u20134)" },
-  { value: "jk", label: "Junior Kindergarten (age 4)" },
-  { value: "sk", label: "Senior Kindergarten (age 5)" },
-] as const;
-
-type Program = (typeof PROGRAMS)[number]["value"];
-
-export function isProgram(v: unknown): v is Program {
-  return PROGRAMS.some((p) => p.value === v);
-}
-
 type FormState = {
   parentFirstName: string;
   parentLastName: string;
@@ -28,7 +16,6 @@ type FormState = {
   phone: string;
   childFirstName: string;
   childLastName: string;
-  program: Program | "";
   childDob: string;
   expectedStartDate: string;
   wantsTour: "yes" | "no";
@@ -43,7 +30,6 @@ const INITIAL: FormState = {
   phone: "",
   childFirstName: "",
   childLastName: "",
-  program: "",
   childDob: "",
   expectedStartDate: "",
   wantsTour: "yes",
@@ -52,15 +38,20 @@ const INITIAL: FormState = {
 };
 
 export default function InquiryForm({
-  defaultProgram,
+  waitlist,
 }: {
-  /** Preselected program, e.g. from /inquiry?program=preschool. */
-  defaultProgram?: string;
+  /** Signs the family up for a full program's waitlist instead of an inquiry. */
+  waitlist?: "tuesday";
 } = {}) {
-  const [form, setForm] = useState<FormState>(() => ({
-    ...INITIAL,
-    program: isProgram(defaultProgram) ? defaultProgram : "",
-  }));
+  const [form, setForm] = useState<FormState>(() =>
+    waitlist
+      ? {
+          ...INITIAL,
+          wantsTour: "no",
+          expectedStartDate: new Date().toISOString().slice(0, 10),
+        }
+      : INITIAL,
+  );
   const [status, setStatus] = useState<"idle" | "submitting" | "done" | "error">(
     "idle",
   );
@@ -80,6 +71,7 @@ export default function InquiryForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          waitlist,
           wantsTour: form.wantsTour === "yes",
           source: form.source || "Other",
         }),
@@ -106,11 +98,12 @@ export default function InquiryForm({
       <div className="bg-green/10 border border-green rounded-lg p-8 text-center">
         <div className="text-4xl mb-3">&#10003;</div>
         <h2 className="font-heading text-2xl font-bold mb-2 text-green">
-          Inquiry Received
+          {waitlist ? "You\u2019re on the Waitlist" : "Inquiry Received"}
         </h2>
         <p className="text-text-light">
-          Thank you! We&rsquo;ve received your inquiry and will be in touch
-          within two business days.
+          {waitlist
+            ? "Thank you! We\u2019ll contact you as soon as a seat opens up."
+            : "Thank you! We\u2019ve received your inquiry and will be in touch within two business days."}
         </p>
       </div>
     );
@@ -191,22 +184,7 @@ export default function InquiryForm({
             />
           </Field>
         </div>
-        <Field label="Program *">
-          <select
-            required
-            value={form.program}
-            onChange={(e) => update("program", e.target.value as FormState["program"])}
-            className={`${inputCls} bg-white`}
-          >
-            <option value="">Select a program</option>
-            {PROGRAMS.map((p) => (
-              <option key={p.value} value={p.value}>
-                {p.label}
-              </option>
-            ))}
-          </select>
-        </Field>
-        <div className="grid sm:grid-cols-2 gap-4">
+        <div className={waitlist ? "grid gap-4" : "grid sm:grid-cols-2 gap-4"}>
           <Field label="Date of birth *">
             <input
               type="date"
@@ -216,6 +194,7 @@ export default function InquiryForm({
               className={inputCls}
             />
           </Field>
+          {!waitlist && (
           <Field label="Expected start date *">
             <input
               type="date"
@@ -225,9 +204,11 @@ export default function InquiryForm({
               className={inputCls}
             />
           </Field>
+          )}
         </div>
       </fieldset>
 
+      {!waitlist && (
       <Field label="Do you want us to contact you for a tour? *">
         <div className="flex gap-6 pt-1">
           <label className="flex items-center gap-2 text-sm">
@@ -254,6 +235,7 @@ export default function InquiryForm({
           </label>
         </div>
       </Field>
+      )}
 
       <Field label="How did you hear about us? *">
         <select
@@ -290,7 +272,11 @@ export default function InquiryForm({
         disabled={status === "submitting"}
         className="w-full bg-orange text-white py-3.5 rounded-lg font-semibold text-lg hover:bg-orange-dark transition-all hover:-translate-y-0.5 hover:shadow-lg disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none"
       >
-        {status === "submitting" ? "Submitting..." : "Submit Inquiry \u2192"}
+        {status === "submitting"
+          ? "Submitting..."
+          : waitlist
+            ? "Join the Waitlist \u2192"
+            : "Submit Inquiry \u2192"}
       </button>
     </form>
   );

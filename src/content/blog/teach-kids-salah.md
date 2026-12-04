@@ -44,7 +44,7 @@ At this age, aim for presence, not performance. A child-sized mat beside yours a
 
 This is the sweet spot for structured learning. Children this age love sequences, songs and "big kid" jobs. Teach the movements first, then add the words a phrase at a time. Al-Fatihah and one short surah such as Al-Ikhlas are enough to pray. Our guide to [short surahs for kids](/blog/short-surahs-for-kids) suggests a memorisation order.
 
-In our kindergarten classroom we've found that five-year-olds learn fastest when the steps are visual (picture cards on the wall) and physical (doing each position slowly together), and when they are allowed to be imperfect.
+Early-years teachers often find that five-year-olds learn fastest when the steps are visual (picture cards on the wall) and physical (doing each position slowly together), and when they are allowed to be imperfect.
 
 ### Ages 7 and up: regular prayer
 
@@ -149,7 +149,7 @@ Families in Ottawa and across Canada face a challenge that families nearer the e
 
 Use this to your advantage: winter weekends are ideal for building the Dhuhr-Asr-Maghrib habit, and young children are not yet obligated, so there is no need to keep a five-year-old up for a late summer Isha.
 
-At QAF, our JK and SK students learn short surahs from Juz Amma, daily duas and Islamic Studies as part of the [full-day program](/program), so the words of salah are already familiar when families start practising at home. You can read how it connects to faith and confidence in [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years).
+For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, where short surahs, daily duas and Islamic Studies are part of every day, so the words of salah are already familiar when families start practising at home. Its guide to [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years) explains how this connects to faith and confidence.
 
 ## Bringing it all together
 
@@ -157,4 +157,4 @@ Teaching kids salah is a long, gentle journey: imitation at two, positions at fi
 
 Pair this guide with our list of [daily duas for kids](/blog/daily-duas-for-kids) so the remembrance of Allah fills the rest of the day too.
 
-> **Looking for an Islamic kindergarten in Ottawa?** QAF School's full-day JK and SK program brings together Quran, duas, Islamic Studies and daily Arabic immersion in a Montessori-inspired classroom. [Submit an inquiry](/inquiry) to book a visit and see it for yourself.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

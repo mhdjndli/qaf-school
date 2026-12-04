@@ -5,8 +5,13 @@ import crypto from "crypto";
 const COOKIE_NAME = "qaf_admin";
 const TOKEN_PURPOSE = "qaf-admin-v1";
 
-function adminPassword(): string {
-  return process.env.ADMIN_PASSWORD || "qafadmin";
+/**
+ * The admin password comes from ADMIN_PASSWORD. This repo is public, so in
+ * production there is no fallback: without the variable nobody can sign in.
+ */
+function adminPassword(): string | null {
+  if (process.env.ADMIN_PASSWORD) return process.env.ADMIN_PASSWORD;
+  return process.env.NODE_ENV === "production" ? null : "qafadmin";
 }
 
 function deriveToken(password: string): string {
@@ -26,8 +31,9 @@ function safeEqual(a: string, b: string): boolean {
 export async function isAdmin(): Promise<boolean> {
   const store = await cookies();
   const token = store.get(COOKIE_NAME)?.value;
-  if (!token) return false;
-  return safeEqual(token, deriveToken(adminPassword()));
+  const password = adminPassword();
+  if (!token || !password) return false;
+  return safeEqual(token, deriveToken(password));
 }
 
 export async function requireAdmin(): Promise<void> {
@@ -35,7 +41,8 @@ export async function requireAdmin(): Promise<void> {
 }
 
 export async function signIn(password: string): Promise<boolean> {
-  if (!safeEqual(password, adminPassword())) return false;
+  const expected = adminPassword();
+  if (!expected || !safeEqual(password, expected)) return false;
   const store = await cookies();
   store.set(COOKIE_NAME, deriveToken(password), {
     httpOnly: true,

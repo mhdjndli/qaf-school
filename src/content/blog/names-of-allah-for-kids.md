@@ -119,18 +119,18 @@ For more on helping children understand who Allah is, including answers to hard 
 
 ## Learning the names of Allah at school in Ottawa
 
-Children remember names best when they hear them in more than one place. At QAF School in Nepean, Islamic Studies, duas and short surahs from Juz Amma are part of every day in our full-day JK and SK classes, alongside daily Arabic immersion, so names like Ar-Rahman and Al-Khaliq come up naturally during the morning work cycle, at snack time and on the playground.
+Children remember names best when they hear them in more than one place. For ages 2.5 to 5, QAF's partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool and JK/SK at 900 Dynes Rd in Nepean, where Islamic Studies, duas and short surahs are part of every day, so names like Ar-Rahman and Al-Khaliq come up naturally during the day.
 
 If your child is older, many [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) and [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa) teach the names alongside reading and memorisation.
 
 ## Is QAF right for your family?
 
-QAF is a good fit if your child is 4 or 5, you live within reach of 900 Dynes Rd in Nepean, and you want a full-day, September-to-June kindergarten that combines a Montessori-inspired, Ontario-aligned program with Arabic, Quran and Islamic Studies. The day runs 9:00 AM to 4:00 PM, Monday to Friday, and tuition is $690 a month for 10 months plus a $190 annual resource fee. See [our Islamic JK/SK program](/program) for the full picture.
+QAF is a good fit if your child is 8 to 15, you live within reach of 900 Dynes Rd in Nepean, and you want a weekly program where Quran and Arabic sit alongside math and STEM and soccer. Our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) runs every Sunday from 11 AM to 3 PM, September to June, for $190 a month. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
-It may not suit you if your child is already in Grade 1, or if a daily commute to Nepean would be a strain. In that case, a weekend program near home plus a few minutes a day with the activities above will still go a long way. Younger children aged 2.5 to 4 can join our full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa), and older siblings aged 8–15 can join our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+It may not suit you if your child is under 8, or if a weekly trip to Nepean would be a strain. In that case, a weekend program near home plus a few minutes a day with the activities above will still go a long way.
 
 ## Bringing it all together
 
 Teaching the 99 names of Allah to kids is a lifelong project that begins with one name and one moment. Start with Ar-Rahman at every Bismillah, add a new name each week, and use them in real life: at the table, on walks, after mistakes and at bedtime. Your child will learn that Allah is not a distant idea but the One who made them, feeds them, hears them and loves them.
 
-> **Would you like your child to learn Allah's names, Quran and Arabic every day?** [Submit an inquiry](/inquiry) to book a visit to QAF School's Islamic JK/SK classrooms in Ottawa, or call or WhatsApp us with any questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

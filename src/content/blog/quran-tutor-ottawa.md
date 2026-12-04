@@ -144,7 +144,7 @@ In QAF’s Quran halaqat, students recite to a teacher and parents can see atten
 
 ## Is QAF right for your family?
 
-QAF suits Ottawa families, particularly in Nepean and neighbouring areas, who want structured Quran learning with regular teacher listening and visible progress. Our Sunday Camp serves ages 8–15 on Sundays from 11 AM to 3 PM at 900 Dynes Rd, and our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) serves 4- and 5-year-olds on weekdays, with short surahs from Juz Amma built into the day.
+QAF suits Ottawa families, particularly in Nepean and neighbouring areas, who want structured Quran learning with regular teacher listening and visible progress. Our Sunday Camp serves ages 8–15 on Sundays from 11 AM to 3 PM at 900 Dynes Rd, and our [Tuesday program](/tuesday) serves ages 9–13 with Quran, Tajweed and Sira on Tuesday evenings (full this year; waitlist open). For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address.
 
 QAF’s Sunday Camp and halaqat are group settings. If your child needs daily one-to-one hifz listening, a schedule outside our hours, or lessons at home, a carefully vetted tutor is likely the better choice, and the checklists above will help you find one.
 

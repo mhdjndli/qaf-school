@@ -121,7 +121,7 @@ QAF Sunday Camp suits Muslim teens aged 12 to 15 (and younger children from 8) w
 
 It is most practical for families in Nepean, Barrhaven, Centretown and nearby areas. If you live farther away, a local mosque youth group may be easier to sustain.
 
-It is not designed for teens 16 and over, and it is not a counselling service. For older teens, a mosque youth program, MSA or volunteer role is often the best fit, and for emotional struggles, the helplines above are the right first step. For how faith identity starts much earlier, see our post on [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years).
+It is not designed for teens 16 and over, and it is not a counselling service. For older teens, a mosque youth program, MSA or volunteer role is often the best fit, and for emotional struggles, the helplines above are the right first step. For how faith identity starts much earlier, see our post on [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years).
 
 ## Raising teens who own their faith
 

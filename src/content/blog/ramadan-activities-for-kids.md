@@ -211,7 +211,7 @@ A gentle approach for school-age children:
 
 Health guidance, such as the Saudi Ministry of Health's [advice on children fasting](https://www.moh.gov.sa/en/HealthAwareness/EducationalContent/BabyHealth/Pages/Children-fasting.aspx), stresses a gradual start and breaking the fast at any sign of dehydration or exhaustion. If your child has a medical condition, talk to your doctor first.
 
-In our classroom, we have found that children who are not fasting still feel fully part of Ramadan when they have a role: handing out dates, leading a dua, or telling the class about their family's iftar.
+Teachers often find that children who are not fasting still feel fully part of Ramadan when they have a role: handing out dates, leading a dua, or telling the class about their family's iftar.
 
 ## Ramadan with kids in Ottawa
 
@@ -222,7 +222,7 @@ Ottawa has a large and active Muslim community, and Ramadan here is very much a 
 - **School days:** Ramadan 2027 falls during the school term, including Ontario's Family Day long weekend (Monday, February 15, 2027). Plan bigger activities for weekends and that long weekend.
 - **Winter weather:** February in Ottawa is cold. Moon-watching may happen through a window, so the moon tracker (activity 1) is ideal.
 
-At QAF School, Ramadan is woven into the school day through Quran, duas and Islamic Studies, so the habits you build at home are reinforced in class. You can read more about our [full-day Islamic kindergarten program](/program) or what [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years) looks like in practice.
+- **Weekly classes:** [QAF Sunday Camp](/sunday-camp) (ages 8 to 15) runs through Ramadan, so Sunday Quran and Arabic can reinforce the habits you build at home. For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address; its guide to [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years) shows what that looks like in practice.
 
 ## Making Ramadan memorable for kids
 
@@ -230,4 +230,4 @@ The goal of Ramadan activities for kids is not perfection. It is for your child 
 
 Start small this year. A four-year-old who learns one surah, fills a sadaqah box and hands out dates at iftar has had a wonderful Ramadan.
 
-> **Looking for an Islamic kindergarten in Ottawa?** QAF School offers full-day Islamic JK and SK with daily Arabic, Quran and Islamic Studies, so Ramadan values continue every day of the year. [Submit an inquiry or book a visit](/inquiry).
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

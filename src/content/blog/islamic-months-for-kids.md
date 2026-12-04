@@ -114,12 +114,12 @@ Point out the last row: in 2030, Ramadan is expected to begin twice in the same 
 
 The month names are also excellent Arabic practice. Pair this lesson with our guide to the [days of the week in Arabic](/blog/days-of-the-week-in-arabic), and if your child wants more, see our overview of [Arabic classes for kids in Ottawa](/blog/arabic-classes-for-kids-ottawa).
 
-> **Classroom tip:** In our classroom, we have found that young children remember the months best when each one is tied to a feeling or an event they know: “Ramadan is when we have iftar with Grandma,” “Dhul Hijjah is when people go to the Kaaba.”
+> **Classroom tip:** Teachers often find that young children remember the months best when each one is tied to a feeling or an event they know: “Ramadan is when we have iftar with Grandma,” “Dhul Hijjah is when people go to the Kaaba.”
 
 ## Is QAF right for your family?
 
-At QAF, children meet the Islamic calendar naturally through daily Arabic, Quran and Islamic Studies. Our **full-day Islamic JK/SK** for ages 4 and 5 runs Monday to Friday, 9 AM to 4 PM, at 900 Dynes Rd in Nepean, in a Montessori-inspired classroom aligned with Ontario’s kindergarten curriculum. Tuition is $690 per month from September to June, plus a $190 annual resource fee. For ages 8–15, **QAF Sunday Camp** runs Sundays 11 AM to 3 PM with Quran, Arabic reading and writing, STEM and soccer for $190 per month.
+For ages 8–15, **QAF Sunday Camp** runs Sundays 11 AM to 3 PM at 900 Dynes Rd in Nepean with Quran, Arabic reading and writing, STEM and soccer for $190 per month, September to June. For ages 9–13, the **QAF Tuesday program** covers Quran, Tajweed and Sira on Tuesday evenings; it is full this year, with a waitlist open. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address.
 
-These programs suit families who can reach Nepean. If your child is 6 or 7, or a daily trip to Dynes Road is too far, a weekend program near home may fit better. You can read more about our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) or our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp).
+These programs suit families who can reach Nepean. If your child is under 8, or a weekly trip to Dynes Road is too far, a weekend program near home may fit better. You can read more about our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) and the [Tuesday program](/tuesday).
 
-> **Want your child to grow up knowing the Islamic months, the Quran and Arabic?** [Book a visit to QAF](/inquiry) to see our classroom, or call or WhatsApp us with questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

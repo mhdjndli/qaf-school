@@ -32,7 +32,7 @@ The best age to start tajweed is as soon as your child begins reciting, but how 
 | 10–12 | Full beginner rule set, with reasons | Applies noon/meem sakinah and madd rules reliably |
 | 13+ | Classical texts and detailed rules | May study texts like *Tuhfat al-Atfal* with a qualified teacher |
 
-At QAF’s [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa), for example, four- and five-year-olds learning short surahs from Juz Amma are taught to copy the teacher’s sounds exactly. They are not taught terms like “ikhfa”; they simply hear and repeat the correct sound until it becomes natural.
+In a good Islamic kindergarten, for example, four- and five-year-olds learning short surahs from Juz Amma are taught to copy the teacher’s sounds exactly. They are not taught terms like “ikhfa”; they simply hear and repeat the correct sound until it becomes natural.
 
 ## Rule 1: Say each letter from its correct place (makharij)
 
@@ -179,13 +179,13 @@ If you are planning memorization alongside tajweed, our [Juz Amma memorization p
 
 Books and apps explain the rules, but only a trained listener can catch a ghunnah held too short or a ح that slips into ه. If you are local, our overview of [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) compares masjid, weekend and private options, and our guide to [tajweed classes in Ottawa](/blog/tajweed-classes-ottawa) explains what to ask a teacher before enrolling.
 
-For children aged 8–15, QAF’s [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets Sundays from 11 AM to 3 PM at 900 Dynes Rd and includes Quran with a teacher each week ($190/month, September–June). QAF also runs Quran halaqat with a parent portal showing attendance and hifz progress.
+For children aged 8–15, QAF’s [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) meets Sundays from 11 AM to 3 PM at 900 Dynes Rd and includes Quran with a teacher each week ($190/month, September–June). QAF also runs Quran halaqat with a parent portal showing attendance and hifz progress. For ages 9–13, the [QAF Tuesday program](/tuesday) (Tuesdays 6:00–8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
 ## Is QAF right for your family?
 
-QAF suits families in Ottawa, especially in and around Nepean, who want their child to recite to a teacher in person every week. Sunday Camp is designed for 8- to 15-year-olds who attend another school on weekdays, and our JK/SK program is for 4- and 5-year-olds who learn correct sounds by imitation as part of the school day.
+QAF suits families in Ottawa, especially in and around Nepean, who want their child to recite to a teacher in person every week. Sunday Camp is designed for 8- to 15-year-olds who attend another school on weekdays, and the Tuesday program gives 9- to 13-year-olds a dedicated weekday evening for Tajweed.
 
-Sunday Camp and JK/SK are not designed as advanced tajweed courses for adults, ijazah tracks or programs outside those age ranges, so if that is what you need, ask us what is currently available or look at specialized teachers. Families who live far from Dynes Road may also find a closer masjid class or a vetted online teacher more practical. You can compare [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) to see what is near you.
+Sunday Camp and the Tuesday program are not designed as advanced tajweed courses for adults, ijazah tracks or programs outside those age ranges, so if that is what you need, ask us what is currently available or look at specialized teachers. Families who live far from Dynes Road may also find a closer masjid class or a vetted online teacher more practical. You can compare [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) to see what is near you.
 
 ## Final thoughts
 

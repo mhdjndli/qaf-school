@@ -315,7 +315,7 @@ A good next step for older children is the morning and evening dua *Bismillahil-
 
 ## How duas fit into a child's day at school
 
-Duas stick best when home and school reinforce the same words. At QAF School in Ottawa, duas and adab are part of daily learning in our full-day JK and SK classrooms, alongside short surahs from Juz Amma and Arabic immersion. When a child hears the same dua at school and at home, it becomes a habit rather than a memorised list. You can read more about how faith is woven into the day in [building Islamic identity in the early years](/blog/building-islamic-identity-in-early-years) and see the full schedule on our [program page](/program).
+Duas stick best when home and school reinforce the same words. When a child hears the same dua at school and at home, it becomes a habit rather than a memorised list. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with duas, adab, short surahs and Arabic part of every day; its guide to [building Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years) explains how faith is woven into the day.
 
 ## Bringing it all together
 
@@ -323,4 +323,4 @@ You don't need to teach all 25 daily duas for kids at once. Start with two or th
 
 To help your child understand who they are talking to when they make dua, read our guide on [teaching kids about Allah](/blog/teaching-kids-about-allah).
 
-> **Want your child to learn duas, Quran and Arabic every day?** QAF School's Islamic JK and SK program in Ottawa builds them into a Montessori-inspired full-day routine. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

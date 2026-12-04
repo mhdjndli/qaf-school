@@ -113,6 +113,6 @@ QAF does not run a summer camp. **QAF Sunday Camp** runs from September to June,
 
 It is a good next step if your child loves their summer camp and you want that mix of faith, learning and Muslim friends to continue through the school year. It suits families within reach of Nepean, such as Barrhaven, Hunt Club and Centrepointe. If you live in Orléans or Kanata, a weekend program closer to home may work better; our guides to [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) and [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa) compare options across the city, and [Muslim youth programs in Ottawa](/blog/muslim-youth-programs-ottawa) covers year-round clubs.
 
-For four- and five-year-olds, our [Islamic JK/SK program](/program) is a full-day weekday kindergarten from September to June.
+For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
 > **Keep the summer camp feeling going all year.** See the schedule and register for the [QAF Sunday Quran and Arabic camp in Ottawa](/sunday-camp), or call or WhatsApp us with questions.

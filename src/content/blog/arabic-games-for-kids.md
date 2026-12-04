@@ -180,7 +180,7 @@ The Canadian Paediatric Society advises about an hour or less a day of routine s
 
 ## How to make Arabic games actually work
 
-Games are only as useful as the habit around them. In our classroom we've found these make the biggest difference:
+Games are only as useful as the habit around them. Teachers often find these make the biggest difference:
 
 1. **Play daily, briefly.** One five-minute game a day builds more Arabic than an hour on Saturday.
 2. **Repeat favourites.** Children love playing the same game many times. Repetition is the learning, so don't rush to novelty.
@@ -193,18 +193,18 @@ Games are a supplement, not a full curriculum. Structured reading, writing and s
 
 ## How QAF uses play to teach Arabic
 
-At QAF, our [Islamic JK/SK program in Ottawa](/program) blends a Montessori-inspired morning work cycle with daily Arabic immersion for children aged 4 and 5. Many of the games above, such as sand tray letters, matching and movement games, look a lot like our classroom routines: short, hands-on and repeated until the words become part of the day.
+QAF's [Sunday Arabic and Quran program in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with separate junior and senior classes. Arabic reading and writing sit alongside Quran, math and STEM, and soccer, so kids get a full, active day, and the hour of soccer or indoor play means learning never feels like sitting still all afternoon.
 
-For older children, our [Sunday Arabic and Quran program in Ottawa](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with separate junior and senior classes. Arabic reading and writing sit alongside Quran, math and STEM, and soccer, so kids get a full, active day.
+For children aged 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address. Its Montessori-inspired day includes daily Arabic, so many of the hands-on games above will feel familiar.
 
 ## Is QAF right for your family?
 
-QAF suits families who want Arabic to be a daily habit rather than a weekend extra. If your child is 4 or 5 and you can reach Nepean easily, our full-day kindergarten (September to June, 9 AM to 4 PM) gives them Arabic, Quran and Islamic Studies every day alongside Ontario's kindergarten curriculum. If your child is 8 to 15 and in public school during the week, Sunday Camp adds structured Arabic and Quran for $190 a month.
+QAF suits families whose child is 8 to 15, in public school during the week, and ready for structured Arabic and Quran in a group of friends. Sunday Camp costs $190 a month from September to June, and the games in this post keep Arabic going at home between Sundays.
 
-It's not the right fit if your child is between 6 and 7, since our programs don't cover that age. For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa). Families in the far east or west end may also find the drive too long for a daily program. In that case, the games in this post plus a local weekend class or your school board's International Languages program can carry a lot. Our comparison of [Islamic schools in Ottawa](/blog/islamic-schools-in-ottawa-guide) can help you find options closer to home.
+It's not the right fit if your child is under 8, since QAF's programs start at that age. Families in the far east or west end may also find a weekly drive to Nepean too long. In that case, the games in this post plus a local weekend class or your school board's International Languages program can carry a lot. Our comparison of [Islamic schools in Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) can help you find options closer to home.
 
 ## The bottom line
 
 The best Arabic learning games are the ones your child asks to play again. Start with one or two from the list that match your child's age, play them for five minutes a day, and nudge the language up a step each week. Combined with good teaching, those small daily games add up to real Arabic.
 
-> **Want to see Arabic learning through play in action?** Book a visit to our JK/SK classroom at 900 Dynes Rd. [Submit an inquiry](/inquiry) to arrange a time, or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

@@ -134,12 +134,12 @@ The Prophet ﷺ said that the one who is skilled in the Quran is with the noble,
 
 In Ottawa, families have options from mosque classes to weekend schools and private tutors; our guide to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) compares them, and [weekend Islamic schools in Ottawa](/blog/weekend-islamic-schools-ottawa) covers programs that fit alongside public school.
 
-At QAF, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) (JK/SK, ages 4–5, Monday to Friday 9 AM–4 PM at 900 Dynes Rd) builds the foundations for reading through daily Arabic immersion, Quran from the short surahs of Juz Amma, and Islamic Studies, aligned with Ontario’s kindergarten curriculum. For ages 8–15, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) includes Quran and Arabic reading and writing, Sundays 11 AM–3 PM, $190/month from September to June.
+At QAF, our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp) for ages 8–15 includes Quran in small groups by level and Arabic reading and writing, Sundays 11 AM–3 PM at 900 Dynes Rd, $190/month from September to June. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, building reading foundations through daily Arabic and Quran.
 
 ## Is QAF right for your family?
 
-QAF is a good fit if your child is 4–5 and you want Arabic and Quran to be part of every school day, or if your child is 8–15 and needs a teacher to check their reading every week in a structured, friendly setting with junior and senior classes. Families in and around Nepean find the location easiest.
+QAF is a good fit if your child is 8–15 and needs a teacher to check their reading every week in a structured, friendly setting with junior and senior classes. Families in and around Nepean find the location easiest.
 
-It is not the right fit if your child is 6 or 7 (between our two age groups), if you want daily one-on-one reading lessons, or if a regular trip to Dynes Rd is not realistic from your part of the city. A trusted local or online teacher, plus the daily 15-minute plan above, can work very well instead.
+It is not the right fit if your child is under 8, if you want daily one-on-one reading lessons, or if a regular trip to Dynes Rd is not realistic from your part of the city. A trusted local or online teacher, plus the daily 15-minute plan above, can work very well instead.
 
 > **Want a teacher to guide your child from the qaida to the mushaf?** See the classes, schedule and fees for [QAF Sunday Camp](/sunday-camp), or call or WhatsApp us with your questions.

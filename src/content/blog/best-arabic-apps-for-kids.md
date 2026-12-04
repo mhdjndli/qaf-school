@@ -37,7 +37,7 @@ Ask yourself four questions:
 
 Modern Standard Arabic (fusha) is the formal Arabic used in books, news, school and, closely related, the language of the Quran. Dialects (Levantine, Egyptian, Gulf, Maghrebi) are what families speak at home. Almost all children's reading apps use fusha, because that is the language of written Arabic.
 
-If your goal is reading, school success or Quran-related literacy, fusha is the right choice. If grandparents speak a dialect, family conversation will build that side naturally. For more on why the early years are such a good window for this, see our article on [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
+If your goal is reading, school success or Quran-related literacy, fusha is the right choice. If grandparents speak a dialect, family conversation will build that side naturally. For more on why the early years are such a good window for this, see our article on [why early Arabic immersion matters](https://rootedfaith.ca/blog/why-early-arabic-immersion-matters).
 
 ## The 8 best Arabic learning apps for kids, reviewed
 
@@ -144,7 +144,7 @@ A smart approach is to use free trials one at a time, for a week each, and only 
 
 ## How to get real results from Arabic apps
 
-Apps are tools, not teachers. In our classroom we've found that children learn letters fastest when they **say, see, touch and write** them, and a screen only covers the first two.
+Apps are tools, not teachers. Teachers often find that children learn letters fastest when they **say, see, touch and write** them, and a screen only covers the first two.
 
 These habits make the biggest difference:
 
@@ -160,7 +160,7 @@ If you're a parent who doesn't speak Arabic, read our practical guide on [how to
 
 Apps are good at repetition, pronunciation models and motivation. They are weak at conversation, correcting handwriting, and responding to a child's questions in Arabic. Children become comfortable speakers by hearing and using a language with real people, every day.
 
-That is why the most effective setup combines an app at home with a class or school where Arabic is spoken. At QAF, Arabic is part of every day for our Junior and Senior Kindergarten children, alongside Quran and Islamic Studies.
+That is why the most effective setup combines an app at home with a class or school where Arabic is spoken. For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at 900 Dynes Rd, the same address as QAF, where Arabic is part of every day alongside Quran and Islamic Studies.
 
 If you're also looking at Quran learning tools, see our separate comparison of the [best Quran apps for kids](/blog/best-quran-apps-for-kids), since Quran apps and Arabic language apps do different jobs.
 
@@ -174,4 +174,4 @@ There is no single best Arabic app for every child. For a preschooler, start wit
 
 Whatever you choose, keep it short, keep it shared, and pair it with real Arabic conversation.
 
-> **Want Arabic to be part of your child's every day?** QAF offers full-day Islamic Junior and Senior Kindergarten in Ottawa with daily Arabic immersion, Quran and Islamic Studies. [Submit an inquiry](/inquiry) to book a visit and see our classroom in action.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

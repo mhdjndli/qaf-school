@@ -110,22 +110,22 @@ Canada is increasingly multilingual. In the 2021 Census, [Statistics Canada repo
 - **Inconsistent practice.** Fifteen minutes a day does more than a long session once a week.
 - **Comparing with Arab children.** A non-Arab child learning Arabic is doing something genuinely impressive. Measure progress against where they were, not against classmates who hear Arabic at home.
 
-For a deeper look at why the early years are such an important window, read [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
+For a deeper look at why the early years are such an important window, read [why early Arabic immersion matters](https://rootedfaith.ca/blog/why-early-arabic-immersion-matters).
 
 ## How QAF supports Arabic learning
 
-At QAF, our [Islamic kindergarten in Ottawa](/islamic-kindergarten-ottawa) is a full-day JK/SK program for children aged 4 and 5, with daily Arabic immersion, Quran from Juz Amma, duas and Islamic Studies, alongside Ontario's kindergarten curriculum. That daily exposure gives children something weekly classes can't: Arabic as a normal part of their day, during the years when sounds come most easily. If your family doesn't speak Arabic at home, ask us during your visit how we support children who are hearing it for the first time.
+QAF's [Sunday Quran and Arabic camp for ages 8–15](/sunday-camp) runs Sundays from 11 AM to 3 PM at 900 Dynes Rd in Nepean, covering Quran, Arabic reading and writing, math and STEM, and soccer, at $190 a month. Juniors start from letters and reading fluency, so it works for children who are hearing Arabic for the first time. For ages 9 to 13, the [QAF Tuesday program](/tuesday) (6:00 to 8:30 PM) focuses on Quran, Tajweed and Sira; it is full this year, but the waitlist is open.
 
-For older children, our [Sunday Quran and Arabic camp for ages 8–15](/sunday-camp) runs Sundays from 11 AM to 3 PM for ages 8 to 15, covering Quran, Arabic reading and writing, math and STEM, and soccer, at $190 a month. For more on Quran-specific options, see our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa).
+For younger children, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address, with daily Arabic during the years when sounds come most easily. For more on Quran-specific options, see our guide to [Quran classes for kids in Ottawa](/blog/quran-classes-for-kids-ottawa).
 
 ## Is QAF right for your family?
 
-QAF is a good fit if you're in Ottawa, your child is 4 or 5, and you want Arabic and Quran built into every school day rather than squeezed into weekends. It also suits families who want their child to grow up seeing Arabic as part of their Muslim identity, whatever language they speak at home. For children aged 8 to 15 in public school, Sunday Camp adds structured Arabic and Quran once a week.
+QAF is a good fit if you're in Ottawa, your child is 8 to 15 and in public school during the week, and you want structured Arabic and Quran once a week. It also suits families who want their child to grow up seeing Arabic as part of their Muslim identity, whatever language they speak at home.
 
-It may not be the right fit if your child is 6 or 7, or if a daily drive to 900 Dynes Rd in Nepean isn't realistic for you. (For children aged 2.5 to 4, we also run a full-day [Islamic preschool in Ottawa](/islamic-preschool-ottawa).) In those cases, a local weekend class combined with the home steps above can still take your child a long way. Our comparison of [Islamic schools across Ottawa](/blog/islamic-schools-in-ottawa-guide) can help you see what's near you.
+It may not be the right fit if your child is under 8, or if a weekly drive to 900 Dynes Rd in Nepean isn't realistic for you. In those cases, a local weekend class combined with the home steps above can still take your child a long way. Our comparison of [Islamic schools across Ottawa](https://rootedfaith.ca/blog/islamic-schools-in-ottawa-guide) can help you see what's near you.
 
 ## The bottom line
 
 Arabic for non-Arab Muslim kids is a gift you can absolutely give, even if no one in your home speaks it. Choose your goal, start reading early, add meaning to every surah, keep your home language alive, and find a good teacher. Your child will grow up understanding the words they say to Allah five times a day, and that is worth every minute.
 
-> **Want Arabic and Quran to be part of your child's every day?** Visit our JK/SK classroom in Nepean and see daily Arabic immersion in action. [Submit an inquiry](/inquiry) to book a visit, or call or WhatsApp us with your questions.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

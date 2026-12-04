@@ -253,10 +253,10 @@ You do not need to buy every book on this list. Many families in Ottawa borrow f
 - **Swap with friends:** Trade books with other families once your child has outgrown them.
 - **Ask for books as Eid gifts:** Our [Eid gift ideas for kids](/blog/eid-gift-ideas-for-kids) guide includes book picks by age.
 
-In our classroom, we have found that a short story at the right moment, such as before Ramadan or after a lesson about kindness, makes Islamic Studies come alive. Children at QAF also learn short surahs from Juz Amma and daily duas, so books like *My First Book about the Qur'an* connect nicely with what they practise at school. Learn more about how we [build Islamic identity in the early years](/blog/building-islamic-identity-in-early-years) or explore our [program](/program).
+Teachers often find that a short story at the right moment, such as before Ramadan or after a lesson about kindness, makes Islamic Studies come alive. Books like *My First Book about the Qur'an* connect nicely with the short surahs and daily duas children learn at school. For the early years, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), explains how to [build Islamic identity in the early years](https://rootedfaith.ca/blog/building-islamic-identity-in-early-years); it runs a full-day Islamic preschool and JK/SK for ages 2.5 to 5 at the same address as QAF.
 
 ## Choosing your next Islamic book
 
 The best Islamic books for kids are the ones your child asks for again and again. Start with one board book or picture book from this list, read it often, and let your child's questions guide the next choice. For more on teaching faith at home, see our guides on [teaching kids about Allah](/blog/teaching-kids-about-allah) and [daily duas for kids](/blog/daily-duas-for-kids).
 
-> **Looking for an Islamic kindergarten that loves stories as much as you do?** QAF School in Ottawa offers full-day Islamic JK and SK with daily Arabic, Quran and Islamic Studies in a Montessori-inspired classroom. [Submit an inquiry or book a visit](/inquiry).
+> **Looking for a weekly Quran and Arabic program for an older child?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions.

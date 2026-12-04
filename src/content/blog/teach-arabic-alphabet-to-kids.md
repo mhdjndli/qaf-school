@@ -23,7 +23,7 @@ Some charts also list the hamza (ء) separately. For young beginners, start with
 
 The best age to start teaching the Arabic alphabet is around 3 to 4 for playful exposure (songs, letter hunts, tracing in sand), and 4 to 6 for systematic learning of sounds and shapes. This mirrors when most children are ready for English letter-sound work.
 
-Readiness matters more than birthday. A child is ready when they can sit for a five-minute activity, hold a crayon, and notice small differences between pictures. If those skills are still developing, our [JK readiness checklist](/blog/jk-readiness-checklist) has ideas for building them through play. And if you're wondering whether starting young is worth it, see [why early Arabic immersion matters](/blog/why-early-arabic-immersion-matters).
+Readiness matters more than birthday. A child is ready when they can sit for a five-minute activity, hold a crayon, and notice small differences between pictures. If those skills are still developing, the [JK readiness checklist](https://rootedfaith.ca/blog/jk-readiness-checklist) from our partner school, Rooted Faith Islamic Academy, has ideas for building them through play. And if you're wondering whether starting young is worth it, see [why early Arabic immersion matters](https://rootedfaith.ca/blog/why-early-arabic-immersion-matters).
 
 ## Step 1: Teach letter sounds before letter names
 
@@ -60,7 +60,7 @@ The remaining letters (ا ك ل م ن ه و ي) each have a distinct shape and c
 
 ## Step 3: Use multisensory activities before writing
 
-Young children learn letter shapes through their hands long before their pencil grip is ready. Multisensory learning means a child sees, hears, says and feels the letter at the same time. In our classroom we've found these activities work best:
+Young children learn letter shapes through their hands long before their pencil grip is ready. Multisensory learning means a child sees, hears, says and feels the letter at the same time. Teachers of young children often find these activities work best:
 
 - **Sand or salt tray:** Pour a thin layer into a baking tray. Your child traces the letter with one finger while saying its sound, then shakes the tray to erase.
 - **Playdough letters:** Roll "snakes" and shape them into letters. Add small balls for the dots.
@@ -69,7 +69,7 @@ Young children learn letter shapes through their hands long before their pencil 
 - **Body letters:** Lie on the floor to make ا, or curl up to make د.
 - **Sorting baskets:** Put objects or picture cards into baskets labelled with their starting letter.
 
-This hands-on approach is also central to Montessori education. If you're curious how it connects with Islamic learning, read our piece on [Montessori and Islamic values](/blog/montessori-meets-islamic-values).
+This hands-on approach is also central to Montessori education. If you're curious how it connects with Islamic learning, read Rooted Faith's piece on [Montessori and Islamic values](https://rootedfaith.ca/blog/montessori-meets-islamic-values).
 
 ## Step 4: Introduce harakat (short vowels) early
 
@@ -197,6 +197,6 @@ The back-and-forth matters more than perfection. Researchers at the Harvard Cent
 
 Knowing the letters is the doorway, not the destination. Children grow into confident readers and speakers by hearing Arabic used every day, in stories, songs, conversation and Quran.
 
-At QAF, our Junior and Senior Kindergarten children learn Arabic through daily immersion alongside Ontario's [Kindergarten Program](https://www.dcp.edu.gov.on.ca/en/curriculum/kindergarten), with hands-on Montessori-inspired materials during a long morning work cycle. You can see how the pieces fit together on our [program page](/arabic-kindergarten-ottawa).
+For ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address as QAF, with daily Arabic alongside Ontario's [Kindergarten Program](https://www.dcp.edu.gov.on.ca/en/curriculum/kindergarten) and hands-on Montessori-inspired materials; see its [Arabic kindergarten page](https://rootedfaith.ca/arabic-kindergarten-ottawa). For ages 8 to 15, [QAF Sunday Camp](/sunday-camp) builds on the alphabet with an Arabic reading and writing class every Sunday.
 
-> **Looking for a kindergarten where Arabic is part of every day?** QAF offers full-day Islamic JK and SK in Ottawa with daily Arabic immersion, Quran and Islamic Studies. [Submit an inquiry](/inquiry) to book a visit.
+> **Looking for a weekly Quran and Arabic program?** [QAF Sunday Camp](/sunday-camp) runs every Sunday from 11 AM to 3 PM at 900 Dynes Rd for ages 8 to 15, with Quran, Arabic reading and writing, math and STEM, and soccer. [Contact us](/contact) with questions, or call or WhatsApp us.

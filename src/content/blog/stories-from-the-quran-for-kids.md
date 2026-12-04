@@ -186,12 +186,12 @@ For books and shows that handle these stories well, see our guides to the [best 
 
 ## Quran stories at QAF in Ottawa
 
-In our classroom, we’ve found that a story told well is often the doorway to a surah: once children know the story of the elephant, Surah Al-Fil is suddenly easy to memorize. Stories are part of how we teach Quran, Islamic Studies and adab in our [Islamic JK/SK program in Ottawa](/program) for ages 4–5, and older children (8–15) continue with Quran and Arabic at our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp). Our guide to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) lists other options across the city.
+Teachers often find that a story told well is the doorway to a surah: once children know the story of the elephant, Surah Al-Fil is suddenly easy to memorize. At QAF, children aged 8–15 learn Quran and Arabic at our [Sunday Quran and Arabic camp in Ottawa](/sunday-camp), and the [Tuesday program](/tuesday) for ages 9–13 adds Sira alongside Quran and Tajweed. Our guide to [Quran classes in Ottawa](/blog/quran-classes-for-kids-ottawa) lists other options across the city.
 
 ## Is QAF right for your family?
 
-QAF suits families in Ottawa who want Quran, Arabic and Islamic values woven into their child’s week, not added as an afterthought. For ages 4–5, that means a full-day JK/SK program, Monday to Friday, 9 AM–4 PM at 900 Dynes Rd, aligned with Ontario’s kindergarten curriculum ($690/month for 10 months plus a $190 resource fee). For ages 8–15, Sunday Camp runs 11 AM–3 PM for $190/month, with Quran, Arabic, STEM and soccer.
+QAF suits families in Ottawa who want Quran, Arabic and Islamic values woven into their child’s week, not added as an afterthought. For ages 8–15, Sunday Camp runs 11 AM–3 PM at 900 Dynes Rd for $190/month, with Quran, Arabic, STEM and soccer.
 
-It may not suit you if your child is 6 or 7, between our two programs, or if you live far from Nepean and need something close to home. In that case, a local mosque class plus Quran stories every night at home is a wonderful combination.
+It may not suit you if your child is under 8 (for ages 2.5 to 5, our partner, [Rooted Faith Islamic Academy](https://rootedfaith.ca), runs a full-day Islamic preschool (ages 2.5 to 4) and JK/SK (ages 4 and 5) at the same address), or if you live far from Nepean and need something close to home. In that case, a local mosque class plus Quran stories every night at home is a wonderful combination.
 
 > **Want your child to learn Quran with a teacher who brings the stories to life?** See the classes, schedule and fees for [QAF Sunday Camp](/sunday-camp), or call or WhatsApp us with your questions.

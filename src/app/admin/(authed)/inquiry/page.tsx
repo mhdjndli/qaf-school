@@ -32,7 +32,16 @@ export default async function AdminInquiryPage() {
             to the waitlist or enrol directly.
           </p>
         </div>
-        <ManualInquiryForm status="inquiry" />
+        <div className="flex items-center gap-3">
+          <a
+            href="/api/admin/inquiries/export"
+            className="text-sm font-semibold text-orange-dark border border-orange/40 rounded-lg px-4 py-2 hover:bg-orange/5"
+            title="Download school inquiries to import into rootedfaith.ca/admin"
+          >
+            Export for Rooted Faith
+          </a>
+          <ManualInquiryForm status="inquiry" />
+        </div>
       </header>
 
       {inquiries.length === 0 ? (
