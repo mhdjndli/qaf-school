@@ -108,7 +108,7 @@ export default function PreschoolKindergarten() {
               Rooted Faith at{" "}
               <a href={`${RF}/inquiry`} className="text-orange-dark font-medium hover:underline">rootedfaith.ca/inquiry</a>{" "}
               or{" "}
-              <a href="mailto:rootedfaithia@gmail.com" className="text-orange-dark font-medium hover:underline">rootedfaithia@gmail.com</a>.
+              <a href="mailto:rootedfaithia@hotmail.com" className="text-orange-dark font-medium hover:underline">rootedfaithia@hotmail.com</a>.
             </p>
           </div>
         </div>
