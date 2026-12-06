@@ -1,5 +1,6 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import { addInquiry, setWaitlisted, type InquirySource } from "@/lib/store";
+import { sendInquiryNotification } from "@/lib/notify";
 
 const SOURCES: InquirySource[] = [
   "Google Search",
@@ -71,6 +72,10 @@ export async function POST(req: Request) {
   });
 
   if (waitlist) await setWaitlisted(inquiry.id, true);
+
+  // Email QAF a copy once the family has their confirmation, so a slow or
+  // failing email never holds up or breaks the form.
+  after(() => sendInquiryNotification(inquiry, waitlist));
 
   return NextResponse.json({ id: inquiry.id }, { status: 201 });
 }
