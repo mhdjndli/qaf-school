@@ -14,7 +14,7 @@ export const faqData: FAQCategory[] = [
     questions: [
       {
         q: "What programs does QAF offer?",
-        a: "Two weekly programs at 900 Dynes Rd, Ottawa. Sunday Camp (ages 8\u201315, Sundays 11 AM\u20133 PM) covers Quran, Arabic reading and writing, math & STEM, and soccer. The Tuesday Evening Program (ages 9\u201313, Tuesdays 6\u20138:30 PM) focuses on Quran, Tajweed, and Sira.",
+        a: "Two weekly programs at 900 Dynes Rd, Ottawa. Sunday Camp (boys ages 8\u201315, Sundays 11 AM\u20133 PM) covers Quran, Arabic reading and writing, math & STEM, and soccer. The Tuesday Evening Program (ages 9\u201313, Tuesdays 6\u20138:30 PM) focuses on Quran, Tajweed, and Sira.",
       },
       {
         q: "Do you have a preschool, daycare or kindergarten?",
@@ -22,7 +22,7 @@ export const faqData: FAQCategory[] = [
       },
       {
         q: "Are there seats available?",
-        a: "Sunday Camp has seats available and you can enrol online. The Tuesday program is currently full, but you can join the waitlist and we\u2019ll contact you when a seat opens.",
+        a: "Sunday Camp has seats available: apply online and we\u2019ll confirm your child\u2019s place within two business days. The Tuesday program is currently full, but you can join the waitlist and we\u2019ll contact you when a seat opens.",
       },
       {
         q: "My family doesn\u2019t speak Arabic. Will my child be able to keep up?",
@@ -53,6 +53,10 @@ export const faqData: FAQCategory[] = [
       {
         q: "How much does Sunday Camp cost?",
         a: "$190 per month for the camp year, September to June. You pay month to month with no long-term commitment.",
+      },
+      {
+        q: "How do I enrol in Sunday Camp?",
+        a: "Apply with the short form on the Sunday Camp page. Sunday Camp is for boys aged 8 to 15. We review every application and email you within two business days; once your child is approved, that email has a secure link to set up the $190 monthly payment.",
       },
       {
         q: "How do I join the Tuesday program waitlist?",

@@ -24,15 +24,15 @@ export default function Home() {
           </h1>
           <p className="text-text-light text-lg md:text-xl max-w-2xl mx-auto mb-9 leading-relaxed">
             QAF runs weekly Islamic programs for school-age children: Sunday
-            Camp for ages 8&ndash;15 and a Tuesday evening program for ages
+            Camp for boys ages 8&ndash;15 and a Tuesday evening program for ages
             9&ndash;13, both at 900 Dynes Rd.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="/sunday-camp"
+              href="/sunday-camp#apply"
               className="bg-orange text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-orange-dark transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
-              Enrol in Sunday Camp &rarr;
+              Apply for Sunday Camp &rarr;
             </Link>
             <Link
               href="/tuesday"
@@ -64,10 +64,10 @@ export default function Home() {
                 badge: "Seats available",
                 badgeCls: "bg-green/10 text-green",
                 title: "Sunday Camp",
-                meta: "Ages 8\u201315 \u00b7 Sundays 11 AM \u2013 3 PM \u00b7 $190/month",
+                meta: "Boys 8\u201315 \u00b7 Sundays 11 AM \u2013 3 PM \u00b7 $190/month",
                 text: "Four hours of Quran, Arabic reading and writing, math & STEM, and soccer or indoor activity, split into junior and senior classes.",
-                href: "/sunday-camp",
-                cta: "Enrol in Sunday Camp",
+                href: "/sunday-camp#apply",
+                cta: "Apply for Sunday Camp",
                 img: "/gallery/IMG_1817.jpg",
                 alt: "Children playing together outdoors",
               },
@@ -265,14 +265,14 @@ export default function Home() {
             Sunday Camp seats are still open.
           </h2>
           <p className="text-white/90 text-lg mb-8 max-w-xl mx-auto">
-            Quran, Arabic, math &amp; STEM, and soccer every Sunday for ages
-            8&ndash;15. Reserve your child&rsquo;s seat today.
+            Quran, Arabic, math &amp; STEM, and soccer every Sunday for boys ages
+            8&ndash;15. Apply today and we&rsquo;ll confirm your child&rsquo;s place.
           </p>
           <Link
-            href="/sunday-camp#pricing"
+            href="/sunday-camp#apply"
             className="inline-block bg-white text-orange-dark px-8 py-4 rounded-lg font-bold text-lg hover:bg-cream transition-all hover:-translate-y-0.5 hover:shadow-lg"
           >
-            Enrol in Sunday Camp &rarr;
+            Apply for Sunday Camp &rarr;
           </Link>
         </div>
       </section>

@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import EnrolButton from "./EnrolButton";
+import CampApplicationForm from "./CampApplicationForm";
 
 const SITE_URL = "https://qafschool.com";
 
 export const metadata: Metadata = {
-  title: "Sunday Camp · Quran, Arabic, Math & STEM, Soccer · Ages 8–15",
+  title: "Sunday Camp · Quran, Arabic, Math & STEM, Soccer · Boys 8–15",
   description:
-    "QAF Sunday Camp in Ottawa: four hours of Quran, Arabic, math & STEM, and soccer every Sunday, 11 AM–3 PM, ages 8–15. September 2026 – June 2027. $190/month. Seats available — enrol online.",
+    "QAF Sunday Camp in Ottawa: four hours of Quran, Arabic, math & STEM, and soccer every Sunday, 11 AM–3 PM, for boys ages 8–15. September 2026 – June 2027. $190/month. Seats available — apply online.",
   alternates: { canonical: "/sunday-camp" },
   openGraph: {
-    title: "Sunday Camp at QAF · Ottawa · Ages 8–15",
+    title: "Sunday Camp at QAF · Ottawa · Boys 8–15",
     description:
       "Quran, Arabic, math & STEM, and soccer — every Sunday, 11 AM–3 PM at 900 Dynes Rd. $190/month.",
     url: `${SITE_URL}/sunday-camp`,
@@ -52,7 +52,7 @@ const campJsonLd = {
   "@type": "Course",
   name: "QAF Sunday Camp",
   description:
-    "Weekly Sunday program in Ottawa for ages 8–15: Quran, Arabic reading and writing, math & STEM, and soccer or indoor activity. September 2026 to June 2027, Sundays 11 AM–3 PM.",
+    "Weekly Sunday program in Ottawa for boys ages 8–15: Quran, Arabic reading and writing, math & STEM, and soccer or indoor activity. September 2026 to June 2027, Sundays 11 AM–3 PM.",
   url: `${SITE_URL}/sunday-camp`,
   provider: { "@id": `${SITE_URL}/#school` },
   offers: [
@@ -104,7 +104,7 @@ export default function SundayCamp() {
         <div className="max-w-6xl mx-auto px-6 relative grid md:grid-cols-2 gap-10 items-center">
           <div className="text-center md:text-left">
             <span className="inline-block bg-green/10 text-green font-semibold text-xs uppercase tracking-wider px-4 py-2 rounded-full mb-5">
-              Seats available · Enrolling now for 2026/27
+              Seats available · Applications open for 2026/27
             </span>
             <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.4rem] font-bold mb-5 text-text leading-tight">
               Sunday Camp at QAF
@@ -118,7 +118,7 @@ export default function SundayCamp() {
               learning in one afternoon.
             </p>
             <div className="flex flex-wrap gap-2.5 justify-center md:justify-start mb-8">
-              {["Ages 8–15", "Sundays 11 AM – 3 PM", "900 Dynes Rd, Ottawa", "$190/month"].map((chip) => (
+              {["Boys 8–15", "Sundays 11 AM – 3 PM", "900 Dynes Rd, Ottawa", "$190/month"].map((chip) => (
                 <span key={chip} className="bg-warm-white border border-card-line text-text text-sm font-medium px-4 py-2 rounded-full">
                   {chip}
                 </span>
@@ -126,10 +126,10 @@ export default function SundayCamp() {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
               <a
-                href="#pricing"
+                href="#apply"
                 className="bg-orange text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-orange-dark transition-all hover:-translate-y-0.5 hover:shadow-lg"
               >
-                Reserve a Spot &rarr;
+                Apply Now &rarr;
               </a>
               <a
                 href="#schedule"
@@ -290,23 +290,75 @@ export default function SundayCamp() {
                 hours every Sunday: Quran, Arabic, math &amp; STEM, and soccer
                 or indoor play.
               </p>
-              <EnrolButton plan="monthly" label="Enrol Now" variant="solid" />
+              <a
+                href="#apply"
+                className="block w-full text-center bg-orange text-white px-6 py-4 rounded-lg font-semibold text-lg hover:bg-orange-dark transition-all hover:shadow-lg"
+              >
+                Apply Now
+              </a>
             </div>
           </div>
-          <p className="text-center text-text-light text-sm mt-8">
-            Secure checkout by credit card via Stripe &middot; Spots in each class are limited
+          <p className="text-center text-text-light text-sm mt-8 max-w-xl mx-auto">
+            Apply first. Once we approve your child&rsquo;s place, we email you
+            a secure Stripe link for the monthly payment &middot; Spots in each
+            class are limited
           </p>
         </div>
       </section>
 
+      {/* ===== APPLY ===== */}
+      <section id="apply" className="py-16 md:py-20 bg-warm-white scroll-mt-20">
+        <div className="max-w-3xl mx-auto px-6">
+          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-3 text-center">
+            Apply for Sunday Camp
+          </h2>
+          <p className="text-text-light text-lg text-center max-w-2xl mx-auto mb-10">
+            Sunday Camp is for boys aged 8 to 15. Tell us about your child and
+            we&rsquo;ll confirm their place.
+          </p>
+          <ol className="grid sm:grid-cols-3 gap-4 mb-10">
+            {[
+              {
+                title: "Apply",
+                text: "Send the short form below. It takes about two minutes.",
+              },
+              {
+                title: "We review",
+                text: "We check the details and email you within two business days.",
+              },
+              {
+                title: "Pay to confirm",
+                text: "Approved families get a secure Stripe link for the $190 monthly payment.",
+              },
+            ].map((step, i) => (
+              <li
+                key={step.title}
+                className="bg-cream rounded-lg p-5 border border-card-line"
+              >
+                <span className="inline-flex w-8 h-8 rounded-full bg-orange text-white font-bold items-center justify-center mb-3">
+                  {i + 1}
+                </span>
+                <h3 className="font-heading text-lg font-bold mb-1">{step.title}</h3>
+                <p className="text-text-light text-sm leading-relaxed">{step.text}</p>
+              </li>
+            ))}
+          </ol>
+          <CampApplicationForm />
+        </div>
+      </section>
+
       {/* ===== FAQ ===== */}
-      <section className="py-16 md:py-20 bg-warm-white">
+      <section className="py-16 md:py-20 bg-cream">
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="font-heading text-3xl md:text-4xl font-bold mb-10 text-center">
             Common questions
           </h2>
           <div className="space-y-5">
             {[
+              {
+                q: "Who can join Sunday Camp?",
+                a: "Boys aged 8 to 15. Apply with the form above: we review every application and email you within two business days. Once your child is approved, the email has a secure link to set up the monthly payment.",
+              },
               {
                 q: "Does my child need to speak Arabic already?",
                 a: "No. Juniors start from letters and reading fluency; seniors move into writing and everyday vocabulary. Many QAF families do not speak Arabic at home.",
@@ -348,10 +400,10 @@ export default function SundayCamp() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="#pricing"
+              href="#apply"
               className="bg-white text-orange-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-cream transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
-              Choose a Plan &rarr;
+              Apply Now &rarr;
             </a>
             <Link
               href="/contact"

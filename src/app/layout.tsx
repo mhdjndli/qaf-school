@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s · QAF School",
   },
   description:
-    "QAF School in Ottawa offers weekend and evening Islamic programs for school-age children: Sunday Camp (Quran, Arabic, math & STEM, soccer, ages 8–15) and a Tuesday evening program (Quran, Tajweed, Sira, ages 9–13). Sunday Camp seats available.",
+    "QAF School in Ottawa offers weekend and evening Islamic programs for school-age children: Sunday Camp (Quran, Arabic, math & STEM, soccer, boys 8–15) and a Tuesday evening program (Quran, Tajweed, Sira, ages 9–13). Sunday Camp seats available.",
   keywords: [
     "Quran classes for kids Ottawa",
     "Sunday Islamic school Ottawa",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: "QAF School",
     title: "Quran & Arabic Programs for Kids in Ottawa · QAF School",
     description:
-      "Sunday Camp (Quran, Arabic, STEM, soccer · ages 8–15) and a Tuesday evening Quran, Tajweed & Sira program (ages 9–13) at 900 Dynes Rd, Ottawa.",
+      "Sunday Camp (Quran, Arabic, STEM, soccer · boys 8–15) and a Tuesday evening Quran, Tajweed & Sira program (ages 9–13) at 900 Dynes Rd, Ottawa.",
     images: [
       {
         url: "/og.jpg",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Quran & Arabic Programs for Kids in Ottawa · QAF School",
     description:
-      "Sunday Camp (Quran, Arabic, STEM, soccer · ages 8–15) and a Tuesday evening Quran, Tajweed & Sira program (ages 9–13) at 900 Dynes Rd, Ottawa.",
+      "Sunday Camp (Quran, Arabic, STEM, soccer · boys 8–15) and a Tuesday evening Quran, Tajweed & Sira program (ages 9–13) at 900 Dynes Rd, Ottawa.",
     images: ["/og.jpg"],
   },
   robots: {
@@ -78,7 +78,7 @@ const schoolJsonLd = {
   name: "QAF School",
   alternateName: ["QAF Islamic School", "Qabas Academic Foundation"],
   description:
-    "QAF School in Ottawa offers weekend and evening Islamic programs for school-age children: Sunday Camp (Quran, Arabic, math & STEM, soccer, ages 8–15) and a Tuesday evening program (Quran, Tajweed, Sira, ages 9–13).",
+    "QAF School in Ottawa offers weekend and evening Islamic programs for school-age children: Sunday Camp (Quran, Arabic, math & STEM, soccer, boys 8–15) and a Tuesday evening program (Quran, Tajweed, Sira, ages 9–13).",
   url: SITE_URL,
   logo: `${SITE_URL}/logo.jpg`,
   image: `${SITE_URL}/og.jpg`,

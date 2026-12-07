@@ -1,22 +1,37 @@
-import type { CampEnrolment, Inquiry } from "@/lib/store";
+import type { CampApplication, CampEnrolment, Inquiry } from "@/lib/store";
+import { campFit, campFitProblems, CAMP_MONTHLY_CENTS } from "@/lib/camp";
 
-// Emails QAF a copy of every website inquiry, Tuesday waitlist sign-up and
-// paid Sunday Camp enrolment, via Resend's HTTP API
-// (https://resend.com/docs/api-reference/emails/send-email).
+// Email through Resend's HTTP API
+// (https://resend.com/docs/api-reference/emails/send-email):
+//   - QAF gets a copy of every website inquiry, Tuesday waitlist sign-up,
+//     Sunday Camp application and paid Sunday Camp enrolment.
+//   - A family whose Sunday Camp application is approved gets their
+//     payment link.
 //
 // Railway variables:
 //   RESEND_API_KEY      required; without it no email is sent
 //   INQUIRY_EMAIL_TO    optional; comma-separated, defaults to admin@qafschool.ca
-//   INQUIRY_EMAIL_FROM  optional; defaults to an address on qafschool.com,
-//                       which must stay verified in Resend
+//   INQUIRY_EMAIL_FROM  optional; sender of QAF's copies
+//   FAMILY_EMAIL_FROM   optional; sender of emails to families
+//   SITE_URL            optional; defaults to https://qafschool.com
+// Senders must be on qafschool.com, which must stay verified in Resend.
 
-const SITE_URL = "https://qafschool.com";
 const SCHOOL_NAME = "QAF School";
-const DEFAULT_TO = "admin@qafschool.ca";
+const SCHOOL_EMAIL = "admin@qafschool.ca";
+const SCHOOL_PHONE = "+1 613 600 2619";
+const DEFAULT_TO = SCHOOL_EMAIL;
 const DEFAULT_FROM = "QAF Website <inquiries@qafschool.com>";
+const DEFAULT_FAMILY_FROM = "QAF School <admissions@qafschool.com>";
 const RESEND_ENDPOINT = "https://api.resend.com/emails";
 const WAITLIST_PREFIX = "[Tuesday program waitlist]";
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+const ORANGE = "#E07B1A";
+const TEXT = "#2D2D2D";
+
+/** The public site's address, for links in emails. */
+export function siteUrl(): string {
+  return (process.env.SITE_URL || "https://qafschool.com").replace(/\/+$/, "");
+}
 
 type Row = [label: string, value: string];
 
@@ -54,8 +69,49 @@ function ottawaTime(iso: string): string {
   });
 }
 
+function dollars(cents: number): string {
+  return `$${(cents / 100).toLocaleString("en-CA", {
+    minimumFractionDigits: cents % 100 ? 2 : 0,
+  })}`;
+}
+
+type ResendResult = { ok: true } | { ok: false; reason: string };
+
+/** Never throws: callers decide what a failure means for them. */
+async function postToResend(
+  payload: {
+    from: string;
+    to: string[];
+    subject: string;
+    text: string;
+    html: string;
+    reply_to?: string;
+  },
+  idempotencyKey?: string,
+): Promise<ResendResult> {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) return { ok: false, reason: "RESEND_API_KEY is not set" };
+  try {
+    const res = await fetch(RESEND_ENDPOINT, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+        ...(idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {}),
+      },
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (res.ok) return { ok: true };
+    const detail = await res.text().catch(() => "");
+    return { ok: false, reason: `Resend answered ${res.status}: ${detail.slice(0, 300)}` };
+  } catch (err) {
+    return { ok: false, reason: err instanceof Error ? err.message : String(err) };
+  }
+}
+
 export function renderSchoolEmail(email: SchoolEmail) {
-  const adminUrl = `${SITE_URL}${email.adminPath}`;
+  const adminUrl = `${siteUrl()}${email.adminPath}`;
   const replyLine = email.replyTo
     ? "Reply to this email to answer the parent directly."
     : null;
@@ -69,8 +125,8 @@ export function renderSchoolEmail(email: SchoolEmail) {
     ...(replyLine ? [replyLine] : []),
   ].join("\n");
 
-  const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#2D2D2D;line-height:1.5">
-<h2 style="margin:0 0 12px;font-size:20px;color:#E07B1A">${escapeHtml(email.heading)}</h2>
+  const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:${TEXT};line-height:1.5">
+<h2 style="margin:0 0 12px;font-size:20px;color:${ORANGE}">${escapeHtml(email.heading)}</h2>
 <table cellpadding="6" cellspacing="0" style="border-collapse:collapse">
 ${email.rows
   .map(
@@ -79,7 +135,7 @@ ${email.rows
   )
   .join("\n")}
 </table>
-<p style="margin:16px 0 4px"><a href="${adminUrl}" style="color:#E07B1A">${escapeHtml(email.adminLabel)}</a></p>
+<p style="margin:16px 0 4px"><a href="${adminUrl}" style="color:${ORANGE}">${escapeHtml(email.adminLabel)}</a></p>
 ${replyLine ? `<p style="margin:0;color:#6b625c">${replyLine}</p>` : ""}
 <p style="margin:16px 0 0;color:#9a918b;font-size:12px">${escapeHtml(SCHOOL_NAME)}</p>
 </div>`;
@@ -89,48 +145,25 @@ ${replyLine ? `<p style="margin:0;color:#6b625c">${replyLine}</p>` : ""}
 
 /** Never throws: the record is already saved, and email is only a copy. */
 async function sendSchoolEmail(email: SchoolEmail): Promise<void> {
-  const apiKey = process.env.RESEND_API_KEY;
-  if (!apiKey) {
-    console.warn(`${email.logRef} saved, but no email sent: RESEND_API_KEY is not set`);
-    return;
-  }
-
   const to = (process.env.INQUIRY_EMAIL_TO || DEFAULT_TO)
     .split(",")
     .map((address) => address.trim())
     .filter(Boolean);
   const from = process.env.INQUIRY_EMAIL_FROM || DEFAULT_FROM;
   const { subject, text, html } = renderSchoolEmail(email);
-
-  try {
-    const res = await fetch(RESEND_ENDPOINT, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
-        "Idempotency-Key": email.idempotencyKey,
-      },
-      body: JSON.stringify({
-        from,
-        to,
-        subject,
-        text,
-        html,
-        ...(email.replyTo ? { reply_to: email.replyTo } : {}),
-      }),
-      signal: AbortSignal.timeout(10_000),
-    });
-    if (!res.ok) {
-      const detail = await res.text().catch(() => "");
-      console.error(
-        `${email.logRef} saved, but the email failed (${res.status}): ${detail.slice(0, 300)}`,
-      );
-    }
-  } catch (err) {
-    console.error(
-      `${email.logRef} saved, but the email failed:`,
-      err instanceof Error ? err.message : err,
-    );
+  const result = await postToResend(
+    {
+      from,
+      to,
+      subject,
+      text,
+      html,
+      ...(email.replyTo ? { reply_to: email.replyTo } : {}),
+    },
+    email.idempotencyKey,
+  );
+  if (!result.ok) {
+    console.error(`${email.logRef} saved, but no email was sent: ${result.reason}`);
   }
 }
 
@@ -181,6 +214,41 @@ export function inquiryEmail(inq: Inquiry, waitlist: boolean): SchoolEmail {
       };
 }
 
+export function campApplicationEmail(app: CampApplication): SchoolEmail {
+  const parent = oneLine(`${app.parentFirstName} ${app.parentLastName}`);
+  const child = oneLine(`${app.childFirstName} ${app.childLastName}`);
+  const fit = campFit(app.childDob, app.childGender);
+  const problems = campFitProblems(fit);
+  const age = fit.age === null ? "age unknown" : `age ${fit.age}`;
+
+  return {
+    subject: `Sunday Camp application: ${parent} (${child}, ${age})${
+      problems.length ? " · outside the camp rules" : ""
+    }`,
+    heading: "New Sunday Camp application",
+    rows: [
+      ["Parent", parent],
+      ["Email", app.email],
+      ["Phone", app.phone],
+      ["Child", child],
+      ["Boy or girl", app.childGender === "girl" ? "Girl" : "Boy"],
+      ["Date of birth", `${app.childDob} (${age})`],
+      [
+        "Camp rules (boys 8–15)",
+        problems.length ? `Does not fit: ${problems.join(", ")}` : "Fits",
+      ],
+      ["Heard about us", app.source],
+      ["Notes", app.notes || "None"],
+      ["Received", ottawaTime(app.createdAt)],
+    ],
+    adminPath: "/admin/camp",
+    adminLabel: "Approve or decline it in the admin",
+    replyTo: EMAIL_RE.test(app.email) ? app.email : null,
+    idempotencyKey: `camp-application-${app.id}`,
+    logRef: `Sunday Camp application ${app.id}`,
+  };
+}
+
 export function campEnrolmentEmail(enr: CampEnrolment): SchoolEmail {
   const parent = oneLine(enr.parentName);
   const plan = enr.plan === "annual" ? "Annual" : "Monthly";
@@ -209,10 +277,73 @@ export function campEnrolmentEmail(enr: CampEnrolment): SchoolEmail {
   };
 }
 
+/** The email an approved family gets, with the link that opens Stripe. */
+export function campPaymentLinkEmail(app: CampApplication, link: string) {
+  const parent = oneLine(app.parentFirstName);
+  const child = oneLine(app.childFirstName);
+  const price = dollars(CAMP_MONTHLY_CENTS);
+  const subject = oneLine(`${child}'s place at QAF Sunday Camp is approved`);
+
+  const paragraphs = [
+    `Assalamu alaikum ${parent},`,
+    `Good news: ${child} has been approved for QAF Sunday Camp, every Sunday from 11 AM to 3 PM at 900 Dynes Rd, Ottawa.`,
+    `To confirm the spot, set up the ${price} monthly tuition through Stripe's secure checkout:`,
+  ];
+  const closing = [
+    `The first ${price} payment is taken at checkout, then the same amount on that date each month. It's month to month, with no long-term commitment.`,
+    `Questions? Reply to this email or call us at ${SCHOOL_PHONE}.`,
+  ];
+
+  const text = [
+    ...paragraphs.flatMap((p) => [p, ""]),
+    link,
+    "",
+    ...closing.flatMap((p) => [p, ""]),
+    SCHOOL_NAME,
+  ].join("\n");
+
+  const p = (s: string) => `<p style="margin:0 0 14px">${escapeHtml(s)}</p>`;
+  const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:${TEXT};line-height:1.6;max-width:560px">
+${paragraphs.map(p).join("\n")}
+<p style="margin:20px 0 24px"><a href="${escapeHtml(link)}" style="display:inline-block;background:${ORANGE};color:#ffffff;text-decoration:none;font-weight:bold;padding:14px 26px;border-radius:8px">Complete ${escapeHtml(child)}'s enrolment</a></p>
+<p style="margin:0 0 14px;color:#6b625c;font-size:13px">If the button doesn't work, open this link: <a href="${escapeHtml(link)}" style="color:${ORANGE}">${escapeHtml(link)}</a></p>
+${closing.map(p).join("\n")}
+<p style="margin:16px 0 0">${escapeHtml(SCHOOL_NAME)}</p>
+</div>`;
+
+  return { subject, text, html };
+}
+
 export function sendInquiryNotification(inq: Inquiry, waitlist: boolean) {
   return sendSchoolEmail(inquiryEmail(inq, waitlist));
 }
 
+export function sendCampApplicationNotification(app: CampApplication) {
+  return sendSchoolEmail(campApplicationEmail(app));
+}
+
 export function sendCampEnrolmentNotification(enr: CampEnrolment) {
   return sendSchoolEmail(campEnrolmentEmail(enr));
+}
+
+/** Emails an approved family their payment link; true when Resend accepted it. */
+export async function sendCampPaymentLinkEmail(
+  app: CampApplication,
+  link: string,
+): Promise<boolean> {
+  const { subject, text, html } = campPaymentLinkEmail(app, link);
+  const result = await postToResend({
+    from: process.env.FAMILY_EMAIL_FROM || DEFAULT_FAMILY_FROM,
+    to: [app.email],
+    subject,
+    text,
+    html,
+    reply_to: SCHOOL_EMAIL,
+  });
+  if (!result.ok) {
+    console.error(
+      `Sunday Camp application ${app.id}: the payment link was not emailed: ${result.reason}`,
+    );
+  }
+  return result.ok;
 }

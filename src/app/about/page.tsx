@@ -50,7 +50,7 @@ export default function About() {
             </p>
             <p>
               Our Sunday Camp brings Quran, Arabic, math &amp; STEM, and soccer
-              together every Sunday for ages 8&ndash;15. Our Tuesday evening
+              together every Sunday for boys ages 8&ndash;15. Our Tuesday evening
               program focuses on Quran, Tajweed, and Sira for ages 9&ndash;13.
               We remain intentionally small, because knowing every child by
               name is not a feature; it is the entire point.
@@ -183,13 +183,13 @@ export default function About() {
             Now that you know us, come join us.
           </h2>
           <p className="text-white/90 text-lg mb-8">
-            Sunday Camp still has seats available for ages 8&ndash;15.
+            Sunday Camp still has seats available for boys ages 8&ndash;15.
           </p>
           <Link
-            href="/sunday-camp"
+            href="/sunday-camp#apply"
             className="inline-block bg-white text-orange-dark px-8 py-4 rounded-lg font-bold text-lg hover:bg-cream transition-all hover:-translate-y-0.5 hover:shadow-lg"
           >
-            Enrol in Sunday Camp &rarr;
+            Apply for Sunday Camp &rarr;
           </Link>
         </div>
       </section>

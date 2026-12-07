@@ -67,7 +67,7 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5">
               {[
-                { href: "/sunday-camp#pricing", label: "Enrol in Sunday Camp" },
+                { href: "/sunday-camp#apply", label: "Apply for Sunday Camp" },
                 { href: "/tuesday#waitlist", label: "Tuesday Waitlist" },
                 { href: "/faq", label: "FAQ" },
                 { href: "/contact", label: "Contact Us" },

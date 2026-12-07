@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "How to Join · Sunday Camp & Tuesday Program",
   alternates: { canonical: "/admissions" },
   description:
-    "How to join QAF's programs in Ottawa: enrol in Sunday Camp online ($190/month, seats available) or join the waitlist for the Tuesday evening Quran, Tajweed & Sira program.",
+    "How to join QAF's programs in Ottawa: apply for Sunday Camp online (boys 8–15, $190/month, seats available) or join the waitlist for the Tuesday evening Quran, Tajweed & Sira program.",
 };
 
 export default function Admissions() {
@@ -43,7 +43,7 @@ export default function Admissions() {
                     <Link href="/sunday-camp" className="hover:text-orange-dark">Sunday Camp</Link>
                   </td>
                   <td className="py-4 px-6 text-sm whitespace-nowrap">Sundays 11 AM – 3 PM</td>
-                  <td className="py-4 px-6 text-sm">8–15</td>
+                  <td className="py-4 px-6 text-sm">Boys 8–15</td>
                   <td className="py-4 px-6 text-sm font-bold text-green whitespace-nowrap">Seats available</td>
                 </tr>
                 <tr>
@@ -64,15 +64,15 @@ export default function Admissions() {
                 Sunday Camp
               </h2>
               <ol className="space-y-2 text-text-light text-[0.95rem] mb-6 list-decimal pl-5">
-                <li>Choose the monthly plan on the Sunday Camp page ($190/month).</li>
-                <li>Complete secure checkout online.</li>
-                <li>We&rsquo;ll email you before the first Sunday with everything you need.</li>
+                <li>Apply online on the Sunday Camp page. It&rsquo;s for boys aged 8&ndash;15.</li>
+                <li>We review your application and email you within two business days.</li>
+                <li>Once approved, pay $190/month through the secure link in that email.</li>
               </ol>
               <Link
-                href="/sunday-camp#pricing"
+                href="/sunday-camp#apply"
                 className="mt-auto self-start bg-orange text-white px-7 py-3 rounded-lg font-semibold hover:bg-orange-dark transition-all hover:-translate-y-0.5"
               >
-                Enrol in Sunday Camp &rarr;
+                Apply for Sunday Camp &rarr;
               </Link>
             </div>
             <div className="bg-warm-white rounded-lg p-8 border border-card-line flex flex-col">

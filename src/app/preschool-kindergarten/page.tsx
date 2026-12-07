@@ -98,7 +98,7 @@ export default function PreschoolKindergarten() {
               Rooted Faith Islamic Academy teaches ages 2.5 to 5. QAF Islamic
               Academy runs{" "}
               <Link href="/sunday-camp" className="text-orange-dark font-medium hover:underline">Sunday Camp</Link>{" "}
-              (ages 8&ndash;15) and the{" "}
+              (boys ages 8&ndash;15) and the{" "}
               <Link href="/tuesday" className="text-orange-dark font-medium hover:underline">Tuesday program</Link>{" "}
               (ages 9&ndash;13). Families with children in both age groups can
               do everything at one address.

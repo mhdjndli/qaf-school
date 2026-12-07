@@ -1,7 +1,8 @@
 import { promises as fs } from "fs";
 import path from "path";
-import { randomUUID } from "crypto";
+import { randomBytes, randomUUID } from "crypto";
 import { Pool, type QueryResultRow } from "pg";
+import type { ChildGender } from "./camp";
 
 export type InquirySource =
   | "Google Search"
@@ -126,6 +127,51 @@ export type CampEnrolment = {
   stripeSessionId: string;
   stripeSubscriptionId: string | null;
 };
+
+/**
+ * pending: waiting for an admin. approved: the family was emailed a payment
+ * link. declined: not offered a place. paid: Stripe confirmed the payment.
+ */
+export type CampApplicationStatus = "pending" | "approved" | "declined" | "paid";
+
+export type CampApplication = {
+  id: string;
+  createdAt: string;
+  parentFirstName: string;
+  parentLastName: string;
+  email: string;
+  phone: string;
+  childFirstName: string;
+  childLastName: string;
+  childDob: string;
+  childGender: ChildGender;
+  source: InquirySource;
+  notes: string | null;
+  status: CampApplicationStatus;
+  /** When an admin approved or declined it. */
+  reviewedAt: string | null;
+  /** Secret in the family's payment link; set when approved. */
+  paymentToken: string | null;
+  /** When Resend last accepted the payment-link email. */
+  paymentEmailedAt: string | null;
+  /** The latest Stripe Checkout session opened from the payment link. */
+  checkoutSessionId: string | null;
+  paidAt: string | null;
+};
+
+export type NewCampApplicationInput = Pick<
+  CampApplication,
+  | "parentFirstName"
+  | "parentLastName"
+  | "email"
+  | "phone"
+  | "childFirstName"
+  | "childLastName"
+  | "childDob"
+  | "childGender"
+  | "source"
+  | "notes"
+>;
 
 const SEED_TEMPLATES: Array<Pick<EmailTemplate, "title" | "body">> = [
   {
@@ -289,6 +335,28 @@ function ensurePg(): Promise<void> {
           currency TEXT NOT NULL,
           stripe_session_id TEXT NOT NULL UNIQUE,
           stripe_subscription_id TEXT
+        );
+      `);
+      await pool.query(`
+        CREATE TABLE IF NOT EXISTS camp_applications (
+          id UUID PRIMARY KEY,
+          created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+          parent_first_name TEXT NOT NULL,
+          parent_last_name TEXT NOT NULL,
+          email TEXT NOT NULL,
+          phone TEXT NOT NULL,
+          child_first_name TEXT NOT NULL,
+          child_last_name TEXT NOT NULL,
+          child_dob TEXT NOT NULL,
+          child_gender TEXT NOT NULL,
+          source TEXT NOT NULL,
+          notes TEXT,
+          status TEXT NOT NULL DEFAULT 'pending',
+          reviewed_at TIMESTAMPTZ,
+          payment_token TEXT UNIQUE,
+          payment_emailed_at TIMESTAMPTZ,
+          checkout_session_id TEXT,
+          paid_at TIMESTAMPTZ
         );
       `);
       await pool.query(`
@@ -581,6 +649,52 @@ function rowToCamp(r: CampRow): CampEnrolment {
     currency: r.currency,
     stripeSessionId: r.stripe_session_id,
     stripeSubscriptionId: r.stripe_subscription_id,
+  };
+}
+
+type CampApplicationRow = {
+  id: string;
+  created_at: Date;
+  parent_first_name: string;
+  parent_last_name: string;
+  email: string;
+  phone: string;
+  child_first_name: string;
+  child_last_name: string;
+  child_dob: string;
+  child_gender: string;
+  source: string;
+  notes: string | null;
+  status: string;
+  reviewed_at: Date | null;
+  payment_token: string | null;
+  payment_emailed_at: Date | null;
+  checkout_session_id: string | null;
+  paid_at: Date | null;
+};
+
+function rowToCampApplication(r: CampApplicationRow): CampApplication {
+  return {
+    id: r.id,
+    createdAt: r.created_at.toISOString(),
+    parentFirstName: r.parent_first_name,
+    parentLastName: r.parent_last_name,
+    email: r.email,
+    phone: r.phone,
+    childFirstName: r.child_first_name,
+    childLastName: r.child_last_name,
+    childDob: r.child_dob,
+    childGender: r.child_gender as ChildGender,
+    source: r.source as InquirySource,
+    notes: r.notes,
+    status: r.status as CampApplicationStatus,
+    reviewedAt: r.reviewed_at ? r.reviewed_at.toISOString() : null,
+    paymentToken: r.payment_token,
+    paymentEmailedAt: r.payment_emailed_at
+      ? r.payment_emailed_at.toISOString()
+      : null,
+    checkoutSessionId: r.checkout_session_id,
+    paidAt: r.paid_at ? r.paid_at.toISOString() : null,
   };
 }
 
@@ -1142,6 +1256,283 @@ export async function upsertCampEnrolment(
   list.push(record);
   await writeCampFile(list);
   return record;
+}
+
+// -------------------- Sunday Camp applications --------------------
+// Families apply first. Approving one gives it a secret payment link that
+// the family gets by email; Stripe checkout only opens from that link.
+
+const CAMP_APPLICATIONS_FILE = path.join(DATA_DIR, "camp-applications.json");
+const UUID_RE =
+  /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+async function readCampApplicationsFile(): Promise<CampApplication[]> {
+  await fs.mkdir(DATA_DIR, { recursive: true });
+  try {
+    const parsed = JSON.parse(await fs.readFile(CAMP_APPLICATIONS_FILE, "utf8"));
+    return Array.isArray(parsed) ? (parsed as CampApplication[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+async function writeCampApplicationsFile(list: CampApplication[]): Promise<void> {
+  await fs.mkdir(DATA_DIR, { recursive: true });
+  await fs.writeFile(
+    CAMP_APPLICATIONS_FILE,
+    JSON.stringify(list, null, 2),
+    "utf8",
+  );
+}
+
+/** File store: applies `change` to one application when `allowed` says so. */
+async function updateCampApplicationFile(
+  id: string,
+  allowed: (a: CampApplication) => boolean,
+  change: (a: CampApplication) => Partial<CampApplication>,
+): Promise<CampApplication | null> {
+  const all = await readCampApplicationsFile();
+  const idx = all.findIndex((a) => a.id === id);
+  if (idx === -1 || !allowed(all[idx])) return null;
+  all[idx] = { ...all[idx], ...change(all[idx]) };
+  await writeCampApplicationsFile(all);
+  return all[idx];
+}
+
+export async function addCampApplication(
+  input: NewCampApplicationInput,
+): Promise<CampApplication> {
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `INSERT INTO camp_applications (
+         id, parent_first_name, parent_last_name, email, phone,
+         child_first_name, child_last_name, child_dob, child_gender,
+         source, notes
+       ) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)
+       RETURNING *`,
+      [
+        randomUUID(),
+        input.parentFirstName,
+        input.parentLastName,
+        input.email,
+        input.phone,
+        input.childFirstName,
+        input.childLastName,
+        input.childDob,
+        input.childGender,
+        input.source,
+        input.notes,
+      ],
+    );
+    return rowToCampApplication(rows[0]);
+  }
+  const application: CampApplication = {
+    ...input,
+    id: randomUUID(),
+    createdAt: new Date().toISOString(),
+    status: "pending",
+    reviewedAt: null,
+    paymentToken: null,
+    paymentEmailedAt: null,
+    checkoutSessionId: null,
+    paidAt: null,
+  };
+  const all = await readCampApplicationsFile();
+  all.unshift(application);
+  await writeCampApplicationsFile(all);
+  return application;
+}
+
+export async function listCampApplications(): Promise<CampApplication[]> {
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `SELECT * FROM camp_applications ORDER BY created_at DESC`,
+    );
+    return rows.map(rowToCampApplication);
+  }
+  const all = await readCampApplicationsFile();
+  return [...all].sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+export async function getCampApplication(
+  id: string,
+): Promise<CampApplication | null> {
+  if (!UUID_RE.test(id)) return null;
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `SELECT * FROM camp_applications WHERE id = $1`,
+      [id],
+    );
+    return rows[0] ? rowToCampApplication(rows[0]) : null;
+  }
+  const all = await readCampApplicationsFile();
+  return all.find((a) => a.id === id) ?? null;
+}
+
+export async function getCampApplicationByToken(
+  token: string,
+): Promise<CampApplication | null> {
+  if (!token) return null;
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `SELECT * FROM camp_applications WHERE payment_token = $1`,
+      [token],
+    );
+    return rows[0] ? rowToCampApplication(rows[0]) : null;
+  }
+  const all = await readCampApplicationsFile();
+  return all.find((a) => a.paymentToken === token) ?? null;
+}
+
+/**
+ * Approves a pending or declined application and gives it a payment-link
+ * secret. Returns null when it is missing or already approved or paid, so a
+ * second click never emails the family twice.
+ */
+export async function approveCampApplication(
+  id: string,
+): Promise<CampApplication | null> {
+  if (!UUID_RE.test(id)) return null;
+  const token = randomBytes(24).toString("base64url");
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `UPDATE camp_applications
+          SET status = 'approved', reviewed_at = NOW(),
+              payment_token = COALESCE(payment_token, $2)
+        WHERE id = $1 AND status IN ('pending', 'declined')
+       RETURNING *`,
+      [id, token],
+    );
+    return rows[0] ? rowToCampApplication(rows[0]) : null;
+  }
+  return updateCampApplicationFile(
+    id,
+    (a) => a.status === "pending" || a.status === "declined",
+    (a) => ({
+      status: "approved",
+      reviewedAt: new Date().toISOString(),
+      paymentToken: a.paymentToken ?? token,
+    }),
+  );
+}
+
+/** Declines an unpaid application; its payment link stops working. */
+export async function declineCampApplication(
+  id: string,
+): Promise<CampApplication | null> {
+  if (!UUID_RE.test(id)) return null;
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `UPDATE camp_applications SET status = 'declined', reviewed_at = NOW()
+        WHERE id = $1 AND status IN ('pending', 'approved')
+       RETURNING *`,
+      [id],
+    );
+    return rows[0] ? rowToCampApplication(rows[0]) : null;
+  }
+  return updateCampApplicationFile(
+    id,
+    (a) => a.status === "pending" || a.status === "approved",
+    () => ({ status: "declined", reviewedAt: new Date().toISOString() }),
+  );
+}
+
+/** Puts a declined application back in the review queue. */
+export async function reopenCampApplication(id: string): Promise<void> {
+  if (!UUID_RE.test(id)) return;
+  if (USE_PG) {
+    await pgQuery(
+      `UPDATE camp_applications SET status = 'pending', reviewed_at = NULL
+        WHERE id = $1 AND status = 'declined'`,
+      [id],
+    );
+    return;
+  }
+  await updateCampApplicationFile(
+    id,
+    (a) => a.status === "declined",
+    () => ({ status: "pending", reviewedAt: null }),
+  );
+}
+
+export async function markCampPaymentEmailed(id: string): Promise<void> {
+  if (!UUID_RE.test(id)) return;
+  if (USE_PG) {
+    await pgQuery(
+      `UPDATE camp_applications SET payment_emailed_at = NOW() WHERE id = $1`,
+      [id],
+    );
+    return;
+  }
+  await updateCampApplicationFile(
+    id,
+    () => true,
+    () => ({ paymentEmailedAt: new Date().toISOString() }),
+  );
+}
+
+export async function setCampCheckoutSession(
+  id: string,
+  sessionId: string,
+): Promise<void> {
+  if (!UUID_RE.test(id)) return;
+  if (USE_PG) {
+    await pgQuery(
+      `UPDATE camp_applications SET checkout_session_id = $2 WHERE id = $1`,
+      [id, sessionId],
+    );
+    return;
+  }
+  await updateCampApplicationFile(
+    id,
+    () => true,
+    () => ({ checkoutSessionId: sessionId }),
+  );
+}
+
+/** Records Stripe's confirmation; returns the application, or null if unknown. */
+export async function markCampApplicationPaid(
+  id: string,
+  sessionId: string,
+): Promise<CampApplication | null> {
+  if (!UUID_RE.test(id)) return null;
+  if (USE_PG) {
+    const { rows } = await pgQuery<CampApplicationRow>(
+      `UPDATE camp_applications
+          SET status = 'paid', paid_at = COALESCE(paid_at, NOW()),
+              checkout_session_id = $2
+        WHERE id = $1
+       RETURNING *`,
+      [id, sessionId],
+    );
+    return rows[0] ? rowToCampApplication(rows[0]) : null;
+  }
+  return updateCampApplicationFile(
+    id,
+    () => true,
+    (a) => ({
+      status: "paid",
+      paidAt: a.paidAt ?? new Date().toISOString(),
+      checkoutSessionId: sessionId,
+    }),
+  );
+}
+
+/** Deletes an application unless it is paid: paid ones stay on record. */
+export async function deleteCampApplication(id: string): Promise<boolean> {
+  if (!UUID_RE.test(id)) return false;
+  if (USE_PG) {
+    const res = await pgQuery(
+      `DELETE FROM camp_applications WHERE id = $1 AND status <> 'paid'`,
+      [id],
+    );
+    return (res.rowCount ?? 0) > 0;
+  }
+  const all = await readCampApplicationsFile();
+  const next = all.filter((a) => a.id !== id || a.status === "paid");
+  if (next.length === all.length) return false;
+  await writeCampApplicationsFile(next);
+  return true;
 }
 
 // -------------------- Student documents --------------------

@@ -282,10 +282,10 @@ export default function InquiryForm({
   );
 }
 
-const inputCls =
+export const inputCls =
   "w-full px-4 py-3 border border-card-line rounded-lg focus:outline-none focus:border-orange focus:ring-2 focus:ring-orange/10 transition-all";
 
-function Field({
+export function Field({
   label,
   children,
 }: {

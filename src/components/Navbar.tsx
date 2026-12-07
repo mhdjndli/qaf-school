@@ -55,10 +55,10 @@ export default function Navbar() {
           ))}
           <li>
             <Link
-              href="/sunday-camp#pricing"
+              href="/sunday-camp#apply"
               className="bg-orange text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-orange-dark transition-all hover:-translate-y-0.5"
             >
-              Enrol in Sunday Camp
+              Apply for Sunday Camp
             </Link>
           </li>
         </ul>
@@ -108,11 +108,11 @@ export default function Navbar() {
             ))}
             <li>
               <Link
-                href="/sunday-camp#pricing"
+                href="/sunday-camp#apply"
                 onClick={() => setOpen(false)}
                 className="block mt-3 bg-orange text-white text-center px-5 py-3 rounded-lg font-semibold"
               >
-                Enrol in Sunday Camp
+                Apply for Sunday Camp
               </Link>
             </li>
           </ul>
